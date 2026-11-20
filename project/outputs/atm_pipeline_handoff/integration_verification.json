@@ -1,0 +1,180 @@
+{
+  "status": "passed",
+  "models": [
+    "ets_ana_weekly",
+    "sarima_auto_weekly",
+    "ridge",
+    "lasso",
+    "xgboost",
+    "lstm",
+    "linear",
+    "nlinear",
+    "dlinear",
+    "olinear",
+    "timemixer"
+  ],
+  "repetitions": 30,
+  "model_repeat_combinations": 330,
+  "mapping_matches": [
+    {
+      "repetition": 1,
+      "seed": 20261111,
+      "matched": true
+    },
+    {
+      "repetition": 2,
+      "seed": 20261112,
+      "matched": true
+    },
+    {
+      "repetition": 3,
+      "seed": 20261113,
+      "matched": true
+    },
+    {
+      "repetition": 4,
+      "seed": 20261114,
+      "matched": true
+    },
+    {
+      "repetition": 5,
+      "seed": 20261115,
+      "matched": true
+    },
+    {
+      "repetition": 6,
+      "seed": 20261116,
+      "matched": true
+    },
+    {
+      "repetition": 7,
+      "seed": 20261117,
+      "matched": true
+    },
+    {
+      "repetition": 8,
+      "seed": 20261118,
+      "matched": true
+    },
+    {
+      "repetition": 9,
+      "seed": 20261119,
+      "matched": true
+    },
+    {
+      "repetition": 10,
+      "seed": 20261120,
+      "matched": true
+    },
+    {
+      "repetition": 11,
+      "seed": 20261121,
+      "matched": true
+    },
+    {
+      "repetition": 12,
+      "seed": 20261122,
+      "matched": true
+    },
+    {
+      "repetition": 13,
+      "seed": 20261123,
+      "matched": true
+    },
+    {
+      "repetition": 14,
+      "seed": 20261124,
+      "matched": true
+    },
+    {
+      "repetition": 15,
+      "seed": 20261125,
+      "matched": true
+    },
+    {
+      "repetition": 16,
+      "seed": 20261126,
+      "matched": true
+    },
+    {
+      "repetition": 17,
+      "seed": 20261127,
+      "matched": true
+    },
+    {
+      "repetition": 18,
+      "seed": 20261128,
+      "matched": true
+    },
+    {
+      "repetition": 19,
+      "seed": 20261129,
+      "matched": true
+    },
+    {
+      "repetition": 20,
+      "seed": 20261130,
+      "matched": true
+    },
+    {
+      "repetition": 21,
+      "seed": 20261131,
+      "matched": true
+    },
+    {
+      "repetition": 22,
+      "seed": 20261132,
+      "matched": true
+    },
+    {
+      "repetition": 23,
+      "seed": 20261133,
+      "matched": true
+    },
+    {
+      "repetition": 24,
+      "seed": 20261134,
+      "matched": true
+    },
+    {
+      "repetition": 25,
+      "seed": 20261135,
+      "matched": true
+    },
+    {
+      "repetition": 26,
+      "seed": 20261136,
+      "matched": true
+    },
+    {
+      "repetition": 27,
+      "seed": 20261137,
+      "matched": true
+    },
+    {
+      "repetition": 28,
+      "seed": 20261138,
+      "matched": true
+    },
+    {
+      "repetition": 29,
+      "seed": 20261139,
+      "matched": true
+    },
+    {
+      "repetition": 30,
+      "seed": 20261140,
+      "matched": true
+    }
+  ],
+  "random_rows": 2640,
+  "duplicate_rows": 0,
+  "source_unchanged": true,
+  "scopes": {
+    "existing_reports_reused": 3,
+    "sarima_new_independent_audit": true
+  },
+  "training_performed": false,
+  "manuscript_modified": false,
+  "final_artifacts_created": false
+}

@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{XGBoost calibration quality of direct intermediate and summed airport forecasts}
+\label{tab:app-xgboost-quality}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrr}
+\toprule
+Calibration horizons & Level & Direct WAPE lower & Median error correlation \\
+\midrule
+h=1 & State & 11/27 & 0.904 \\
+h=1 & Region & 0/4 & 0.556 \\
+h=1-28 & State & 20/27 & 0.891 \\
+h=1-28 & Region & 1/4 & 0.718 \\
+\bottomrule
+\end{tabular}}
+\end{table}

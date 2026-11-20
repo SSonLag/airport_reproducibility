@@ -1,0 +1,541 @@
+{
+  "numerical_protocol": "scaled_sarima_v2",
+  "transform": {
+    "offset": 4047.072080291971,
+    "scale": 1508.3461865051331,
+    "fit_history_only": true
+  },
+  "selection": "past-only stepwise AIC among finite converged fits",
+  "attempts": [
+    {
+      "optimizer": "lbfgs",
+      "maxiter": 1000,
+      "candidates": [
+        {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3399.0070628618914,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            2
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3398.382381902111,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3397.0069795708796,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            2
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3396.3737711318026,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            1,
+            1,
+            2
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3380.6076008240716,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            1,
+            1,
+            2
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3378.607548529499,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3317.3673364838996,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3315.3676927927227,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            1,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3310.430742340514,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            1,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3308.4305355005395,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            0,
+            7
+          ],
+          "aic": -3151.2476912615853,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            0,
+            7
+          ],
+          "aic": -3149.2476555126595,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3106.968938308704,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3104.9695124231653,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            0,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": -3068.8502673849803,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            0,
+            7
+          ],
+          "aic": -3037.190254124422,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            0,
+            7
+          ],
+          "aic": -2828.549004033707,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            1,
+            7
+          ],
+          "aic": -2452.204708314118,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            1,
+            7
+          ],
+          "aic": -2450.205449098884,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            1,
+            7
+          ],
+          "aic": -2230.7504333025026,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            0,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            1,
+            7
+          ],
+          "aic": -2182.1485233804956,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            1,
+            7
+          ],
+          "aic": -2095.240161958006,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "aic": -1539.0116901888566,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "aic": -1537.0134876867828,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "aic": -1261.765415093443,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "aic": -1162.420291811051,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            0,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "aic": -1100.997460385779,
+          "converged": true,
+          "finite_params": true,
+          "finite_forecast": true,
+          "accepted": true
+        },
+        {
+          "order": [
+            0,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "aic": -1098.9980674197964,
+          "converged": false,
+          "finite_params": true,
+          "finite_forecast": false,
+          "accepted": false
+        }
+      ],
+      "warnings": [
+        "ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals",
+        "EstimationWarning: Non-invertible starting MA parameters found. Using zeros as starting parameters.",
+        "EstimationWarning: Non-stationary starting autoregressive parameters found. Using zeros as starting parameters."
+      ],
+      "error": null
+    }
+  ],
+  "order": [
+    2,
+    1,
+    1
+  ],
+  "seasonal_order": [
+    1,
+    0,
+    1,
+    7
+  ],
+  "aic": -3399.0070628618914,
+  "converged": true,
+  "optimizer": "lbfgs"
+}

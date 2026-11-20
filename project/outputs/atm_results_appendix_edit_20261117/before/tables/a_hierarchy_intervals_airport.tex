@@ -1,0 +1,26 @@
+% Dependencies: booktabs, graphicx; expansion additionally xcolor with table option.
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Airport hierarchy change and individual 95\% intervals (pp)}
+\label{tab:artifact-S05-intervals-airport}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Model & $\Delta(4;2)$ & Block 4 & Block 8 & Block 13 \\
+\midrule
+ETS & -0.000656 & $[-0.012369, +0.011302]$ & $[-0.012919, +0.011681]$ & $[-0.011697, +0.010441]$ \\
+SARIMA & +0.021147 & $[+0.004551, +0.038241]$ & $[+0.006227, +0.036551]$ & $[+0.008370, +0.034817]$ \\
+Ridge & +0.043248 & $[-0.023134, +0.117952]$ & $[-0.013184, +0.105823]$ & $[-0.005001, +0.096719]$ \\
+Lasso & +0.006231 & $[-0.039067, +0.054347]$ & $[-0.030946, +0.045736]$ & $[-0.022794, +0.035959]$ \\
+XGBoost & -0.019867 & $[-0.102365, +0.064615]$ & $[-0.116355, +0.071761]$ & $[-0.123994, +0.066214]$ \\
+LSTM & -1.207266 & $[-1.956646, -0.382348]$ & $[-2.209026, -0.144693]$ & $[-2.379815, +0.005104]$ \\
+Linear & -0.129274 & $[-0.186937, -0.070926]$ & $[-0.195251, -0.060709]$ & $[-0.192907, -0.066013]$ \\
+NLinear & +0.279772 & $[+0.260200, +0.300230]$ & $[+0.258164, +0.302908]$ & $[+0.257034, +0.305187]$ \\
+DLinear & -0.003802 & $[-0.169153, +0.166590]$ & $[-0.187207, +0.178654]$ & $[-0.168105, +0.160464]$ \\
+OLinear & +0.001733 & $[-0.210026, +0.203387]$ & $[-0.219334, +0.211226]$ & $[-0.232420, +0.206256]$ \\
+TimeMixer & +0.031678 & $[-0.073884, +0.123947]$ & $[-0.080770, +0.135148]$ & $[-0.072342, +0.128983]$ \\
+\bottomrule
+\end{tabular}}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\scriptsize Individual percentile intervals, conditional on fixed forecasts and projections.\end{minipage}
+\end{table}

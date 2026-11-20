@@ -1,0 +1,28 @@
+\section{Descriptive Size, Bias, and Forecast-Quality Diagnostics}
+\label{app:explanatory-diagnostics}
+\subsection{Paired Error Changes by Airport Size}
+Table~\ref{tab:app-size-paired} summarizes the four-level error change relative to two levels within training-period size groups. Medians are computed from paired airport changes and measured in pp. Small and medium groups contain 24 airports each; the large group contains 23. Improved counts use the numerical tolerance in Eq.~\eqref{eq:improved-airports}. The size grouping describes historical volume and the comparison is descriptive.
+\input{tables/a_size_paired_gains}
+\FloatBarrier
+\subsection{Airport-Specific Bias Changes}
+Table~\ref{tab:app-bias-changes} reports normalized bias in percent and paired absolute-bias changes in pp. Positive bias indicates overprediction. The absolute-bias change at an airport is $|\mathrm{bias}_{4}|-|\mathrm{bias}_{2}|$. Its reported median is computed after pairing airports. WAPE measures absolute errors across issued forecasts, while normalized bias summarizes their signed balance.
+\input{tables/a_bias_changes}
+\FloatBarrier
+\subsection{XGBoost Intermediate Forecasts and Adjustments}
+Table~\ref{tab:app-xgboost-quality} compares direct intermediate forecasts with the sum of their constituent airport forecasts on 2022 calibration targets. Error correlations are computed within the same node and horizon scope, then summarized by their median across nodes. Table~\ref{tab:app-xgboost-adjustments} reports total adjustments relative to Base, in movements, together with final WAPE. Mean absolute adjustments are summarized within each structure.
+\input{tables/a_xgboost_quality}
+\input{tables/a_xgboost_adjustments}
+\FloatBarrier
+\subsection{Representative One-Day Error Balances}
+Table~\ref{tab:app-xgboost-case-dates} uses the saved evaluation-origin quartile cases with $h=1$. Overprediction and underprediction are the sums of positive errors and magnitudes of negative errors across the same 71 airports. Their sum gives absolute airport error; the magnitude of their difference gives absolute aggregate error, in movements. Each comparison retains a common origin and horizon. For the 29 July 2024 target, absolute net error is 877.3 movements with two levels, 840.9 with 3-State, and 946.0 with four levels. The same target therefore shows different signed-error balances across structures. These illustrative cases show aggregation within selected issued forecasts.
+\input{tables/a_xgboost_case_dates}
+\FloatBarrier
+
+Figure~\ref{fig:case-signed-errors} shows the airport errors underlying the 29 July 2024 case. Positive and negative errors offset when summed to Total. The State-only structure has the smallest absolute aggregate error on this date, consistent with Table~\ref{tab:app-xgboost-case-dates}.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.88\linewidth,height=0.76\textheight,keepaspectratio]{figures/pipeline/G15_case_signed_errors.pdf}
+\caption{XGBoost airport errors (forecast minus observed movements) for 29 July 2024 at horizon one, across four hierarchy compositions.}
+\label{fig:case-signed-errors}
+\end{figure}
+\FloatBarrier

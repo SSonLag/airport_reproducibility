@@ -1,0 +1,60 @@
+{
+  "selected_epoch": 3,
+  "inner_train_end": "2021-10-02",
+  "inner_validation_end": "2021-12-31",
+  "final_train_end": "2021-12-31",
+  "history": [
+    {
+      "epoch": 1,
+      "validation_wape_pct": 23.38698105755095
+    },
+    {
+      "epoch": 2,
+      "validation_wape_pct": 17.29364111666916
+    },
+    {
+      "epoch": 3,
+      "validation_wape_pct": 11.5936283454977
+    },
+    {
+      "epoch": 4,
+      "validation_wape_pct": 15.591351397767781
+    },
+    {
+      "epoch": 5,
+      "validation_wape_pct": 17.03347363354455
+    },
+    {
+      "epoch": 6,
+      "validation_wape_pct": 13.117260027081032
+    },
+    {
+      "epoch": 7,
+      "validation_wape_pct": 12.3171054193271
+    },
+    {
+      "epoch": 8,
+      "validation_wape_pct": 13.70281144243447
+    },
+    {
+      "epoch": 9,
+      "validation_wape_pct": 13.154284288376275
+    },
+    {
+      "epoch": 10,
+      "validation_wape_pct": 13.458621232925962
+    },
+    {
+      "epoch": 11,
+      "validation_wape_pct": 14.64514385300545
+    },
+    {
+      "epoch": 12,
+      "validation_wape_pct": 13.915807330033335
+    },
+    {
+      "epoch": 13,
+      "validation_wape_pct": 12.84822466574394
+    }
+  ]
+}

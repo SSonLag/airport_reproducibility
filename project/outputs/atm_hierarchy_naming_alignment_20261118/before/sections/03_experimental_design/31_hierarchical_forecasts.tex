@@ -1,0 +1,41 @@
+\subsection{Data, Hierarchy, and Forecasting Task}
+\label{subsec:data-hierarchy}
+The target variable is the daily number of IFR arrivals and departures, recorded as \texttt{FLT\_TOT\_1} in the EUROCONTROL airport traffic dataset \citep{eurocontrolTraffic}. The primary study period spans 1 January 2016 to 31 March 2026. The sample comprises 71 airports with observations on every day of this period. The same airport set is retained for the subsequent-period assessment over April--September 2026 (\ref{app:subsequent-period}).
+
+State denotes the country associated with each airport in the source data. Region assignments follow EUROCONTROL STATFOR Traffic Regions \citep{eurocontrol2026regions}. The 27 sample States are grouped into ECAC North-West, ECAC North-East, ECAC South-West, and ECAC South-East. Airports in the same country receive the same Region assignment. Membership is fixed across dates and origins. All geographic aggregates are constructed from the same 71-airport sample: State and Region sum their constituent sample airports, and Total sums all 71 airports. 
+
+The minimal hierarchy links individual airports ($l_0$) to their aggregate Total ($l_{\mathrm T}$). State ($l_1$) and Region ($l_2$) provide intermediate geographic aggregation levels between them. Four structures are compared by including State, Region, both, or neither. In structure labels, $+$ lists the included levels. The full hierarchy contains 103 nodes: 71 airports, 27 States, four Regions, and Total.
+
+Figure~\ref{fig:airport-hierarchy} illustrates the geographic hierarchy, with selected airports and countries showing the aggregation relationships.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/airport_hierarchy.png}
+\caption{Geographic hierarchy of the sample airports. Europe identifies the Total node.}
+\label{fig:airport-hierarchy}
+\end{figure}
+
+Let $\boldsymbol b_t\in\mathbb R^{m}$ be the airport observation vector and $\boldsymbol y_t\in\mathbb R^{n}$ the vector of all nodes in a hierarchy. They satisfy:
+\begin{equation}
+\boldsymbol y_t=S\boldsymbol b_t,\qquad S\in\{0,1\}^{n\times m},\qquad m=71
+\label{eq:aggregation}
+\end{equation}
+The rows of the summing matrix $S$ identify the sample airports contributing to each node. Both $S$ and $n$ depend on the included levels, with $n=103$ for the full hierarchy.
+
+Daily airport movements exhibit recurring day-of-week and annual seasonal patterns (Figure~\ref{fig:traffic-seasonality}). Panel (a) compares weekday profiles for each calendar month, normalized within each year and month and averaged across 2016--2025. Panel (b) shows year-specific monthly profiles, excluding 2020 and 2021. The forecasting task uses a 364-day (52-week) input window to provide approximately one year of historical context with weekday alignment, followed by a 28-day (four-week) forecast horizon.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/traffic_seasonality.pdf}
+\caption{Temporal patterns in daily IFR arrivals and departures aggregated across the 71 sample airports. (a) Weekday mean daily movements divided by the corresponding year-specific monthly mean, averaged equally over 2016--2025 for each calendar month. Mean and median summarize the 12 monthly profiles; shading shows pointwise 95\% percentile intervals for the mean from 20,000 year-level bootstrap replications. (b) Monthly mean daily movements divided by the corresponding annual mean, excluding 2020 and 2021.}
+\label{fig:traffic-seasonality}
+\end{figure}
+
+
+Origin $o$ denotes the last observed input date, and $h\in\{1,\ldots,28\}$ denotes the forecast horizon. Base and reconciled forecasts are denoted by $\hat{\boldsymbol y}_{o,h}$ and $\tilde{\boldsymbol y}_{o,h}$, respectively. Sections~\ref{subsec:temporal-design} and \ref{subsec:base-models} describe the temporal evaluation procedure and the generation of base forecasts.
+
+Models are fitted separately at each aggregation level, and their forecasts are stacked in the node order used by the summing matrix. State and Region forecasts can therefore differ from the sum of airport base forecasts. Reconciliation applies the aggregation relationships in Eq.~\eqref{eq:aggregation} to produce coherent forecasts.
+
+Airport and Total base forecasts remain identical across structures. State and Region forecasts are included according to the selected structure. Accuracy is evaluated at the common Airport and Total levels using forecasts reconciled with all levels included in each structure.
+
+\FloatBarrier

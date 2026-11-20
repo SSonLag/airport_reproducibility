@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "active_tex": 55,
+  "tables": 18,
+  "figures": 10,
+  "main_comparison_delta_cells": 44,
+  "appendix_accuracy_cells": 66,
+  "missing_references": [],
+  "missing_citations": [],
+  "compiled": false,
+  "ratio_literature_direct_source_confirmed": false,
+  "nominal_calendar_ratio": "6:1:3 over 2016\u20132025",
+  "primary_period_unchanged": true
+}

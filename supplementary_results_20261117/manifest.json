@@ -1,0 +1,167 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "ef836a5b7ff41ccbfde942d41106ce67ea7e8e361d0359efa8cdfbe87e9b3f2e",
+    "bytes": 1050
+  },
+  {
+    "path": "data/bootstrap_stability_100000.csv",
+    "sha256": "601ee3ebbcfcb0479496e8f9b189cd7e881fc716db0493b68a28e006225da096",
+    "bytes": 10469
+  },
+  {
+    "path": "original_context/sections/appendix/02_reconciliation_details.tex",
+    "sha256": "49d58d64e69737749431a623ad90ef48029f4970648f0291bb3dceca1cdcb3b1",
+    "bytes": 1687
+  },
+  {
+    "path": "original_context/sections/appendix/03_seed_variability_and_intervals.tex",
+    "sha256": "2a9341413cc3bd64bf28dc1628a57c3ee9e86626a7a9c4cc8fba85c9dae8e95b",
+    "bytes": 4052
+  },
+  {
+    "path": "original_context/sections/appendix/04_calibration_sensitivity.tex",
+    "sha256": "e2e0dc6028525ac5d227f4a08f2314a676bd8ede0389ec374ef3812cabcc96a7",
+    "bytes": 1452
+  },
+  {
+    "path": "original_context/sections/appendix/05_random_hierarchies.tex",
+    "sha256": "fb426e4da67c1e56c150ebac157874d384041aef73ead9d41b1b8b655924b9fc",
+    "bytes": 1929
+  },
+  {
+    "path": "original_context/sections/appendix/06_airport_diagnostics.tex",
+    "sha256": "e1932ee20fe16a96b72822d5f102b3af553459961994cf34b9f50b8a44694e86",
+    "bytes": 2125
+  },
+  {
+    "path": "original_context/sections/appendix/07_explanatory_diagnostics.tex",
+    "sha256": "035e7037ce415d9bb1ef14ebf994ae6efc2236f276812d150fa92333e90aa8f1",
+    "bytes": 3369
+  },
+  {
+    "path": "original_context/sections/appendix/08_reproducibility.tex",
+    "sha256": "228c2f48bd490cb563e4460f4e7e7b523207fe1f6d9aac13fb565ea651c66dfd",
+    "bytes": 3065
+  },
+  {
+    "path": "paper_assets/figures/pipeline/F02_random_distributions_1.pdf",
+    "sha256": "8cf5699a11601e422fe6a2263238b099331ac648cb5b1a6065b436d0493d89c1",
+    "bytes": 41386
+  },
+  {
+    "path": "paper_assets/figures/pipeline/F02_random_distributions_2.pdf",
+    "sha256": "d6696e13271fe789fe256d263421cc001d0d0c6e5fe5eebfbe4d036cb2ae71f0",
+    "bytes": 41691
+  },
+  {
+    "path": "paper_assets/figures/pipeline/F02_random_distributions_3.pdf",
+    "sha256": "1ef1d548e63f7af3ae674ffe52c535b8910275c5b6ee8c6ca7e1e90346e3ea87",
+    "bytes": 34822
+  },
+  {
+    "path": "paper_assets/figures/pipeline/G15_case_signed_errors.pdf",
+    "sha256": "d8fcccad16bc83740a44c298fdf0ac84c27bfa75003109a3bf7dd1312e4d6269",
+    "bytes": 23607
+  },
+  {
+    "path": "paper_assets/tables/a_airport_hierarchy_full.tex",
+    "sha256": "dc596aa0e69fe781ce6d70f1040d22d75038eabcc8f0a84ae796b353bf75776c",
+    "bytes": 887
+  },
+  {
+    "path": "paper_assets/tables/a_airport_hierarchy_region.tex",
+    "sha256": "06f29fccd7c2d93779f909507da12b96f10407da59835eef9593a28d90e7ec3d",
+    "bytes": 893
+  },
+  {
+    "path": "paper_assets/tables/a_airport_hierarchy_state.tex",
+    "sha256": "307d4034c3406da99f36ac360530bf96a6703975508cf93f8a4bbba84bc25808",
+    "bytes": 891
+  },
+  {
+    "path": "paper_assets/tables/a_base_heterogeneity.tex",
+    "sha256": "b44e03ac9bc80ffeb1f132781f1cfde1c18341ceeb3ec7daac376fbb840773ad",
+    "bytes": 1206
+  },
+  {
+    "path": "paper_assets/tables/a_bias_changes.tex",
+    "sha256": "23ee928cf467ae8dd97525c758dbb92aafd2ea8a96764bc026f8de5fc3ba0f77",
+    "bytes": 871
+  },
+  {
+    "path": "paper_assets/tables/a_bootstrap_stability.tex",
+    "sha256": "d1a439ae044898fb8823b54fdeecd7371f4b08d2027e4e424bdf6c098cdb29b6",
+    "bytes": 1162
+  },
+  {
+    "path": "paper_assets/tables/a_final_fit_replication.tex",
+    "sha256": "320bea892c2a4e95d0622761ebba30f6f379eda38e6c7aa3ad05a782765389fa",
+    "bytes": 1250
+  },
+  {
+    "path": "paper_assets/tables/a_hierarchy_intervals_airport.tex",
+    "sha256": "7bfb528c1d3bdc0e29fb91bce81a3d2b03f84cc8f178aa5a87c0288ea902e0f8",
+    "bytes": 1721
+  },
+  {
+    "path": "paper_assets/tables/a_hierarchy_intervals_europe.tex",
+    "sha256": "859f2526f37232f46f79ea005145de7db6899d0fd88ea0461733f2b47bbd302f",
+    "bytes": 1718
+  },
+  {
+    "path": "paper_assets/tables/a_level_gain_contrast.tex",
+    "sha256": "3c8da0e95808fd49f347d7959068b10581a8402533e506e1d1d676e43f08e496",
+    "bytes": 1458
+  },
+  {
+    "path": "paper_assets/tables/a_linear_calibration_reconstruction.tex",
+    "sha256": "5f978b4fc73493e0782299460a9365536a39aa132f451fbe6c02309dfb2f2a41",
+    "bytes": 754
+  },
+  {
+    "path": "paper_assets/tables/a_negative_mints.tex",
+    "sha256": "02a0043531f63c501e37dfbe7bd37ec08b1453166841029c6f1edfc6bbcf2d50",
+    "bytes": 4441
+  },
+  {
+    "path": "paper_assets/tables/a_reconciliation_full.tex",
+    "sha256": "55861980bd3449751e53eedd6a072c2f314040fbb26d5827613f85adec6ec4af",
+    "bytes": 1447
+  },
+  {
+    "path": "paper_assets/tables/a_reconciliation_region.tex",
+    "sha256": "4acfba52a0bf47b737953d3a613c1050e6e39b5887134e3edab405a7fb2721a3",
+    "bytes": 1448
+  },
+  {
+    "path": "paper_assets/tables/a_reconciliation_state.tex",
+    "sha256": "eab9e75041085777538d9f43a2bc91b43ab461911379e7736254616f6372e758",
+    "bytes": 1445
+  },
+  {
+    "path": "paper_assets/tables/a_seed_recovery_contrasts.tex",
+    "sha256": "95fa5884560e83c73e64e771ec48822513431a82877e06a970d69bc1729745f4",
+    "bytes": 1055
+  },
+  {
+    "path": "paper_assets/tables/a_seed_recovery_provenance.tex",
+    "sha256": "b6f1297a6e6328cff6ad2b3283f91e2c8750855c5b4aa458a0f941fbf61b73f1",
+    "bytes": 889
+  },
+  {
+    "path": "paper_assets/tables/a_simultaneous_4000.tex",
+    "sha256": "3cc5c6808694675dcc5cc6be3b466ea32b359f295d0020b51a2b11259d96fc3d",
+    "bytes": 1919
+  },
+  {
+    "path": "paper_assets/tables/a_xgboost_adjustments.tex",
+    "sha256": "d41080d63d2ce444c445d49bf3fafcfff14be87299aeebbbd3528febe2217b64",
+    "bytes": 488
+  },
+  {
+    "path": "paper_assets/tables/a_xgboost_case_dates.tex",
+    "sha256": "402dc6639c3e3992e26c52f94428cd6a6bec71e35140c689d86fbc3cecde078b",
+    "bytes": 1411
+  }
+]

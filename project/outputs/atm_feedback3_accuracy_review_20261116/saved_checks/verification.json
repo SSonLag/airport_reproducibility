@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "models": 11,
+  "structures": 4,
+  "baseline_intervals_reproduced": 33,
+  "random_comparisons": 88,
+  "random_repetitions": 30,
+  "case_rule": "np.round(np.linspace(0,165,5)[1:-1]).astype(int) => 41,82,124 (NumPy ties-to-even)",
+  "figures_generated": false,
+  "remaining": [
+    "visual figure labels/signs need separate audit",
+    "new-period availability/history inventory",
+    "manuscript numeric formatting and layout review"
+  ]
+}

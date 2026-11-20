@@ -1,0 +1,1372 @@
+[
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/__pycache__/analyze_reruns.cpython-313.pyc",
+    "bytes": 13792,
+    "sha256": "4a9616fe4b8564e3a4b32d35805b83c46bfa3832befa794876bb29f282674af0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/__pycache__/finalize_report.cpython-313.pyc",
+    "bytes": 15485,
+    "sha256": "0d592bfe92f31cad9f1135d7cbbee8d6ca7d5885915c8b40bbef57a1e4d98dbf"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/accuracy_report.md",
+    "bytes": 9489,
+    "sha256": "2e1a97d6d59fbde214106910b308ac0b77a12115103cd1caabb19364181ffe87"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/analyze_reruns.py",
+    "bytes": 6288,
+    "sha256": "8ed40c990b8a4a2eb1dc6c4f7067c649a2b7b4b599083d8612458aacb8c13e9e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/changed_files.md",
+    "bytes": 343,
+    "sha256": "c745ef5266dc83863cae610ea6b2573f8ea1c5a461644cbb61147063aab504c5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/check_mappings_and_table.py",
+    "bytes": 2302,
+    "sha256": "e6123bf9b0121649c3b5575d642a61c3377a959d2b60d6b4bd0d9ade040c624b"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/checklist.md",
+    "bytes": 11533,
+    "sha256": "4199b758b185f8d3c402168da78eb13bcd06a2eae67a56d76ee30ed59886f392"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/compare_linear_reconstruction.py",
+    "bytes": 2357,
+    "sha256": "0aedc97814b9b1187e555b55a3f4bdaa429d7da4a3d493f3d40446855b37a536"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/finalize_report.py",
+    "bytes": 11686,
+    "sha256": "e68b141ab51dc8b36750766aba475368f61ae9f6dc45951835044faed4de2c0f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/manuscript_before.json",
+    "bytes": 8563,
+    "sha256": "0933e3c3d7274206a7fdaefc47158af596ed17c5aeddf992a0d3ef7a09404f3d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/ANALYSIS_COMPLETE.json",
+    "bytes": 225,
+    "sha256": "a04aa384e96e2d7023cc6cde1af09eb63ab1835c8eeeb49408d9db329b5be3fd"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/COMPLETE.json",
+    "bytes": 119,
+    "sha256": "d9355fa9d92e6020e92a058c728d289d268f25130322f602b8b4a9b0bc1f70f7"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/base_comparison.csv",
+    "bytes": 910,
+    "sha256": "3de0d320c30f8cddc9e3bb1b3650f32f0becc26fff1ba96e81dd3bc236ba74df"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/calibration_impact_contrasts.csv",
+    "bytes": 576,
+    "sha256": "0afb0c0df0594905d659cf0608756fdffd75b710f2cec6024abbcb9b9acf1d2c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/calibration_impact_fixed_original_test.csv",
+    "bytes": 2815,
+    "sha256": "9dea2031b8344639cfee873461eb9a66bf9d41ba728c91d0b37bd78b4be31c1b"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/COMPLETE.json",
+    "bytes": 261,
+    "sha256": "1ae7ef7891fe576add455a8f3a1340421f8e9999f655e7bafcd06fd5ffa77ebf"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/calibration_by_seed.metrics.csv",
+    "bytes": 5472,
+    "sha256": "c7f7baf60ee4a374ed7b354965b39733a2067f835ad42541efbe65ea2b6a44c7"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/calibration_by_seed.npz",
+    "bytes": 4278427,
+    "sha256": "fa8b936037524914f378992ee1d2dce192c5deb01348daf5582ac7b321207379"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/calibration_by_seed.summary.csv",
+    "bytes": 1744,
+    "sha256": "7315be9c74a195bf29c46cef0e3050c91ac9052c16f8c54ce883db3ca489a8be"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/dense_calibration_by_seed.metrics.csv",
+    "bytes": 5455,
+    "sha256": "52819155c28d4052e5c43990ac0c50f3a64e5352a24c3b8d9dc957f3070f192b"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/dense_calibration_by_seed.npz",
+    "bytes": 29664553,
+    "sha256": "64fde033459824ca0595334db401abaac2028dc6c527c10219388b08bf1b59c2"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/dense_calibration_by_seed.summary.csv",
+    "bytes": 1743,
+    "sha256": "9b03a3d933dd6103db3f4e45582277f8c1f21fdc89cd0d2e37e48cb917a3bb9d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/airport.metrics.csv",
+    "bytes": 1399,
+    "sha256": "da1ec4e9dd4d4f04907734ab5ad5eaa8f8c096ddc2b8ba8677601c25e0644171"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/airport.npz",
+    "bytes": 30593820,
+    "sha256": "da40a1edfeb974a963ab64d7ec9d221ce4cc82aad896b4d7eadb0a35f4a1dbba"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/airport.summary.csv",
+    "bytes": 501,
+    "sha256": "c92957e258258d0aba32aaa07f8d3e603babb6bcc90bc92e25fb1a1abbc02ef9"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/europe.metrics.csv",
+    "bytes": 1398,
+    "sha256": "04ecd4955d91c07e6b089c30e887337d1ec9805859f31dffcef9ffc04b3ae152"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/europe.npz",
+    "bytes": 423353,
+    "sha256": "017287d6b4e2bec3a7387360e80e363b5802e40a9dad03556bc1efbafd1c72d4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/europe.summary.csv",
+    "bytes": 500,
+    "sha256": "cc01dc309cb9bf837d22a262d81e65de1fe769e7286892ac0c7b11a050cfe669"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/region.metrics.csv",
+    "bytes": 1382,
+    "sha256": "d15a9747ef29501b500911178dfca4f850f824c67892a2069092f552f7986617"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/region.npz",
+    "bytes": 1715947,
+    "sha256": "b52f0d69a9a40c6ec5be9c130fbae02247dd85b8f0d9f9fac7072a10acfedb39"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/region.summary.csv",
+    "bytes": 497,
+    "sha256": "e7569755eb8c1e4ec50b71f7e6584e180d19321cf4f798ed0dc40662f38cdcb4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/state.metrics.csv",
+    "bytes": 1361,
+    "sha256": "1280c24d1c456a8cf18adbb5a4ddb76c564a86bee5d490c402323006f2d185a5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/state.npz",
+    "bytes": 11640355,
+    "sha256": "a892f99ac474f58acfb164356914e8843a68fe6af9cbea9f618f0737ee651e29"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/levels/state.summary.csv",
+    "bytes": 489,
+    "sha256": "ee5710e3f6ce03fa7aa2b645c0647e7ef23e7b8a01c6358d8e7cb322b1ef2295"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/airport/fit.json",
+    "bytes": 3603,
+    "sha256": "483f4ec36cd2f676abcc26173bd7a5610c531de847d719689e776b3c003f38a4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/airport/seed_2021.json",
+    "bytes": 8121,
+    "sha256": "744cce6d09ae824b49a2db05670a8f19a705f5ba067ef3954f260c5ebd7e14d4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/airport/seed_2021.pt",
+    "bytes": 84081,
+    "sha256": "3d1f1ad10aef7e26c9531a212943ae25885be4613d3df481ab1098a70e2616d0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/airport/seed_2022.json",
+    "bytes": 8124,
+    "sha256": "2c0ba7477e47eb83244ec49cc277182c3b61b7c31f36470cc58b98883a4e73fc"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/airport/seed_2022.pt",
+    "bytes": 84081,
+    "sha256": "d23f81b59da34f5fbfc93cc458c95883f25d08701b97bb6a2d4ab7f202791de5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/airport/seed_2023.json",
+    "bytes": 8127,
+    "sha256": "c3b8cdcdcf0f0ff421fc3f56e05015d031e6de447f112bc243ebe28543b243ec"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/airport/seed_2023.pt",
+    "bytes": 84081,
+    "sha256": "4c457789cdbb3c8510fd9cef0c757e6ea38aa2b7909d681fa7af9d1b49bb1948"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/europe/fit.json",
+    "bytes": 332,
+    "sha256": "36fd005036133e0d7691b62c95c0b06c3f396e3a0fa7ca052c4d2fdf53b47950"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/europe/seed_2021.json",
+    "bytes": 1902,
+    "sha256": "8bb9e89cd85b73388ce9d0454349c577214e9927d291ffc1e9fb2e151d54101e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/europe/seed_2021.pt",
+    "bytes": 84081,
+    "sha256": "198182e5a971e45b40f264ea0c25e008149c6ec83f1102c34a6ada4e269d9ff4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/europe/seed_2022.json",
+    "bytes": 2060,
+    "sha256": "7678709b20226a39a393566000e532a55fe19d9125a5a2874ce5ee56a9833d24"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/europe/seed_2022.pt",
+    "bytes": 84081,
+    "sha256": "311674c75b4ece4f97d9413b093c1bb393337975f5418cbe91c584ec98aa4da9"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/europe/seed_2023.json",
+    "bytes": 2059,
+    "sha256": "30ba8ad6b202fe13c11ac395d033ee5749cb092a8a9a99195d82e2ea307bac62"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/europe/seed_2023.pt",
+    "bytes": 84081,
+    "sha256": "765f5744716c8459f96ba198709b097aac8e2b140618145b6e63bcd36e8f6774"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/region/fit.json",
+    "bytes": 471,
+    "sha256": "c2b144f780144ef4b186dae7e086195d2548cb897354eb38765744340622271f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/region/seed_2021.json",
+    "bytes": 2139,
+    "sha256": "af464434ca16ef7851a3e3303fd27c31bc3e08185145738f992ef51d5d2d81bf"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/region/seed_2021.pt",
+    "bytes": 84081,
+    "sha256": "88fee2442248cf8e49fb6cd7291d73a2cf6a5b38befeeb833b1bd445b72ed512"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/region/seed_2022.json",
+    "bytes": 3257,
+    "sha256": "4c352d38e0c6a40fe249f8baedc2d0ca4df4a8993c59154e88f75f442dbb9fd0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/region/seed_2022.pt",
+    "bytes": 84081,
+    "sha256": "53104a76df4d01aaa0a41df26b1f8c6672334139eba3e16a41ac3a4f849977b2"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/region/seed_2023.json",
+    "bytes": 2058,
+    "sha256": "fe73292c6bb97f938ddf476ca7e55c04fb7bf6ba13ee789a99301dd127599453"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/region/seed_2023.pt",
+    "bytes": 84081,
+    "sha256": "0333ae7e078280f99ec5ca4b15c089d394dc28503dc36aa90427a08483ae9543"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/state/fit.json",
+    "bytes": 1543,
+    "sha256": "60a00e903e349fffa0849e9968eb9e9a70217acd5ccabb8c70268f7f9385fffb"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/state/seed_2021.json",
+    "bytes": 8125,
+    "sha256": "41c6387830963692bf25e1303506baad51d01483781c032c6357fff4343dd21d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/state/seed_2021.pt",
+    "bytes": 84081,
+    "sha256": "b125230d271cdd19d171792f915e6106182999d4ecced5957cbf421964e6a750"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/state/seed_2022.json",
+    "bytes": 6684,
+    "sha256": "8ba95f8a94f0ce3938d905a6dc67519b07f405534f943a272e20ed56db3f915c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/state/seed_2022.pt",
+    "bytes": 84081,
+    "sha256": "f1190d2d4c0d7b819cf1b17fc291fbef9093c42a3e0d757fc1ff5d2b616ac4bb"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/state/seed_2023.json",
+    "bytes": 2062,
+    "sha256": "e062e7cd21b720ab5059cbe8cbcba062f89d5f0b564612553ede475e24d0ce9d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/models/state/seed_2023.pt",
+    "bytes": 84081,
+    "sha256": "293757dac78378550f3258e937ff1f85a4a44daaba88efab5c41d37bb6039839"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/progress.json",
+    "bytes": 106,
+    "sha256": "1da62042bb303d8f069bc0b63bf0fbd301be51c5cbbb962c1f2afd9798a74d1d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/protocol.json",
+    "bytes": 1515,
+    "sha256": "d2649c9a7f69b4f37c3e2c8abe1c798e7a811734638c358313a6de635083026c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/reconciled/2.npz",
+    "bytes": 10389932,
+    "sha256": "d37741415c8f6d5e8256fa52f561784ebdaf39e3850f1c1647a2bab48b98a42d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/reconciled/3-region.npz",
+    "bytes": 10985662,
+    "sha256": "0a1b4d5b32475d6962b2ba44a52f0327674a568a373e57d2d48315257ac3d2d0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/reconciled/3-state.npz",
+    "bytes": 12682132,
+    "sha256": "9ac8c31f30cc3f3725c7cf1ebb47fda12da2678d6d53b585129c626229300e28"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/reconciled/4.npz",
+    "bytes": 13279687,
+    "sha256": "d0d66ea6399cfc9f55e30b533463c40df204e04af59abeaa81a992e48113d8ba"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/test_by_seed.metrics.csv",
+    "bytes": 5419,
+    "sha256": "c3d83b0718f40eee8f28f9c97e8dc0fc7bb04b56b72906e21b63caa6b7638c16"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/test_by_seed.npz",
+    "bytes": 14780377,
+    "sha256": "40ea2a0ecd0f1bf3404e58fa9884097f36aee4e57408ad762cf29a7d8371fdbd"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/test_by_seed.summary.csv",
+    "bytes": 1723,
+    "sha256": "3dff237dae2ad460085051567f18ae88f81a7e9491365f91c7bcd903ac214fa9"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/effect_comparison.csv",
+    "bytes": 510,
+    "sha256": "fba2745e3a80995ab0b6b90131587a9e7dcc175748d46dc15496c859f3cb6982"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/COMPLETE.json",
+    "bytes": 261,
+    "sha256": "1ae7ef7891fe576add455a8f3a1340421f8e9999f655e7bafcd06fd5ffa77ebf"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/calibration_by_seed.metrics.csv",
+    "bytes": 5420,
+    "sha256": "9c98ba69f26b667e4a59eddaa2ae485aa0a33477e6476af73fe2bdd2fd22cf93"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/calibration_by_seed.npz",
+    "bytes": 4278646,
+    "sha256": "f5e481474d7127e0658390ae36e4e44d9c9502ce10e7c2cc3503345a954e81e6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/calibration_by_seed.summary.csv",
+    "bytes": 1734,
+    "sha256": "6c5748355d7233d9a69159bc743a3bc6f3e6232f6c5026f73389901669dc46d1"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/dense_calibration_by_seed.metrics.csv",
+    "bytes": 5399,
+    "sha256": "5e8b60f693228ed3ad2b12fc01bf885601cbd25c5f169cccba5994d18e287520"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/dense_calibration_by_seed.npz",
+    "bytes": 29663482,
+    "sha256": "9625a1e70db58b0be3823cdbf79c11b2da95a8a70bf5a532f2a935973ae76485"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/dense_calibration_by_seed.summary.csv",
+    "bytes": 1731,
+    "sha256": "e8a713a45c1bb40a2a59a69650a4c3f6acce6e56aa3f0d9fd98759cfa2a6f41f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/airport.metrics.csv",
+    "bytes": 1402,
+    "sha256": "bdb5ec5fe6d76c43ebec1b778035f2cf02d2365225ac339f105b66c65e97b277"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/airport.npz",
+    "bytes": 30594017,
+    "sha256": "4400253ded9bd605604b93e9722aff3f46b8221b2431b6f3fbd49547baecd472"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/airport.summary.csv",
+    "bytes": 502,
+    "sha256": "63a546a0dddccc9420d501640499c684f83d0b3ca15dfea2535da70f73d0a070"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/europe.metrics.csv",
+    "bytes": 1384,
+    "sha256": "363213cbbede6964a169f9db2835eaea553f87436455e7de2b96e7ee55514bde"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/europe.npz",
+    "bytes": 422482,
+    "sha256": "1217f4ae2b7a28ac6804337fb8a503c45a53b275c35587f8520dc67e5b0b8dc6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/europe.summary.csv",
+    "bytes": 489,
+    "sha256": "8146117f39534eb1de5aebd3ab30d9d47e663190388fee75eda86f076130df78"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/region.metrics.csv",
+    "bytes": 1380,
+    "sha256": "2d502ab16f20e8a50e55939bb0f087326775884c652d67b56dd669bdf12b3c81"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/region.npz",
+    "bytes": 1713584,
+    "sha256": "85f93f2edf40e82fc296d02c4397dda96698d0dc61f1c4ad6a9004064858c3fe"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/region.summary.csv",
+    "bytes": 496,
+    "sha256": "72c07928963620031ba1d6732a769a82ef14bf9515b2c7a223c60dc86febb964"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/state.metrics.csv",
+    "bytes": 1354,
+    "sha256": "f1d645933c572b90e6b809c5baffd1097d9544f96d4a18bf868b671d19ffd969"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/state.npz",
+    "bytes": 11637104,
+    "sha256": "8b600203cab034a8a44bd7273c22fd32b15bcc232604ba61548b125d0b6aa41e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/levels/state.summary.csv",
+    "bytes": 491,
+    "sha256": "dfd50e6339ed18d3c608f0f311137db38a09427c86ee25f4d4836a02c2e0306a"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/airport/fit.json",
+    "bytes": 3603,
+    "sha256": "483f4ec36cd2f676abcc26173bd7a5610c531de847d719689e776b3c003f38a4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/airport/seed_2021.json",
+    "bytes": 8120,
+    "sha256": "0c2ac64b3d7036ba10ed5f59bcf84101ef6c414301adf9ea651770d0bc915a61"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/airport/seed_2021.pt",
+    "bytes": 42741,
+    "sha256": "cc3db966d6a3a784ce24d365c1ece8d8abf6693ca5fa611d3460582a16bf9706"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/airport/seed_2022.json",
+    "bytes": 8129,
+    "sha256": "c8a79e9515f5cc569bcacd7bf45a4be34971f9220c37f3aab9b34716ecd45775"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/airport/seed_2022.pt",
+    "bytes": 42741,
+    "sha256": "c72380a26e18e73556f666b2d5d7cdcbc8590cb4bb3c183406a1b123c7effa7f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/airport/seed_2023.json",
+    "bytes": 8128,
+    "sha256": "9d3b34df8d30a5ae8ccd2a21ba4149ce05319db7dca8be811043ee22929fc015"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/airport/seed_2023.pt",
+    "bytes": 42741,
+    "sha256": "0d16735c5ddb799277286c90e35d708f6d2823c0060218a3126c42c1e5a57ede"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/europe/fit.json",
+    "bytes": 332,
+    "sha256": "36fd005036133e0d7691b62c95c0b06c3f396e3a0fa7ca052c4d2fdf53b47950"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/europe/seed_2021.json",
+    "bytes": 3626,
+    "sha256": "9368912f5ffe1748e0e250403fa9f37bd3f9c3d1b9e5dea909632221018b84b2"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/europe/seed_2021.pt",
+    "bytes": 42741,
+    "sha256": "fa11fcd5f94ae0759b3a4d3d0b204cbe31d1f96447ecf7a5b1d1b2ea6ccb9fd7"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/europe/seed_2022.json",
+    "bytes": 3232,
+    "sha256": "6de9f62032fdac7212ac8e004c8e372bb197f0c95abc40c21b980f82f15cfa45"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/europe/seed_2022.pt",
+    "bytes": 42741,
+    "sha256": "5f630ab1604da27c5b47d193be8aa9a3aba8cb3c7a5a3ea33dd927ff7d6df57b"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/europe/seed_2023.json",
+    "bytes": 4913,
+    "sha256": "b34712b43dbf28a87572028de05b70c035cccf08d03e5de1ae74a6d4c9eb82c1"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/europe/seed_2023.pt",
+    "bytes": 42741,
+    "sha256": "95609da1978c8cec18ee94179944c9792c8acafa62a261ff1ee1bb5eefa39f35"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/region/fit.json",
+    "bytes": 471,
+    "sha256": "c2b144f780144ef4b186dae7e086195d2548cb897354eb38765744340622271f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/region/seed_2021.json",
+    "bytes": 6863,
+    "sha256": "ae1d31c7806879633aa50ad3e76329b9734efe4ce05ce458c0e8448cd3ef532f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/region/seed_2021.pt",
+    "bytes": 42741,
+    "sha256": "835949cd4b430a23614f7ee01267350e4f5648814bef65761d596de315113dc6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/region/seed_2022.json",
+    "bytes": 4820,
+    "sha256": "6cc7c5bfde8e702b0f59f39428b20809ef81f9efaa0cb5690696c8aae4453fc0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/region/seed_2022.pt",
+    "bytes": 42741,
+    "sha256": "d4b60023746a4491a59c73672211a3c68d7e3f47bad3c70f5d67a20ddc723a5e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/region/seed_2023.json",
+    "bytes": 4901,
+    "sha256": "a51f797ef6d412f92afde1c9a834b6bcd97dca9741f526e7a8fd5f6e17ad3b78"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/region/seed_2023.pt",
+    "bytes": 42741,
+    "sha256": "2b6dfd0786e2023b6d7084c4d990233cba7a21dcc7358da2195ad0571374ccc3"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/state/fit.json",
+    "bytes": 1543,
+    "sha256": "60a00e903e349fffa0849e9968eb9e9a70217acd5ccabb8c70268f7f9385fffb"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/state/seed_2021.json",
+    "bytes": 8109,
+    "sha256": "31fec28573546c9417059be3bdb6f24332231161e9d60277a78b2fae70ad85b1"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/state/seed_2021.pt",
+    "bytes": 42741,
+    "sha256": "f5d66ccece14121f20b1a0a871b5c0621ab7b2e5f4221cc02bd305e463212e22"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/state/seed_2022.json",
+    "bytes": 6673,
+    "sha256": "0ace7f3ed1d817e50da210d936130afc0263fa1b886e0d8e5dd900280f70d4f1"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/state/seed_2022.pt",
+    "bytes": 42741,
+    "sha256": "1189e84c5209ae3b7732b42a97d62ef2075df5055cf2bb7474da8fe6e2f527b9"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/state/seed_2023.json",
+    "bytes": 7166,
+    "sha256": "23dfa65e7ec862c1b29bc3c3a6f0141945e0151fc508c161d31fa00cc40772e4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/models/state/seed_2023.pt",
+    "bytes": 42741,
+    "sha256": "d28896ec465b8e09a88c934ae10d5eb626a9059cf4523126dd31ad78e3478fc5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/progress.json",
+    "bytes": 106,
+    "sha256": "e732474e73e50ec2b311cf833667b7272ff86a06f96df38bebb83b0175db36f5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/protocol.json",
+    "bytes": 1519,
+    "sha256": "70955d9ab5fae4db5050715912d5810cd9624c0f8d5dcec357bf65a3ba239ca6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/reconciled/2.npz",
+    "bytes": 10388696,
+    "sha256": "a9bd8057087f017ac2e8e2db727d4f6d6273d503668b6118cf8117574ed697f6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/reconciled/3-region.npz",
+    "bytes": 10984270,
+    "sha256": "b8446b67f8a40045c0e6506f3ede8bea0f038a9d1765b9821d8ae8e0532d19c6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/reconciled/3-state.npz",
+    "bytes": 12681793,
+    "sha256": "5a43c836acd7c2eafddc18c0ff8d63635ca2635d8371c025b3c423832b85b30c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/reconciled/4.npz",
+    "bytes": 13279078,
+    "sha256": "d296c4ac29958db9ff73fb883a6bcbc85cb534982bf756ce5885bc50daf28892"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_bands_2_0_7.npz",
+    "bytes": 1297870,
+    "sha256": "eebab508b8b5fff3cd5dcb4a6616a4456f53084a89b1379b3836f9be019c5c8f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_bands_2_14_21.npz",
+    "bytes": 1300278,
+    "sha256": "50ebbbccf3d689a543ee9761bd721229055dece9fb72a593b15679bb888bee9b"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_bands_2_21_28.npz",
+    "bytes": 1301230,
+    "sha256": "47836664633e7283a41c3591dbb757b9423df6a5832b15cf5427659ab28e4161"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_bands_2_7_14.npz",
+    "bytes": 1299519,
+    "sha256": "d33938e80d2d2f49d073605923f73214ea393c06b7386612a2858c5e0209a90f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_bands_4_0_7.npz",
+    "bytes": 1919200,
+    "sha256": "280eef1484937f8a26f9b42ef051c96a266c2fd4fb9c1f268c2b9fcfd710adf1"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_bands_4_14_21.npz",
+    "bytes": 1921731,
+    "sha256": "c461904e6f8d6e7de7a0c05c2eb6517ff44270e7c0a1c45c824a5b841db26dd5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_bands_4_21_28.npz",
+    "bytes": 1922772,
+    "sha256": "fad96be4268dee5e6f1ee45a14e85e01dbc32fa6e61af71cc05c52b5233054fa"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_bands_4_7_14.npz",
+    "bytes": 1920568,
+    "sha256": "9518fe6117bcc947f4a44ea693e1913602a09eee021f3019aa4bcff5009b01b1"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_h1_2_0_1.npz",
+    "bytes": 221285,
+    "sha256": "d1e4a49787192c338b6c2f15f86b66da4b9e2ed74752b8587355a7b9b9b867fa"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/daily_h1_4_0_1.npz",
+    "bytes": 379293,
+    "sha256": "12aba8d0eaa904e30a559a644a0aebac0377a6f0aad7503aaaacf4dc0684a027"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_bands_2_0_7.npz",
+    "bytes": 224695,
+    "sha256": "48d32194bb823a98713bee39617975611b56e8d7b9adc8a00c3018cc505811ef"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_bands_2_14_21.npz",
+    "bytes": 225875,
+    "sha256": "b5ecc9ad70f0a76fb7f6f6927ed3e3809286b07e4cf3aabb3a1ecb13afbd84f6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_bands_2_21_28.npz",
+    "bytes": 226187,
+    "sha256": "367baa3143bbd1f5f18d86941a5536664f44aeab09fbeedffd31ee006c61cf80"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_bands_2_7_14.npz",
+    "bytes": 225695,
+    "sha256": "7b01ddd56036b007b135d639b1d9329d1c8b98403b5b2c219f2e964f5dc8ad8c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_bands_4_0_7.npz",
+    "bytes": 385058,
+    "sha256": "f5362725eea644a3d23348dafcbc9f7c390e61e568db678c4c364f8bb4d5fec3"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_bands_4_14_21.npz",
+    "bytes": 386048,
+    "sha256": "81939d1628bf4b56b8a6cb73aa5335731437452badc5255baf4f6afb2254a33c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_bands_4_21_28.npz",
+    "bytes": 386287,
+    "sha256": "bd5b105c9c6cdce147119163fc9639bb5790ccecd0773e95a9e71ca9c2cea904"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_bands_4_7_14.npz",
+    "bytes": 385571,
+    "sha256": "d00e40fff52ab2d32a1cd00415476716df5d225b160ce7be1b14aa70f157d02b"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_h1_2_0_1.npz",
+    "bytes": 68202,
+    "sha256": "9456d0ab39bce3bef1d0b14d885380251cea942d2c4fe04a931fc5b7a7055cdd"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/sensitivity/weekly_h1_4_0_1.npz",
+    "bytes": 160938,
+    "sha256": "09777e3457aa5ae2921c986f958f4e0f4961ab7cf368b4358ab3db4af0d24b72"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/test_by_seed.metrics.csv",
+    "bytes": 5421,
+    "sha256": "487c2f38fdbc4925ba70fb773ba65e0a60f39a6a88e8e550aae8042a0be24057"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/test_by_seed.npz",
+    "bytes": 14779845,
+    "sha256": "96c717295e6103b081a0020882480c7486a4f0a98eee0acd2b2acd73d04cd1d5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/test_by_seed.summary.csv",
+    "bytes": 1730,
+    "sha256": "fb66219849cc8f7071f5e6855b3bd721640ac3b7e09ab8e975006334aa2cdded"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear_original_48_same48.npz",
+    "bytes": 1138131,
+    "sha256": "1901b4e63abfdd3638b0934118500cbfbc5e0601a4d12bfd70ec374f5fd35c13"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear_previous_additional_calibration_on_same_48_same48.npz",
+    "bytes": 1138193,
+    "sha256": "68e417629021f7cfd63c696ab40f88be1ee4ed7079c6859fa0e5a3e7a1558b89"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear_previous_reconstruction_prediction_differences.csv",
+    "bytes": 135,
+    "sha256": "0328429f9f963c9caa0456345c4878b5cd16e625f3b1fb664e8e7bcf808ce43e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear_previous_reconstruction_same48.csv",
+    "bytes": 213,
+    "sha256": "801acd78ba1334ffcc11f2f4229b94a4193b3ce7681cfa57d291c90ef1eae5ac"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/linear_sensitivity.csv",
+    "bytes": 767,
+    "sha256": "cd4659bdd6aa37549715b1c008112af2a4eb6cf53735e4c00855db08d9821b5d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/mixed_family_bootstrap_block13.npz",
+    "bytes": 8272359,
+    "sha256": "7280e3303eff6b1271ce7add223e91c3d5c174eb88423eb773160bbc34853c6a"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/mixed_family_bootstrap_block4.npz",
+    "bytes": 8260654,
+    "sha256": "0261234cb98550656f262708aeafe5f6385d74e7e17d705a7f3575ac7a2301d2"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/mixed_family_bootstrap_block8.npz",
+    "bytes": 8269226,
+    "sha256": "7f8edf5d36ab463e5011a14fc63bd409007e9f0d689033d7d6819a5db9bbf0c5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/mixed_family_intervals_signed.csv",
+    "bytes": 5664,
+    "sha256": "0a7238201d79c3a29fd24423c1c0e2c0d0474c87efc13f5a18348a96bcfb7bf9"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/COMPLETE.json",
+    "bytes": 261,
+    "sha256": "1ae7ef7891fe576add455a8f3a1340421f8e9999f655e7bafcd06fd5ffa77ebf"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/calibration_by_seed.metrics.csv",
+    "bytes": 5485,
+    "sha256": "0698d22795de27d42257696318de5ea18acf612a2dde431c8d5ddce1956e16e6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/calibration_by_seed.npz",
+    "bytes": 4277999,
+    "sha256": "a575f0233ffdc1b181f895d047f94d1136505c306c3843c38884c4e4117ad7b7"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/calibration_by_seed.summary.csv",
+    "bytes": 1748,
+    "sha256": "03f14641593cfaf331c290f2a41d7652083e7f906c84d9c291b4c9ddc6f93f5e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/dense_calibration_by_seed.metrics.csv",
+    "bytes": 5469,
+    "sha256": "c89c59da1957821df396253b0f097501c5a144c23b54bce5dbabdc387f51dd2e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/dense_calibration_by_seed.npz",
+    "bytes": 29658551,
+    "sha256": "edd456d3f2f56322a1a4713d656d35ab0a2d6bfa48f553cc343b9fdc3b1c3a23"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/dense_calibration_by_seed.summary.csv",
+    "bytes": 1743,
+    "sha256": "ee7b56be0b6fe3fd22816869ab432484009af61e749253b2915dc43148b60e32"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/airport.metrics.csv",
+    "bytes": 1408,
+    "sha256": "15d5f5cb8f1dd0e4e66118bf2432ee939ba014d3830c1ef92e2438d5928adf43"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/airport.npz",
+    "bytes": 30589664,
+    "sha256": "a315158d9ce3a6de67480734d768edd27cc9c86631a62dda635eb23158807da2"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/airport.summary.csv",
+    "bytes": 501,
+    "sha256": "d5fdd48b62371782d779ba5361021fc384ba09a092d8de860995e6d93541b0ad"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/europe.metrics.csv",
+    "bytes": 1394,
+    "sha256": "02b6fdae03b9e8e19fca16eada5f8be65f1968bd68f4c10875886155b586fada"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/europe.npz",
+    "bytes": 423832,
+    "sha256": "703d47078046bf74f7e727544b7f1902f24c4cddc412e8d6d4573d356530e6af"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/europe.summary.csv",
+    "bytes": 492,
+    "sha256": "05c68faf8fa4b1e91b2a7448c6761b5dd0c2b70da488d60bda21f4638c9bfc58"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/region.metrics.csv",
+    "bytes": 1378,
+    "sha256": "c07c00652419dc0101b0a42b2b0eb5f80daf96e554dc643f95bd3a811cea1ee6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/region.npz",
+    "bytes": 1712298,
+    "sha256": "5be7236e2cb7ea26a311dd5f54beb8b9388a542fb58fc9a9022826a3fb221845"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/region.summary.csv",
+    "bytes": 495,
+    "sha256": "b6933e46267c8cc563e227f4e782b7429ee2d106dafabe4a400dcdcfa8c27dd8"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/state.metrics.csv",
+    "bytes": 1372,
+    "sha256": "e6e6ba75ac6ea378064243745df9614511035796df872a3dc05538d8ecf0162d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/state.npz",
+    "bytes": 11633969,
+    "sha256": "3b881022b5679a3cbfd3f959caa0bc595664f44ce0e991aac6701663445cf3e0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/levels/state.summary.csv",
+    "bytes": 493,
+    "sha256": "30c1234533fd776e4e788a9b4e862a17c60dd3b2d4842df2b7bb079fe16529b0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/basis_full/audit.json",
+    "bytes": 545,
+    "sha256": "dc1bdcd2830ee3ceff675d0905fd83541fe0949ebd7242096972761bc1ec20d4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/basis_full/q_input.npy",
+    "bytes": 530112,
+    "sha256": "fabaed43535a5a6813e4d688b000afec14e9e2762b80889aa0956da3f38ad7d3"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/basis_full/q_output.npy",
+    "bytes": 3264,
+    "sha256": "be40aabc01f972448d4ac463cef7f38045c00d8746282f057a77e119535a9206"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/basis_inner/audit.json",
+    "bytes": 547,
+    "sha256": "a6db1d38570d1f15d1b14a7890053e29d0cf6117d1c2c868fa1e8273dcf3ac2d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/basis_inner/q_input.npy",
+    "bytes": 530112,
+    "sha256": "26fdc689be1eae7e5986623bb2f2a4fcc2d4e3c9abfa1ca88d685cc6159fc1a9"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/basis_inner/q_output.npy",
+    "bytes": 3264,
+    "sha256": "68fac97ca857dabc880612e7852c4907fe4a03153eb1694b9c42714d9d47a0a0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/fit.json",
+    "bytes": 3603,
+    "sha256": "483f4ec36cd2f676abcc26173bd7a5610c531de847d719689e776b3c003f38a4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/seed_2021.json",
+    "bytes": 1738,
+    "sha256": "2eb6caec2789e36222d52fcf9c67e18ce7eb56e3081383c0a8ca6a0218cea1e5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/seed_2021.pt",
+    "bytes": 27185079,
+    "sha256": "83d9620f6baa473e5cee180c584cdca339644e158fbaf0daaa9a15a0a11f524c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/seed_2022.json",
+    "bytes": 2854,
+    "sha256": "aada0f8ee3d042e428aa15933c1fceb962c83d75acdf21ad2a68c9d211916f42"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/seed_2022.pt",
+    "bytes": 27185079,
+    "sha256": "56b44f4d5b112ca7d12f538757fe52630f0d7d0d418398cb300ccc81339cdaf4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/seed_2023.json",
+    "bytes": 1820,
+    "sha256": "7157c0c57539c3c51460a877ca9b2a5a3c7fec6e789bafe05d3447858ac4d3a4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/seed_2023.pt",
+    "bytes": 27185079,
+    "sha256": "0a0c69c18614f6ad60e238296d6cf89936f46a9f4a771a4e53ec9aa10ea8346d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/basis_full/audit.json",
+    "bytes": 543,
+    "sha256": "d0a9036da1a65660b1bcc0f694a43d8534d511c10e6c5226d0cc18c4acdb286c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/basis_full/q_input.npy",
+    "bytes": 530112,
+    "sha256": "b0f2e039b83e0c7af1e715e81718252a50e06fc4804a5bf171a49a1d446c3ee6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/basis_full/q_output.npy",
+    "bytes": 3264,
+    "sha256": "0a9d61cb8cca8a55bb52490955ef9ff7224321d5d7448dccc0725810f5046cae"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/basis_inner/audit.json",
+    "bytes": 545,
+    "sha256": "5618fbb7c3179ed41f51a380c37a0461cb73d9e69e6e01667f013ccca1fbb8a6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/basis_inner/q_input.npy",
+    "bytes": 530112,
+    "sha256": "1f65bea491cb965069a7e79a9716e21082baf9b24fa8659a7c675b6a67ae0f83"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/basis_inner/q_output.npy",
+    "bytes": 3264,
+    "sha256": "49869b1fda96ca1cc9129ca46a7bd8016a254be853d7b61f2c6c2c93721a06ae"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/fit.json",
+    "bytes": 332,
+    "sha256": "36fd005036133e0d7691b62c95c0b06c3f396e3a0fa7ca052c4d2fdf53b47950"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/seed_2021.json",
+    "bytes": 1179,
+    "sha256": "b31c4beff867e1a42ca38a66fdddee63b094733d0a683aa7438c15cc05c3785d"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/seed_2021.pt",
+    "bytes": 27014263,
+    "sha256": "20d1728e94a557d63bbe63868cde5bbe07aed3bd7e240e70d57ca4cf318ed98e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/seed_2022.json",
+    "bytes": 1175,
+    "sha256": "a63b6f495bc17fdec6ab9fabece6a5dc790eff63257b27836e67d5b5e982f5d3"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/seed_2022.pt",
+    "bytes": 27014263,
+    "sha256": "dee3b9364755dace665e8900189a521cabd08954e83dbd4d2eb1f5e62bb005e3"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/seed_2023.json",
+    "bytes": 1260,
+    "sha256": "6a0a62c61981052b2fee10e163374c340446c5e9d9562f3d8b875ed9031e00c4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/europe/seed_2023.pt",
+    "bytes": 27014263,
+    "sha256": "26bb4902465880aabf6d83e2d870b5112dc6bbd2513298114bb708ab31574f6c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/basis_full/audit.json",
+    "bytes": 543,
+    "sha256": "9812849e8d1da505cce9bdc54df2e21c04dbad100dde9e403a13e630baa2d915"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/basis_full/q_input.npy",
+    "bytes": 530112,
+    "sha256": "65c0019d516750fbc5c862fa738cf0a3d1edaf5db7987142714a4a36c09e15e2"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/basis_full/q_output.npy",
+    "bytes": 3264,
+    "sha256": "73c115497385e65319aecef2d448fe2239e3629cc8ef47f6b1e2e510564e4ced"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/basis_inner/audit.json",
+    "bytes": 545,
+    "sha256": "ee0fc4ad396f3e6e566bf00dfa43d62364fcab20297b4d80831ac5cd3fb56851"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/basis_inner/q_input.npy",
+    "bytes": 530112,
+    "sha256": "04d7bf0f50192bb6ad01f9f187f0a1bd1e9d3b31594bef7474d6ac63e54eaa6f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/basis_inner/q_output.npy",
+    "bytes": 3264,
+    "sha256": "05927f2f4af81500b5297a18eec79902e70d60c4057433ad32dd0a22c1ed04bf"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/fit.json",
+    "bytes": 471,
+    "sha256": "c2b144f780144ef4b186dae7e086195d2548cb897354eb38765744340622271f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/seed_2021.json",
+    "bytes": 1180,
+    "sha256": "ce79072261c258699561adbb54358427b4f9b3d732b038f2ebd0fa45478d6c6a"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/seed_2021.pt",
+    "bytes": 27019255,
+    "sha256": "1662b618c5141e3f16de7b064a3cc937a654fc1a7227355902cac1f233c2d8db"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/seed_2022.json",
+    "bytes": 1182,
+    "sha256": "feeb80efd108994d37867079fc53154abb77166bdc47bb4f472445a45cf212ce"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/seed_2022.pt",
+    "bytes": 27019255,
+    "sha256": "982778b217c47df93351684279f5b5f8c012e345495d0ca675d448a4680d02ee"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/seed_2023.json",
+    "bytes": 1100,
+    "sha256": "32455dba27fd3d52ca6b5512b143e7952eeaa49eaacc6f52d632cc7ebc3029a0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/region/seed_2023.pt",
+    "bytes": 27019255,
+    "sha256": "d5582c1424a5ec96ac3b99d19f95fa307d4404b7fe13249ef0447bcada1c71f7"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/basis_full/audit.json",
+    "bytes": 541,
+    "sha256": "e653deb4e361bdc04068506a0c734ae92b1f05b3ae2cf2341ba560141560ddb3"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/basis_full/q_input.npy",
+    "bytes": 530112,
+    "sha256": "3de2936c4918b28ff7b82677d1eb8ce68115660a51cf1c7a358f05297e709efd"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/basis_full/q_output.npy",
+    "bytes": 3264,
+    "sha256": "487fa4809c2b315ebb63c22c5466b24380feaf8a4fbcaf8c23f672c4718396d7"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/basis_inner/audit.json",
+    "bytes": 543,
+    "sha256": "ba2076f1227cded4b42631e934e193a0f670d9d4fad252e4818e6b75adc4892a"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/basis_inner/q_input.npy",
+    "bytes": 530112,
+    "sha256": "f853e1d6b40e0fb45f2043600ef97ba07e9024ae045ab994b3377105015293e7"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/basis_inner/q_output.npy",
+    "bytes": 3264,
+    "sha256": "7b38aea91ba243bb4e03a7a5e89e64f46fc72037173328c8a6c08dd39c472008"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/fit.json",
+    "bytes": 1543,
+    "sha256": "60a00e903e349fffa0849e9968eb9e9a70217acd5ccabb8c70268f7f9385fffb"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/seed_2021.json",
+    "bytes": 1258,
+    "sha256": "0c56897ddacab503924499d5f8aeb23287eb74073c793a95080760913a3cc5f0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/seed_2021.pt",
+    "bytes": 27063863,
+    "sha256": "6a77e0f38bef7b3d1408bc4ad278e89e1e64525239d423a2c342b0bda0aad4fa"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/seed_2022.json",
+    "bytes": 1176,
+    "sha256": "8640ea145170928ae24e1f9dd8fe7f2ec3a8c12351a6895e2e423730ff759305"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/seed_2022.pt",
+    "bytes": 27063863,
+    "sha256": "705345d82e0454b21874089a7af405e4f9c3c48e8d51c97ca054d10516fec428"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/seed_2023.json",
+    "bytes": 1895,
+    "sha256": "5f9a872b48a5bbc4f36a991660badc6fe23bfd1cb07d8288e92c9405519fd5fa"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/state/seed_2023.pt",
+    "bytes": 27063863,
+    "sha256": "17cac751fa6fba68ad2f96104dc0a24503b867ff347f27a7eaaf312e83876867"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/progress.json",
+    "bytes": 106,
+    "sha256": "56e4eb7d222605d31f96ad6620e7867ac64a950870ef12d2913327ba8db2ce34"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/protocol.json",
+    "bytes": 1515,
+    "sha256": "d36372ebd9ca4b1c9f7a6365d31fe1df033301883dc20d617100bd8f1c323a25"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/reconciled/2.npz",
+    "bytes": 10389713,
+    "sha256": "288f4e50381c7a8a4847af9b900c8a6281ea6ac89e18b6ffc29aaeef7d446c4b"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/reconciled/3-region.npz",
+    "bytes": 10985764,
+    "sha256": "0085bf163f47f851193e9a018917f513a9e787072f2a8c29ebacbb62e88328e1"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/reconciled/3-state.npz",
+    "bytes": 12683568,
+    "sha256": "acfbe35280589d24d6c0a6b8529bd1dd1b526eceb0cdaf2774bc1872b119073c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/reconciled/4.npz",
+    "bytes": 13280953,
+    "sha256": "3a1500db74e7d5448b03ca858b8bf670ac16631d5fe79fc8740742c69888f506"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/test_by_seed.metrics.csv",
+    "bytes": 5439,
+    "sha256": "663040973248d02b27b792d5d66cb79aa961c66dc47213f78a6739cb4d6d4258"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/test_by_seed.npz",
+    "bytes": 14778729,
+    "sha256": "3a541ef10d23fe90754f6b112b830b3d7c1e39554e99aca01a48513e2de55db7"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/test_by_seed.summary.csv",
+    "bytes": 1721,
+    "sha256": "ec9bf8f5f8e87cee3c9517469b88a50385c2d7ab6e165745dcfd0235a06de02f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun/rerun_metrics.csv",
+    "bytes": 953,
+    "sha256": "e2c5f71cef864bdf3e75f29e46d8eeed9e11fd7cb4b5ead0cdd88f8070bec409"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/rerun_models.py",
+    "bytes": 5505,
+    "sha256": "af3bd0c4f361472a32b1a4d4207775b93b0b659ff8c6be685d979b43784be219"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/review_followthrough.py",
+    "bytes": 2939,
+    "sha256": "8c036da7f35853c294f60648b19c1df8e4ef234bcf267b7561d92d36b63b667a"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/BOOTSTRAP_COMPLETE.json",
+    "bytes": 291,
+    "sha256": "52e0e76205dcfc56bb1904dd158ad2e0d354f3441e7148565e9019b00c13149f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/actual_metrics.csv",
+    "bytes": 3071,
+    "sha256": "e51f816b74944cb1b0d297b086bc93a84196f6420d22f058f0b0202b4d0a589c"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/baseline_4000_signed.csv",
+    "bytes": 2421,
+    "sha256": "cdf5525d5ef67f01bcd92301510b9a23f0a6ae47cd7ebad09a1184c688bde766"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_block13_seed20261111.npz",
+    "bytes": 10898984,
+    "sha256": "99aaab1ca6b5255884141a7aecbc4ca5b5995ebb261eabdb86d27e59b09b1a26"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_block13_seed20261112.npz",
+    "bytes": 10898997,
+    "sha256": "657bd92649823d70f178d5b22c8cfb97f41bb073337d6a5e5a11cc45f7e7d346"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_block13_seed20261113.npz",
+    "bytes": 10898344,
+    "sha256": "f4e0800e554e1acf1b651afb1ba845e2a3ad03c32e2c578bf30d76f7266c2835"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_block4_seed20261111.npz",
+    "bytes": 14797019,
+    "sha256": "237472a1cccbda9694e7cafe16547db04ac69fd822ee3d7950f83235900882b5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_block4_seed20261112.npz",
+    "bytes": 14797280,
+    "sha256": "b094c8c0fa5c3337d63cae760219fad3025586e727aa813cf8dbb4a0e0ba1bb1"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_block4_seed20261113.npz",
+    "bytes": 14796848,
+    "sha256": "6366b72f623c82d1f3745f2cce48305edffc3c20762bb175ff2f5f925f3f3e9a"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_block8_seed20261111.npz",
+    "bytes": 12062388,
+    "sha256": "03bf6178cc5bc24e44eb67ab6bd7a8f28f4a1a6f4093db8889c75511cd7ce6d2"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_block8_seed20261112.npz",
+    "bytes": 12062075,
+    "sha256": "fa3ff3cac30bbbf27443385c72a926ebbf2c04a57c8197ddee73a45245e6f513"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_block8_seed20261113.npz",
+    "bytes": 12061631,
+    "sha256": "b0ecb2c25fa06f17172526980d68e4d2a4f117e4cf82187952bd530077cc1001"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_inputs.npz",
+    "bytes": 15796,
+    "sha256": "41a77c33efdacbb0e0221461496db8a57c3aef66d5f50f25223c3953d689b07f"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/bootstrap_stability_signed.csv",
+    "bytes": 10774,
+    "sha256": "46bac5bb61a4a48c2b346b969cd354b93f20b7f5a13707474863952b58507897"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/case_balances.csv",
+    "bytes": 911,
+    "sha256": "6d7ac6b5c7a30bb5ae04ec3cdba7d3f858a2ace35c5f3be5cf885f3a400ba116"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/claim_evidence.csv",
+    "bytes": 918,
+    "sha256": "74105c5ac734c1f8098ff855bcf9877201da41b3892b9535f7bb1c5fe34448fc"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/figure_audit.json",
+    "bytes": 2549,
+    "sha256": "a79ae22bd283b885900bbbe84559ba10b74efb40483366c9eb32b354748e7285"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/figure_text_audit.json",
+    "bytes": 88,
+    "sha256": "ae9c87f6d2b62c1d0d45432e2063f8edb2990c8d9bbdb148433942b578fde6cb"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/mapping_and_table_verification.json",
+    "bytes": 207,
+    "sha256": "53c35d69bb91e39fe711a8afde44d82e22b3be86916d03fa0a95ad5facddfcd3"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/new_period_inventory.json",
+    "bytes": 380,
+    "sha256": "28dd749f74d0cf89989f4f64e6e945793578896446115f5d37a6b5ea77572335"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/new_seed_bundle_inventory.json",
+    "bytes": 1468,
+    "sha256": "3a3b4ab79aad4bddc928afee39c77f0d30aab2729ca2b511c4901920240afbd0"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/original_checkpoint_inventory.json",
+    "bytes": 10094,
+    "sha256": "8a02aef782f2f58dc3dae3bf4dc677dc8fd48e7fb351dce25d303176c9c7bb4e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/other_local_traffic_dates.json",
+    "bytes": 701,
+    "sha256": "9f66619660695cd7ba0747a2a127ecfefe8bfaafd171d45e755131869e65783e"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/random_comparison.csv",
+    "bytes": 8921,
+    "sha256": "74342f437d80d9d0a93d506b563c617c395599ccbba91454a3b1f4d678564ba5"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/raw_panel_used.npz",
+    "bytes": 817314,
+    "sha256": "2764c64a8c3dcbad1f96039072362236ea841c37e88f6b4e04b120e2be5f1fb4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/reproduction_index.csv",
+    "bytes": 232872,
+    "sha256": "f529beccc8251828223c598fa781e38499cfc356c5f2c9302a7872cc125a0032"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/sensitivity_signed.csv",
+    "bytes": 3151,
+    "sha256": "82f1cd543992a7f72a73373c0ccc9831a5f6db7d5721fe4709a7ae6ead0845e6"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/source_hashes.json",
+    "bytes": 8554,
+    "sha256": "64f0c3cc800bc5f60dada1daff9954a16b3ad580a573f1d4a6b29e4780f5b8a3"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/upstream_integrity.json",
+    "bytes": 47,
+    "sha256": "82e605b061368cfaf8cfb1f13e0705c64f26a96dd24457d39d6de4546d1c3e68"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/wording_hits.json",
+    "bytes": 806,
+    "sha256": "c25854e678c87b95eace7d490e581b8864b230f7cf8680fca1333686ce5503d9"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/saved_checks/xgboost_quality_verified.csv",
+    "bytes": 100,
+    "sha256": "aa49e9ee6b5d906988793d4f80eb85c43e92f31d62ac9a7155aba5485810a169"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/static_verification.json",
+    "bytes": 1009,
+    "sha256": "ad369745791cdd9172e5ed15855b4e801f6f1bd7d8c43915d4d95059f353c588"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/verify_saved.py",
+    "bytes": 6585,
+    "sha256": "713721a8802ea8057fb7d106c77ebad1ae5ba70baff501c698c228b3faf151f4"
+  },
+  {
+    "path": "outputs/atm_feedback3_accuracy_review_20261116/verify_static.py",
+    "bytes": 4087,
+    "sha256": "aa291ea4ae2ab99e48c64ef964b9dbe3cee301951ad666fc6da383bf61b3e9f7"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "file_count": 6739,
+  "total_bytes": 7179968599,
+  "lfs_files": 3355,
+  "lfs_unique_content_bytes": 5788535257,
+  "regular_git_bytes": 109254927,
+  "external_symlinks": [],
+  "oversized_non_lfs_files": [],
+  "reproduction_index_entries": 1818,
+  "active_paper_assets": 65,
+  "current_artifact_revision": "main_layout_precision_20261116",
+  "current_artifact_hashes_checked": 168,
+  "tests": {
+    "portable_smoke": "See PACKAGE_TESTS.md",
+    "saved_prediction_metrics": "See PACKAGE_TESTS.md"
+  },
+  "upload_performed": false,
+  "git_initialized": false,
+  "scientific_artifacts_edited": false,
+  "final_publication_review_complete": false
+}

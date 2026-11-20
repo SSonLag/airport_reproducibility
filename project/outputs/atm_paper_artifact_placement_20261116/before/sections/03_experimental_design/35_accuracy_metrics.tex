@@ -1,0 +1,98 @@
+\subsection{Accuracy Metrics and Uncertainty Estimation}
+\label{subsec:accuracy-metrics}
+Base forecasts are evaluated using weighted absolute percentage error (WAPE), mean absolute error (MAE), and root mean squared error (RMSE). Reconciliation and hierarchy comparisons use WAPE. For origin set $\mathcal O$, horizon set $\mathcal H$, and node set $L$ at the evaluation level, WAPE for method $a$ is:
+\begin{equation}
+\begin{aligned}
+D_L&=\sum_{o\in\mathcal O}\sum_{h\in\mathcal H}\sum_{i\in L}|y_{o+h,i}|,\\
+\mathrm{WAPE}^{(a)}_L
+&=\frac{100}{D_L}\sum_{o\in\mathcal O}\sum_{h\in\mathcal H}\sum_{i\in L}
+|y_{o+h,i}-\hat y^{(a)}_{o,h,i}|.
+\end{aligned}
+\label{eq:wape}
+\end{equation}
+Airport-level WAPE sums absolute errors and observed movements across airports, origins, and horizons before taking their percentage ratio. State and Region use the node sets at their respective levels; Total uses the single total series. Forecasts of the same target date issued at different origins are evaluated as separate issued forecasts. With $N_L=|\mathcal O||\mathcal H||L|$, MAE and RMSE are:
+\begin{equation}
+\begin{aligned}
+\mathrm{MAE}^{(a)}_L
+&=\frac{1}{N_L}\sum_{o\in\mathcal O}\sum_{h\in\mathcal H}\sum_{i\in L}
+|y_{o+h,i}-\hat y^{(a)}_{o,h,i}|,\\
+\mathrm{RMSE}^{(a)}_L
+&=\left[\frac{1}{N_L}\sum_{o\in\mathcal O}\sum_{h\in\mathcal H}\sum_{i\in L}
+(y_{o+h,i}-\hat y^{(a)}_{o,h,i})^2\right]^{1/2}
+\end{aligned}
+\label{eq:mae-rmse}
+\end{equation}
+MAE and RMSE are measured in movement counts. These measures summarize different features of predictive error, making the evaluation criterion part of the model comparison \citep{hyndman2006accuracy}.
+
+\paragraph{Changes in error}
+For Base B and reconciliation method R within a model, the change is defined as:
+\begin{equation}
+\Delta\mathrm{WAPE}_L=\mathrm{WAPE}^{\mathrm R}_L-\mathrm{WAPE}^{\mathrm B}_L.
+\label{eq:delta-wape}
+\end{equation}
+For hierarchy comparisons, the reference is two-level MinT-S, and the change under expanded structure $k$ is:
+\begin{equation}
+\begin{aligned}
+\Delta_L(k;2)
+&=\mathrm{WAPE}^{\mathrm{MinT\text{-}S},k}_L
+ -\mathrm{WAPE}^{\mathrm{MinT\text{-}S},2}_L.
+\end{aligned}
+\label{eq:hierarchy-contrast}
+\end{equation}
+Here, $k$ denotes State addition, Region addition, or the full hierarchy. Negative changes indicate lower error and positive changes indicate higher error. WAPE is measured in percent and changes in percentage points (pp). Differences are computed before rounding.
+
+\paragraph{Difference between level-specific error changes}
+For Base model $f$, the paired contrast is:
+\begin{equation}
+A_f=\Delta_{\mathrm{Total},f}(4;2)
+    -\Delta_{\mathrm{Airport},f}(4;2).
+\label{eq:level-gain-contrast}
+\end{equation}
+A negative $A_f$ indicates a more favorable change at Total: a larger decrease or smaller increase in WAPE. Total sums the same nonnegative airport observations, so the WAPE denominators at Airport and Total are equal for common origins and horizons. Both changes therefore use the same observed-volume denominator.
+
+\paragraph{Cancellation accounting}
+For coherent forecasts, errors at airports can offset when summed. With the same observed-volume denominator at the two common levels, define the cancellation gap as:
+\begin{equation}
+\begin{aligned}
+C_{k,f}&=\mathrm{WAPE}_{\mathrm{Airport},k,f}
+        -\mathrm{WAPE}_{\mathrm{Total},k,f},\\
+A_f&=C_{2,f}-C_{4,f},\\
+\Delta_{\mathrm{Total},f}(4;2)
+ &=\Delta_{\mathrm{Airport},f}(4;2)+A_f.
+\end{aligned}
+\label{eq:cancellation}
+\end{equation}
+The Total error change equals the Airport error change plus the paired contrast. An increase in the cancellation gap contributes negatively to $A_f$. Reporting both level-specific changes retains their separate directions and magnitudes.
+
+\paragraph{Airport-level coverage of improvement}
+For airport $i$, define the paired change as:
+\begin{equation}
+d_i^{(k;2)}=\mathrm{WAPE}^{\mathrm{MinT\text{-}S},k}_i
+-\mathrm{WAPE}^{\mathrm{MinT\text{-}S},2}_i.
+\label{eq:airport-hierarchy-gain}
+\end{equation}
+With tolerance $\epsilon=10^{-8}\,\mathrm{pp}$, coverage is defined as:
+\begin{equation}
+\begin{aligned}
+N_{\mathrm{imp}}^{(k)}&=\sum_{i=1}^{m}\mathbf 1\{d_i^{(k;2)}<-\epsilon\},\\
+N_{\mathrm{worse}}^{(k)}&=\sum_{i=1}^{m}\mathbf 1\{d_i^{(k;2)}>\epsilon\},\\
+N_{\mathrm{near}}^{(k)}&=m-N_{\mathrm{imp}}^{(k)}-N_{\mathrm{worse}}^{(k)}.
+\end{aligned}
+\label{eq:improved-airports}
+\end{equation}
+The main table reports improved counts and percentages, the median airport-specific change, and the interquartile range (IQR), defined as the 75th percentile minus the 25th percentile. Medians and IQRs are in pp. Improvement percentages weight airports equally; Airport WAPE weights errors by observed movement volume. Detailed quartiles and counts, including Base-relative coverage, appear in the appendix.
+
+\paragraph{Seed variability and ensemble accuracy}
+For the seed forecasts defined in Section~\ref{subsec:base-models}, WAPE, MAE, and RMSE are computed individually and summarized by their mean and sample standard deviation in \ref{app:seed-variability-and-intervals}. Seed-wise reconciled accuracy is computed by applying the common matrix estimated from the ensemble errors in 2022 to each seed forecast.
+
+\paragraph{Uncertainty in the hierarchy contrast}
+Block resampling preserves local temporal dependence within evaluation-origin sequences \citep{lahiri2003resampling}. Uncertainty in $\Delta_L(4;2)$ is assessed using 4,000 paired circular moving block bootstrap replications with blocks of eight origins. Block lengths of four and 13 origins are included as sensitivity settings. Each replication applies the same resampled origins to both structures and retains all horizons and airports within an origin. WAPE changes at Airport and Total are recomputed from the same resampled origins. Their difference gives a paired draw of $A_f$, preserving dependence between levels as well as between structures. Individual 95\% percentile intervals are computed for the error changes and their paired difference using bootstrap seed 20261106. Resampling the model contrasts jointly retains their dependence for simultaneous assessment \citep{westfall1993resampling}. Joint inference on the 11 model-specific $A_f$ contrasts uses a centered, non-studentized maximum-absolute bootstrap error, with 4,000 paired replications and seed 20261111. For replication $b$, the simultaneous interval is defined as:
+\begin{equation}
+\begin{aligned}
+M^{*(b)}&=\max_{f=1,\ldots,11}|A_f^{*(b)}-A_f|,\\
+q_{.95}&=Q_{.95}\{M^{*(b)}\}_{b=1}^{4000},\\
+I_f^{\mathrm{sim}}&=[A_f-q_{.95},\ A_f+q_{.95}].
+\end{aligned}
+\label{eq:simultaneous}
+\end{equation}
+Each block length defines a separate family of 11 contrasts. Eight origins is the primary setting; four and 13 assess sensitivity. These approximate intervals summarize evaluation-period variation conditional on fixed forecasts and reconciliation matrices.

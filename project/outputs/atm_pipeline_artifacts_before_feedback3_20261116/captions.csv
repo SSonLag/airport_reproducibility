@@ -1,0 +1,24 @@
+id,type,caption,placement,reading
+T01_forecasting,table,Base forecasting accuracy,4.1,
+S01_base_intermediate,table,Base accuracy at intermediate levels,appendix A,
+T02_minimal,table,Two-level reconciliation WAPE (\%) and MinT-S gap (pp),4.2,
+T03_expansion,table,MinT-S accuracy by hierarchy and gains from two to four levels,4.3,
+T04_heterogeneity,table,Airport-specific gains relative to two-level MinT-S,4.4,
+S02_seed_common,table,Seed-wise base accuracy: Airport and Sample total,appendix C,
+S03_seed_intermediate,table,Seed-wise base accuracy: State and Region,appendix C,
+S04_A_simultaneous,table,Paired gain contrast and approximate simultaneous 95\% intervals (pp),4.3 or appendix C,
+S05_intervals_airport,table,Airport hierarchy gain and individual 95\% intervals (pp),appendix C,
+S05_intervals_europe,table,Sample total hierarchy gain and individual 95\% intervals (pp),appendix C,
+S06_random_full,table,Actual and random four-level hierarchies,random comparison appendix,
+S07_sensitivity,table,Reconciliation-estimation sensitivity: two-to-four-level gains (pp),sensitivity appendix,
+S08_negative_mints,table,Negative MinT-S airport forecasts and diagnostic zeroing effects,appendix diagnostic,
+S09_negative_gain_sensitivity,table,Hierarchy gains before and after coherent diagnostic zeroing (pp),appendix diagnostic,
+F01_level_gains,figure,"Gains from two to four levels and paired differences in gains. Intervals are individual 95% percentile and approximate simultaneous 95% intervals for 11 model contrasts, using eight-origin blocks and 4,000 replications.",4.3 main,"왼쪽은 두 수준의 개선량, 오른쪽은 A와 개별·동시 구간. 양수 A와 양쪽 수준의 개선을 구분한다."
+F04_airport_distribution,figure,Airport-specific WAPE gains from two levels to each expanded hierarchy. Horizontal ranges vary across model panels.,4.4 appendix or main alternative,71개 공항의 개선량 누적분포로 중앙값·IQR과 개선 공항 수의 관계를 읽는다.
+F05_calibration_sensitivity,figure,Sensitivity of two-to-four-level gains to calibration origins and weighting. All cells evaluate 28 forecast horizons; h=1 refers to matrix estimation.,sensitivity main,48/330 원점과 h1/구간별 추정의 조합. ETS·XGBoost·Linear 세 모형만 해당한다.
+F06_airport_thresholds,figure,"Airport improvement coverage under four gain thresholds, from two to four levels. Thresholds are in percentage points.",appendix,τ 변화에 따른 개선·유사·악화 비율. 학습 seed나 배치의 변동 그림이 아니다.
+F02_random_distributions_1,figure,Actual geographic and 30 matched random hierarchies. Stars identify actual WAPE; boxes show random quartiles and medians; the dashed line is the fixed two-level reference.,random comparison appendix,"별을 점선과 비교하면 2계층 대비 효과, 상자와 비교하면 실제 지리적 구성의 상대적 위치다. 패널별 y축은 다르다."
+F02_random_distributions_2,figure,Actual geographic and 30 matched random hierarchies. Stars identify actual WAPE; boxes show random quartiles and medians; the dashed line is the fixed two-level reference.,random comparison appendix,"별을 점선과 비교하면 2계층 대비 효과, 상자와 비교하면 실제 지리적 구성의 상대적 위치다. 패널별 y축은 다르다."
+F02_random_distributions_3,figure,Actual geographic and 30 matched random hierarchies. Stars identify actual WAPE; boxes show random quartiles and medians; the dashed line is the fixed two-level reference.,random comparison appendix,"별을 점선과 비교하면 2계층 대비 효과, 상자와 비교하면 실제 지리적 구성의 상대적 위치다. 패널별 y축은 다르다."
+F03_geographic_advantage,figure,"Geographic advantage over the random mean (pp). Counts show random mappings with lower WAPE than the actual hierarchy, using a tolerance of 1e-8 pp.",random comparison main,이번 최종본은 인계 정의에 맞춰 평균−실제를 사용한다. 이전 G13의 중앙값−실제와 구분한다. 둘째 줄은 실제보다 우수한 배치 수다.
+F07_negative_diagnostics,figure,Negative airport forecast rates and diagnostic WAPE reductions after nodewise zeroing. Values refer to actual-hierarchy MinT-S forecasts.,appendix only,음수의 발생 빈도와 제거 가능한 WAPE를 구분한다. 전체 공항 영향과 개별 공항 집중은 S08 및 affected-node CSV를 함께 읽는다.

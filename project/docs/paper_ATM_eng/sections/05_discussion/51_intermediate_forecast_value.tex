@@ -1,0 +1,26 @@
+\subsection{Value of Intermediate Geographic Forecasts}
+\label{subsec:intermediate-forecast-value}
+The common Airport--Total comparison identifies where intermediate forecasts contribute to a coherent demand outlook. Under the primary MinT-S setting, adding State and Region produces more consistent error reductions at Total than at Airport. This pattern places much of the observed value in the aggregate volume forecast, while the Airport results describe how the same reconciled set performs across its constituent locations.
+
+The accuracy contribution varies with the levels included (Figure~\ref{fig:composition-changes}). XGBoost benefits most from +State, while +Region raises Total error above the Minimal reference. Full improves on Minimal but gives higher error than +State alone. DLinear also favors different intermediate sets at Airport and Total, and the Full hierarchy raises both errors for SARIMA and NLinear. These comparisons make the choice of intermediate forecasts an empirical part of hierarchy design, alongside the combination method. Common-target comparisons in earlier research provide the basis for evaluating such alternatives \citep{zhang2025clustering}.
+
+For coherent forecasts, Total error reflects the signed balance of airport errors, whereas Airport WAPE accumulates their absolute magnitudes. DLinear's aggregate reduction accompanies little change in Airport WAPE, illustrating the contribution of a changed error balance across airports. NLinear has a more favorable Total change while errors rise at both levels. The two level-specific changes and their paired contrast therefore describe complementary aspects of the result. The observed changes are related by:
+\begin{equation}
+\Delta_{\mathrm{Total},f}=\Delta_{\mathrm{Airport},f}+A_f.
+\label{eq:discussion-error-accounting}
+\end{equation}
+
+Figure~\ref{fig:airport-total-performance} places the four hierarchy compositions on the same absolute-accuracy scale. XGBoost with +State has lower Total WAPE than the ETS and SARIMA BU benchmarks, while both benchmarks have lower Airport WAPE. LSTM improves with the Full hierarchy but retains larger errors than the other models. These comparisons distinguish improvements within a model from accuracy relative to strong forecasting alternatives.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.60\textheight,keepaspectratio]{figures/discussion/C04_airport_total_performance.pdf}
+\caption{Airport and Total WAPE under four MinT-S hierarchy compositions in the primary evaluation period. Stars show ETS and SARIMA BU benchmarks. Panel (b) enlarges the central range. Lower values on both axes indicate higher accuracy.}
+\label{fig:airport-total-performance}
+\end{figure}
+
+These forecasts address two linked planning quantities: the scale of expected movements and their spatial distribution. The NOP combines network and local capacity planning, and its rolling seasonal plan updates traffic expectations at network, ACC, and airport levels \citep{eurocontrolNOP2026medium,eurocontrolNOP}. A coherent outlook supplies a common volume scenario against which local demand expectations can be assessed. With a fixed capacity reference in compatible units, forecast-demand error translates into capacity-margin error of the same magnitude and opposite sign. Connecting forecasts to the relevant resources and operational units makes this relationship useful for a specific planning decision.
+
+The hierarchy comparison consequently informs which demand outlook to use for the planning objective. Aggregate-focused preparation can prioritize Total accuracy while monitoring the airport distribution; airport-focused preparation can prioritize local accuracy within the coherent set. Evaluating the intermediate forecast set against both objectives makes its contribution to the common outlook explicit.
+
+\FloatBarrier

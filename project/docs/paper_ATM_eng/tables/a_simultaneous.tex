@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Paired level contrasts and approximate simultaneous 95\% intervals (pp)}
+\label{tab:artifact-S04-A-simultaneous}
+\fitbox{\begin{tabular}{lrrrr}
+\toprule
+Model & $A$ & Block 4 & Block 8 & Block 13 \\
+\midrule
+ETS & +0.000650 & $[-0.210766, +0.212066]$ & $[-0.236650, +0.237950]$ & $[-0.244684, +0.245983]$ \\
+SARIMA & +0.010464 & $[-0.200952, +0.221880]$ & $[-0.226836, +0.247765]$ & $[-0.234869, +0.255798]$ \\
+Ridge & -0.202151 & $[-0.413567, +0.009265]$ & $[-0.439451, +0.035149]$ & $[-0.447485, +0.043182]$ \\
+Lasso & -0.170961 & $[-0.382377, +0.040455]$ & $[-0.408261, +0.066339]$ & $[-0.416294, +0.074372]$ \\
+XGBoost & -0.143120 & $[-0.354536, +0.068296]$ & $[-0.380420, +0.094180]$ & $[-0.388453, +0.102213]$ \\
+LSTM & -0.689886 & $[-0.901302, -0.478470]$ & $[-0.927186, -0.452586]$ & $[-0.935219, -0.444553]$ \\
+Linear & -0.243719 & $[-0.455135, -0.032303]$ & $[-0.481019, -0.006419]$ & $[-0.489053, +0.001614]$ \\
+NLinear & -0.111354 & $[-0.322770, +0.100062]$ & $[-0.348654, +0.125946]$ & $[-0.356687, +0.133979]$ \\
+DLinear & -0.456595 & $[-0.668011, -0.245179]$ & $[-0.693895, -0.219295]$ & $[-0.701928, -0.211261]$ \\
+OLinear & -0.530286 & $[-0.741702, -0.318870]$ & $[-0.767586, -0.292986]$ & $[-0.775619, -0.284953]$ \\
+TimeMixer & -0.144151 & $[-0.355567, +0.067265]$ & $[-0.381451, +0.093149]$ & $[-0.389484, +0.101182]$ \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\begin{minipage}{\linewidth}\scriptsize Intervals use 100,000 paired replications and RNG seed 20261111. Each block length defines a separate family of 11 contrasts. Eight-origin blocks are primary.\end{minipage}
+\end{table}

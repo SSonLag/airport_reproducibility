@@ -1,0 +1,59 @@
+% Dependencies: booktabs, graphicx; expansion additionally xcolor with table option.
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Negative MinT-S airport forecasts and diagnostic zeroing effects}
+\label{tab:artifact-S08-negative-mints}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+Model & Structure & Negative count & Rate (\%) & Minimum & WAPE gain (pp) \\
+\midrule
+ETS & 2 levels & 0 & 0.00000 & 9.859 & 0.000000 \\
+ETS & 3-State & 0 & 0.00000 & 9.477 & 0.000000 \\
+ETS & 3-Region & 0 & 0.00000 & 9.803 & 0.000000 \\
+ETS & 4 levels & 0 & 0.00000 & 9.240 & 0.000000 \\
+SARIMA & 2 levels & 337 & 0.10212 & -5.001 & 0.000253 \\
+SARIMA & 3-State & 269 & 0.08151 & -16.851 & 0.000335 \\
+SARIMA & 3-Region & 285 & 0.08636 & -16.354 & 0.000370 \\
+SARIMA & 4 levels & 271 & 0.08212 & -23.881 & 0.000447 \\
+Ridge & 2 levels & 0 & 0.00000 & 18.039 & 0.000000 \\
+Ridge & 3-State & 0 & 0.00000 & 17.974 & 0.000000 \\
+Ridge & 3-Region & 0 & 0.00000 & 15.205 & 0.000000 \\
+Ridge & 4 levels & 0 & 0.00000 & 15.792 & 0.000000 \\
+Lasso & 2 levels & 0 & 0.00000 & 13.663 & 0.000000 \\
+Lasso & 3-State & 0 & 0.00000 & 13.022 & 0.000000 \\
+Lasso & 3-Region & 0 & 0.00000 & 10.425 & 0.000000 \\
+Lasso & 4 levels & 0 & 0.00000 & 10.083 & 0.000000 \\
+XGBoost & 2 levels & 0 & 0.00000 & 2.595 & 0.000000 \\
+XGBoost & 3-State & 1 & 0.00030 & -11.696 & 0.000009 \\
+XGBoost & 3-Region & 23 & 0.00697 & -15.696 & 0.000086 \\
+XGBoost & 4 levels & 11 & 0.00333 & -27.962 & 0.000068 \\
+LSTM & 2 levels & 0 & 0.00000 & 38.659 & 0.000000 \\
+LSTM & 3-State & 0 & 0.00000 & 34.450 & 0.000000 \\
+LSTM & 3-Region & 0 & 0.00000 & 18.972 & 0.000000 \\
+LSTM & 4 levels & 0 & 0.00000 & 38.836 & 0.000000 \\
+Linear & 2 levels & 12 & 0.00364 & -9.991 & 0.000036 \\
+Linear & 3-State & 12 & 0.00364 & -3.528 & 0.000019 \\
+Linear & 3-Region & 15 & 0.00455 & -10.093 & 0.000046 \\
+Linear & 4 levels & 17 & 0.00515 & -4.833 & 0.000027 \\
+NLinear & 2 levels & 7 & 0.00212 & -3.218 & 0.000005 \\
+NLinear & 3-State & 3 & 0.00091 & -4.929 & 0.000004 \\
+NLinear & 3-Region & 3 & 0.00091 & -6.583 & 0.000006 \\
+NLinear & 4 levels & 2 & 0.00061 & -6.843 & 0.000007 \\
+DLinear & 2 levels & 6 & 0.00182 & -4.212 & 0.000011 \\
+DLinear & 3-State & 64 & 0.01939 & -20.803 & 0.000291 \\
+DLinear & 3-Region & 47 & 0.01424 & -13.621 & 0.000175 \\
+DLinear & 4 levels & 63 & 0.01909 & -16.125 & 0.000260 \\
+OLinear & 2 levels & 238 & 0.07212 & -24.724 & 0.000938 \\
+OLinear & 3-State & 204 & 0.06182 & -25.247 & 0.000949 \\
+OLinear & 3-Region & 393 & 0.11909 & -32.432 & 0.002027 \\
+OLinear & 4 levels & 338 & 0.10242 & -30.621 & 0.001745 \\
+TimeMixer & 2 levels & 0 & 0.00000 & 8.285 & 0.000000 \\
+TimeMixer & 3-State & 0 & 0.00000 & 3.755 & 0.000000 \\
+TimeMixer & 3-Region & 0 & 0.00000 & 7.160 & 0.000000 \\
+TimeMixer & 4 levels & 0 & 0.00000 & 3.538 & 0.000000 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\scriptsize Rates count issued airport forecasts. Zeroing effects are diagnostic; original results are retained.\end{minipage}
+\end{table}

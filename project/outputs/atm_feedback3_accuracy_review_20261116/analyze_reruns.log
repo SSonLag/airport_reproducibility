@@ -1,0 +1,18 @@
+  model   level  original_base_wape  rerun_base_wape  difference_pp  max_prediction_difference  seed_wape_mean  seed_wape_sd
+dlinear airport            7.344047         7.344047   2.621561e-08                   0.000114        7.623480      0.177933
+dlinear  europe            9.458466         9.458466   2.224798e-08                   0.002292        9.842213      0.404336
+olinear airport            8.481998         8.481966  -3.233660e-05                   0.045443        8.731718      0.465807
+olinear  europe            5.821387         5.821426   3.910482e-05                   0.437040        6.228416      0.524363
+ linear airport            7.798565         7.798565   9.184022e-09                   0.000106        8.230261      0.134909
+ linear  europe            7.019910         7.019910   6.807780e-09                   0.002116        7.275655      0.620492
+  model execution  airport_change  total_change         A
+dlinear  original       -0.003802     -0.460396 -0.456595
+dlinear     rerun       -0.003802     -0.460396 -0.456595
+olinear  original        0.001733     -0.528553 -0.530286
+olinear     rerun        0.001900     -0.528362 -0.530262
+ linear  original       -0.129274     -0.372993 -0.243719
+ linear     rerun       -0.129274     -0.372993 -0.243719
+ model  block         A       low      high  replicates     seed                                                                             scope
+linear      4 -0.243719 -0.455134 -0.032305      100000 20261111 sensitivity: original 8 models + 3 final-fit reruns; same stored resample indices
+linear      8 -0.243719 -0.481019 -0.006419      100000 20261111 sensitivity: original 8 models + 3 final-fit reruns; same stored resample indices
+linear     13 -0.243719 -0.489053  0.001614      100000 20261111 sensitivity: original 8 models + 3 final-fit reruns; same stored resample indices

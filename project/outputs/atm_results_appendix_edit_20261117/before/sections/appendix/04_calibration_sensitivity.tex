@@ -1,0 +1,13 @@
+\section{Calibration Sensitivity}
+\label{app:calibration-sensitivity}
+\subsection{Origin and Horizon-Weighting Comparisons}
+Table~\ref{tab:artifact-S07-sensitivity} reports all four estimation settings for ETS, XGBoost, and Linear. Error changes compare four levels with the fixed two-level reference under the same setting. The 48 or 330 origins provide dependent error rows; horizon-band estimation pools seven horizons per band.
+\input{tables/a_sensitivity}
+\FloatBarrier
+\subsection{Shared-Origin Calibration Comparison}
+Table~\ref{tab:feedback3-linear-calibration} holds the original 48 origins and test forecasts fixed while changing the calibration prediction source. This comparison isolates the forecast-reconstruction contribution within the original estimation setting.
+\input{tables/a_linear_calibration_reconstruction}
+
+\FloatBarrier
+
+The original additional Linear calibration forecasts change the Total hierarchy contrast by less than $3\times10^{-8}$ pp when evaluated at the same 48 origins with the original test forecasts. The final-fit replication in Appendix~\ref{app:final-fit-replication} also reproduces the setting reversal: the Total change is $-0.373$ pp under weekly one-day estimation and $+0.873$ pp under daily horizon bands. The daily comparison uses the same 330 origins between the first and last weekly calibration origins. The archive additionally retains all 338 eligible daily origins in 2022 for reproducibility.

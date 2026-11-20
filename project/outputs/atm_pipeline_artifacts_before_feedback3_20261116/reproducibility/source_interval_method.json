@@ -1,0 +1,8 @@
+{
+  "method": "centered non-studentized max absolute bootstrap error",
+  "confidence": 0.95,
+  "family": "11 model A values, separately per block length",
+  "inference": "approximate circular block bootstrap, fixed fitted forecasts and projections",
+  "A": "(total WAPE2-total WAPE4)-(airport WAPE2-airport WAPE4)",
+  "scope": "not a joint guarantee over all three block lengths; no Holm p-values inferred from intervals"
+}

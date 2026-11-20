@@ -1,0 +1,13 @@
+table_part,row_index,cells_json
+1,0,"[""Seasonal naive"", ""Seasonal benchmark"", ""Observation 364 days earlier""]"
+1,1,"[""ETS"", ""Statistical"", ""ETS(A,N,A), period 7""]"
+1,2,"[""SARIMA"", ""Statistical"", ""Period 7, stepwise AIC search""]"
+1,3,"[""Ridge"", ""Regression"", ""$L_2$, $\\alpha=1$""]"
+1,4,"[""Lasso"", ""Regression"", ""$L_1$, $\\alpha=10^{-3}$""]"
+1,5,"[""XGBoost"", ""Boosting"", ""Same design matrix as regression models""]"
+1,6,"[""LSTM"", ""Recurrent network"", ""2 layers, hidden 64, dropout 0.1""]"
+1,7,"[""Linear"", ""Time-series linear"", ""Direct linear mapping of the input window""]"
+1,8,"[""NLinear"", ""Time-series linear"", ""Subtract and restore the last observation""]"
+1,9,"[""DLinear"", ""Time-series linear"", ""Moving-average decomposition and component forecasts""]"
+1,10,"[""OLinear"", ""Orthogonal transform"", ""Input and output bases estimated from training data""]"
+1,11,"[""TimeMixer"", ""Multiscale MLP"", ""Combination of components across time scales""]"

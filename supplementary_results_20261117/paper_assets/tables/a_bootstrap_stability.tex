@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Linear level-contrast intervals: Monte Carlo stability}
+\label{tab:feedback3-bootstrap-stability}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllll}
+\toprule
+Block & RNG seed & 4,000 upper & 100,000 interval & Contains zero \\
+\midrule
+4 & 20261111 & -0.033928 & [-0.455135, -0.032303] & No \\
+4 & 20261112 & -0.033928 & [-0.454640, -0.032798] & No \\
+4 & 20261113 & -0.033928 & [-0.454538, -0.032901] & No \\
+8 & 20261111 & -0.000608 & [-0.481019, -0.006419] & No \\
+8 & 20261112 & -0.000608 & [-0.480379, -0.007059] & No \\
+8 & 20261113 & -0.000608 & [-0.480351, -0.007087] & No \\
+13 & 20261111 & -0.000286 & [-0.489053, +0.001614] & Yes \\
+13 & 20261112 & -0.000286 & [-0.488180, +0.000742] & Yes \\
+13 & 20261113 & -0.000286 & [-0.487857, +0.000419] & Yes \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\begin{minipage}{\linewidth}\scriptsize Values are in pp. The centered non-studentized maximum-absolute procedure and 11-model family are unchanged. Eight origins is primary; 13-origin intervals include zero in all three 100,000-replication runs.\end{minipage}
+\end{table}

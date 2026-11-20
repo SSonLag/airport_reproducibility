@@ -1,0 +1,32 @@
+\section{Seed Variability and Hierarchy-Contrast Intervals}
+\label{app:seed-variability-and-intervals}
+\FloatBarrier
+\subsection{Seed-wise Base Accuracy}
+Tables~\ref{tab:artifact-S02-seed-common} and \ref{tab:artifact-S03-seed-intermediate} summarize metrics computed separately for seeds 2021, 2022, and 2023 by their mean and sample standard deviation, with denominator $3-1$. Main-text Base accuracy instead evaluates the mean prediction. ETS and SARIMA use single fits. DLinear and OLinear seed summaries use recovered prediction bundles whose averages differ from the original ensemble by at most 0.002292 and 0.167394 movements, respectively; main-text accuracy retains the original ensemble predictions.
+\input{tables/a_seed_metrics_common}
+\input{tables/a_seed_metrics_intermediate}
+
+\FloatBarrier
+\subsection{Hierarchy-Contrast Intervals}
+Tables~\ref{tab:artifact-S05-intervals-airport} and \ref{tab:artifact-S05-intervals-europe} report $\Delta_L(4;2)$ and its 95\% interval using the procedure in Section~\ref{subsec:accuracy-metrics}. Negative changes indicate improvement, measured in pp. Eight-origin blocks are the primary setting, with four and 13 origins included for comparison.
+\input{tables/a_hierarchy_intervals_airport}
+\input{tables/a_hierarchy_intervals_europe}
+
+\FloatBarrier
+
+\subsection{Individual Paired Level-Contrast Intervals}
+\label{app:level-gain-contrast}
+Table~\ref{tab:app-level-gain-contrast} reports $A_f$ from Eq.~\eqref{eq:level-gain-contrast} and its paired error-change intervals under the same three block settings. Negative values indicate a more favorable Total error change. These individual intervals supplement the simultaneous comparison used for the main inference.
+\input{tables/a_level_gain_contrast}
+\FloatBarrier
+
+\subsection{Simultaneous Paired Level-Contrast Intervals}
+Table~\ref{tab:artifact-S04-A-simultaneous} reports approximate simultaneous intervals for the 11 model contrasts under each block length, as defined in Eq.~\eqref{eq:simultaneous}. Endpoints are shown to three decimal places, with six decimals for Linear's near-zero upper endpoints under eight- and 13-origin blocks.
+\input{tables/a_simultaneous}
+\input{tables/a_bootstrap_stability}
+
+\input{tables/a_seed_recovery_provenance}
+
+\input{tables/a_seed_recovery_contrasts}
+
+\FloatBarrier

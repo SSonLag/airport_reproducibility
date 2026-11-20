@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Reconciliation WAPE (\%) in the four-level hierarchy}
+\label{tab:app-reconciliation-full}
+\fitbox{\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{Airport} & \multicolumn{4}{c}{Total} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Model & Base & OLS & WLS & MinT-S & Base & OLS & WLS & MinT-S \\
+\midrule
+ETS & 6.331 & 6.501 & 6.345 & \textbf{6.330} & 4.308 & 4.303 & 4.227 & \textbf{4.212} \\
+SARIMA & \textbf{6.664} & 6.835 & 6.678 & 6.691 & 4.245 & 4.219 & \textbf{4.063} & 4.091 \\
+Ridge & \textbf{9.082} & 9.774 & 9.204 & 9.142 & 5.917 & 5.849 & 5.707 & \textbf{5.527} \\
+Lasso & \textbf{8.770} & 9.704 & 8.865 & 8.785 & 6.161 & 6.139 & 5.722 & \textbf{5.477} \\
+XGBoost & 7.988 & 9.332 & \textbf{7.916} & 7.990 & 5.224 & 4.705 & 4.130 & \textbf{3.979} \\
+LSTM & 16.562 & 17.099 & 16.047 & \textbf{15.362} & 8.433 & 9.085 & 8.934 & \textbf{7.967} \\
+Linear & 7.799 & 9.159 & 8.093 & \textbf{7.482} & 7.020 & 6.828 & 5.560 & \textbf{4.577} \\
+NLinear & \textbf{7.100} & 8.018 & 7.329 & 7.382 & 5.338 & 5.309 & 4.711 & \textbf{4.654} \\
+DLinear & 7.344 & 10.987 & 7.879 & \textbf{7.101} & 9.458 & 9.069 & 5.676 & \textbf{4.127} \\
+OLinear & \textbf{8.482} & 8.887 & 8.576 & 8.582 & 5.821 & \textbf{5.657} & 6.413 & 5.890 \\
+TimeMixer & 7.325 & 9.745 & 7.557 & \textbf{7.221} & 7.433 & 7.296 & 4.879 & \textbf{4.258} \\
+\bottomrule
+\end{tabular}}
+\end{table}

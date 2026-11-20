@@ -1,0 +1,16 @@
+{
+  "wape_pct": "100*sum absolute forecast error / sum absolute observed movements over level nodes, issued origins and horizons; repeated target dates retained. Unit %.",
+  "gain_2_minus_k_pp": "WAPE2−WAPEk; pp; positive=improvement.",
+  "A_pp": "sample-total two-to-four gain minus Airport two-to-four gain; pp.",
+  "C_pp": "Airport WAPE−sample-total WAPE; A=C4−C2.",
+  "actual_advantage_vs_random_mean_pp": "Mean random WAPE−actual geographic WAPE; pp; positive=actual better.",
+  "random_sd_pp": "Sample SD across30random mappings(ddof=1),not training-seed SD.",
+  "random_better_count": "Number of random WAPEs < actual−1e-8pp. Descriptive; not p-value.",
+  "tie_count": "abs(random−actual)<=1e-8pp; all30 two-level mappings tied.",
+  "sample_sd": "Sample SD of seed-wise metric across2021,2022,2023,ddof=1.",
+  "iqr_pp": "Q3−Q1 of71airport gains; NumPy/pandas linear quantile interpolation.",
+  "negative_pct": "100*number of negative issued forecasts / number of issued forecasts.",
+  "nodewise_zero_gain_pp": "Original WAPE minus WAPE after each negative prediction set to zero, diagnostic only; may break coherence.",
+  "bottom_zero_then_sum": "Zero airport negatives then rebuild aggregates; saved coherent diagnostic only.",
+  "sample_total": "Sum of arrivals+departures at71sampleairports; internal ID europe retained only in CSVs for traceability."
+}

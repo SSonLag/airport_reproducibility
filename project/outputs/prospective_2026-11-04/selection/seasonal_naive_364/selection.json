@@ -1,0 +1,312 @@
+{
+  "candidate_index": 0,
+  "base_grid": [
+    {
+      "candidate_index": 0,
+      "validation_wape_pct": 64.05004288867076
+    }
+  ],
+  "information": {
+    "history": {
+      "selected": {
+        "alpha": null,
+        "strength": 0.0,
+        "validation_wape_pct": 64.05004288867076
+      },
+      "grid": [
+        {
+          "alpha": null,
+          "strength": 0.0,
+          "validation_wape_pct": 64.05004288867076
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.25,
+          "validation_wape_pct": 76.55676842550663
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.5,
+          "validation_wape_pct": 89.69047121391793
+        },
+        {
+          "alpha": 1.0,
+          "strength": 1.0,
+          "validation_wape_pct": 119.38804458750161
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.25,
+          "validation_wape_pct": 75.24111205468346
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.5,
+          "validation_wape_pct": 86.98725788665594
+        },
+        {
+          "alpha": 100.0,
+          "strength": 1.0,
+          "validation_wape_pct": 112.90455845741775
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.25,
+          "validation_wape_pct": 69.74839608523858
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.5,
+          "validation_wape_pct": 75.56308129245541
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 1.0,
+          "validation_wape_pct": 87.43004795114076
+        }
+      ]
+    },
+    "timing_only": {
+      "selected": {
+        "alpha": null,
+        "strength": 0.0,
+        "validation_wape_pct": 64.05004288867076
+      },
+      "grid": [
+        {
+          "alpha": null,
+          "strength": 0.0,
+          "validation_wape_pct": 64.05004288867076
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.25,
+          "validation_wape_pct": 76.89050395232945
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.5,
+          "validation_wape_pct": 90.39067999940261
+        },
+        {
+          "alpha": 1.0,
+          "strength": 1.0,
+          "validation_wape_pct": 120.90185405498336
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.25,
+          "validation_wape_pct": 75.32053430128225
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.5,
+          "validation_wape_pct": 87.15227335292606
+        },
+        {
+          "alpha": 100.0,
+          "strength": 1.0,
+          "validation_wape_pct": 113.23315279916308
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.25,
+          "validation_wape_pct": 69.74071412728843
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.5,
+          "validation_wape_pct": 75.5466040272369
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 1.0,
+          "validation_wape_pct": 87.39493950473201
+        }
+      ]
+    },
+    "gdp": {
+      "selected": {
+        "alpha": null,
+        "strength": 0.0,
+        "validation_wape_pct": 64.05004288867076
+      },
+      "grid": [
+        {
+          "alpha": null,
+          "strength": 0.0,
+          "validation_wape_pct": 64.05004288867076
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.25,
+          "validation_wape_pct": 73.80390641741991
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.5,
+          "validation_wape_pct": 90.60583495419422
+        },
+        {
+          "alpha": 1.0,
+          "strength": 1.0,
+          "validation_wape_pct": 148.19619212147214
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.25,
+          "validation_wape_pct": 74.21272639000841
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.5,
+          "validation_wape_pct": 84.78804447273326
+        },
+        {
+          "alpha": 100.0,
+          "strength": 1.0,
+          "validation_wape_pct": 107.04295257715303
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.25,
+          "validation_wape_pct": 69.71963302479905
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.5,
+          "validation_wape_pct": 75.49771135947857
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 1.0,
+          "validation_wape_pct": 87.27504242176046
+        }
+      ]
+    },
+    "esi": {
+      "selected": {
+        "alpha": null,
+        "strength": 0.0,
+        "validation_wape_pct": 64.05004288867076
+      },
+      "grid": [
+        {
+          "alpha": null,
+          "strength": 0.0,
+          "validation_wape_pct": 64.05004288867076
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.25,
+          "validation_wape_pct": 72.73861141645176
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.5,
+          "validation_wape_pct": 82.02377653756572
+        },
+        {
+          "alpha": 1.0,
+          "strength": 1.0,
+          "validation_wape_pct": 103.61396331776592
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.25,
+          "validation_wape_pct": 72.88130943604293
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.5,
+          "validation_wape_pct": 82.25652443493075
+        },
+        {
+          "alpha": 100.0,
+          "strength": 1.0,
+          "validation_wape_pct": 103.48839433199089
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.25,
+          "validation_wape_pct": 69.58029305557578
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.5,
+          "validation_wape_pct": 75.22771834954898
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 1.0,
+          "validation_wape_pct": 86.76351034092654
+        }
+      ]
+    },
+    "gdp_esi": {
+      "selected": {
+        "alpha": null,
+        "strength": 0.0,
+        "validation_wape_pct": 64.05004288867076
+      },
+      "grid": [
+        {
+          "alpha": null,
+          "strength": 0.0,
+          "validation_wape_pct": 64.05004288867076
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.25,
+          "validation_wape_pct": 76.00421947520348
+        },
+        {
+          "alpha": 1.0,
+          "strength": 0.5,
+          "validation_wape_pct": 89.54892137972669
+        },
+        {
+          "alpha": 1.0,
+          "strength": 1.0,
+          "validation_wape_pct": 127.64705738418641
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.25,
+          "validation_wape_pct": 71.70172296113675
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.5,
+          "validation_wape_pct": 79.74751833340244
+        },
+        {
+          "alpha": 100.0,
+          "strength": 1.0,
+          "validation_wape_pct": 96.98650219621305
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.25,
+          "validation_wape_pct": 69.55316123842198
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 0.5,
+          "validation_wape_pct": 75.16570285592886
+        },
+        {
+          "alpha": 10000.0,
+          "strength": 1.0,
+          "validation_wape_pct": 86.61478189609281
+        }
+      ]
+    }
+  },
+  "selection_targets": [
+    "2021-01-01",
+    "2021-12-31"
+  ],
+  "head_fit_targets_end": "2020-12-31",
+  "tie_rule": "first candidate; gamma=0 first; strictly smaller validation WAPE only"
+}

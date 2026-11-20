@@ -1,0 +1,11 @@
+\section{Calibration Sensitivity}
+\label{app:calibration-sensitivity}
+\subsection{Origin and Horizon-Weighting Comparisons}
+Table~\ref{tab:artifact-S07-sensitivity} reports all four estimation settings for ETS, XGBoost, and Linear. Error changes compare four levels with the fixed two-level reference under the same setting. The 48 or 330 origins provide dependent error rows; horizon-band estimation pools seven horizons per band.
+\input{tables/a_sensitivity}
+\FloatBarrier
+\subsection{Shared-Origin Calibration Comparison}
+Table~\ref{tab:feedback3-linear-calibration} holds the original 48 origins and test forecasts fixed while changing the calibration prediction source. This comparison isolates the forecast-reconstruction contribution within the original estimation setting.
+\input{tables/a_linear_calibration_reconstruction}
+
+\FloatBarrier

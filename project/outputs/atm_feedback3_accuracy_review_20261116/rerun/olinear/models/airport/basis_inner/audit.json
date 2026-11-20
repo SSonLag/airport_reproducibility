@@ -1,0 +1,13 @@
+{
+  "fit_end": "2021-10-02",
+  "sources": [
+    {
+      "path": "/home/stevenpark00/research/airport/outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/basis_inner/q_input.npy",
+      "sha256": "26fdc689be1eae7e5986623bb2f2a4fcc2d4e3c9abfa1ca88d685cc6159fc1a9"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/models/airport/basis_inner/q_output.npy",
+      "sha256": "68fac97ca857dabc880612e7852c4907fe4a03153eb1694b9c42714d9d47a0a0"
+    }
+  ]
+}

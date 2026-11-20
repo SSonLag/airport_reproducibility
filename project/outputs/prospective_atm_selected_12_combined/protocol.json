@@ -1,0 +1,19 @@
+{
+  "protocol": "composite_base_forecasts_v1",
+  "data_sha256": "ccb2fc5c6ae935d9a6462df91b6bbc96bd850f0e6e7e41d3fbb8315567d8f8db",
+  "model_sources": {
+    "seasonal_naive_364": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04",
+    "ets_ana_weekly": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2",
+    "sarima_auto_weekly": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2",
+    "ridge": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2",
+    "lasso": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2",
+    "linear": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2",
+    "nlinear": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2",
+    "dlinear": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04",
+    "olinear": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04",
+    "lstm": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2",
+    "timemixer": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2",
+    "xgboost": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2"
+  },
+  "note": "Read-only composite; original protocols remain at each model source"
+}

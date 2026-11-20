@@ -1,0 +1,7 @@
+{
+  "displayed_change": "Expanded-reference, pp; negative improvement",
+  "A": "Sample-total error change\u2212Airport error change,pp",
+  "Dgeo": "Actual\u2212randommeanWAPE,pp",
+  "source_csvs": "Files named source_* retain original numerical definitions; not new displayed contrasts",
+  "signed_error": "Forecast\u2212actual,movements"
+}

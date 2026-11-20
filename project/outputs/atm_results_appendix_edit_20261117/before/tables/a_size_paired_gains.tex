@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Airport-specific error changes by training-period movement-volume group}
+\label{tab:app-size-paired}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Small median & Improved & Medium median & Improved & Large median & Improved \\
+\midrule
+ETS & -0.006 & 18/24 & -0.003 & 13/24 & +0.000 & 10/23 \\
+SARIMA & +0.003 & 11/24 & +0.019 & 6/24 & +0.015 & 6/23 \\
+Ridge & -0.008 & 12/24 & -0.170 & 14/24 & +0.023 & 9/23 \\
+Lasso & -0.070 & 15/24 & -0.098 & 15/24 & +0.016 & 10/23 \\
+XGBoost & +0.310 & 6/24 & +0.087 & 11/24 & -0.058 & 14/23 \\
+LSTM & -2.764 & 16/24 & -0.905 & 17/24 & -0.763 & 15/23 \\
+Linear & +0.026 & 11/24 & -0.167 & 20/24 & -0.176 & 18/23 \\
+NLinear & +0.282 & 2/24 & +0.393 & 5/24 & +0.099 & 4/23 \\
+DLinear & +0.140 & 9/24 & -0.276 & 17/24 & -0.300 & 16/23 \\
+OLinear & +0.405 & 10/24 & +0.115 & 9/24 & -0.181 & 16/23 \\
+TimeMixer & +0.063 & 11/24 & +0.014 & 10/24 & +0.008 & 11/23 \\
+\bottomrule
+\end{tabular}}
+\end{table}

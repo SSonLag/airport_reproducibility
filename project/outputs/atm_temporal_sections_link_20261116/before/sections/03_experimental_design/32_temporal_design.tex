@@ -1,0 +1,23 @@
+\subsection{Temporal Separation and Rolling-origin Evaluation}
+\label{subsec:temporal-design}
+Model configuration, final fitting, reconciliation estimation, and evaluation follow a chronological split and rolling-origin evaluation \citep{tashman2000evaluation}. Data from 2016--2021 are used for base-model training and internal validation, 2022 for reconciliation estimation, and 2023--March 2026 for evaluation.
+
+\paragraph{Base-model fitting}
+Each Base model uses one fixed candidate configuration, as summarized in Table~\ref{tab:app-model-settings}. Neural-network training epochs are determined within the training and validation segments preceding each fitting endpoint. For final fitting, observations through 2 October 2021 form the internal training segment, and the remaining observations through 31 December form the validation segment. The model is then refitted through the end of 2021 for the selected number of epochs. Earlier fitting endpoints follow the same chronological rule. Standardization statistics and OLinear orthogonal bases are computed from the training observations at each fitting stage.
+
+Statistical parameters and SARIMA orders are estimated using observations available at the fitting endpoint. After final fitting, parameters remain fixed and filtering states are updated with newly observed values between origins. Neural and regression models also remain fixed, with inputs updated from the history available at each origin.
+
+\paragraph{Reconciliation calibration}
+In 2022, the fixed Base models generate one-day-ahead out-of-sample error vectors for estimating weighting and reconciliation matrices. Estimation uses 48 weekly origins whose complete 28-day target windows lie within 2022. This common target-window rule keeps all calibration targets within 2022 and aligns the one-day and horizon-band estimation conditions. For example, observations through 2 January 2022 generate forecasts for 3--30 January; the primary estimator retains the 3 January error. The next weekly origin uses observations through 9 January and retains the 10 January error. Each error is calculated once its target observation is available. The 48 error vectors estimate the reconciliation matrices after the calibration period. The calibration stage estimates the reconciliation matrices; their estimates and the Base-model parameters are then held fixed during evaluation.
+
+\paragraph{Rolling-origin evaluation}
+Evaluation origins follow a common seven-day grid, retaining forecast windows with all 28 targets within the evaluation period. The 166 origins cover target dates from 2 January 2023 to 29 March 2026. At the airport level, this gives $166\times28\times71=330{,}008$ issued forecasts. At the first origin, observations through 1 January 2023 generate forecasts for 2--29 January. At the next origin, observations through 8 January generate forecasts for 9 January--5 February. The input window incorporates the newly observed 2--8 January movements. Adjacent 28-day forecast windows overlap by 21 days, and different origins can forecast the same target date. Each forecast uses information available at its own origin, with observed movements updating the input while model parameters remain fixed. Figure~\ref{fig:temporal-design} shows the rolling procedure, using the latest 364 observations to forecast the next 28 days.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/temporal_design.png}
+\caption{Rolling input windows and overlapping forecast windows.}
+\label{fig:temporal-design}
+\end{figure}
+
+\FloatBarrier

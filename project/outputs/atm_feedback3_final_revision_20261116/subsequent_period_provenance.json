@@ -1,0 +1,9 @@
+{
+  "status": "verified_saved_results_incorporated",
+  "source_verification": "/home/stevenpark00/research/airport/outputs/atm_additional_period_analysis_20261116/verification.json",
+  "source_files_hash_checked": 52,
+  "new_inference_performed": false,
+  "source_sign": "2 minus k, positive improvement",
+  "manuscript_sign": "k minus 2, negative improvement",
+  "scope": "two models, 22 origins, no new statistical significance claims"
+}

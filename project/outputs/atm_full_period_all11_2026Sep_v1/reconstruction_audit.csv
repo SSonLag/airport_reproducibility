@@ -1,0 +1,57 @@
+model,level,split,source,max_abs_movement_difference,mean_abs_movement_difference,passed,atol_movements,rtol
+ridge,europe,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+ridge,region,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+ridge,state,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+ridge,airport,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+lasso,europe,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+lasso,region,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+lasso,state,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+lasso,airport,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+xgboost,europe,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+xgboost,europe,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+xgboost,region,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+xgboost,region,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+xgboost,state,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+xgboost,state,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+xgboost,airport,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+xgboost,airport,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+lstm,europe,original_test,previous verified replay + checkpoint hash,0.0005288907923386432,7.981224375874727e-06,True,0.01,1e-06
+lstm,region,original_test,previous verified replay + checkpoint hash,0.00015321141836466268,1.0362666422919755e-06,True,0.01,1e-06
+lstm,state,original_test,previous verified replay + checkpoint hash,0.00023560617319162702,6.886895138118494e-07,True,0.01,1e-06
+lstm,airport,original_test,previous verified replay + checkpoint hash,3.7776350836793426e-05,1.2626654508526516e-07,True,0.01,1e-06
+linear,europe,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+linear,europe,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+linear,region,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+linear,region,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+linear,state,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+linear,state,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+linear,airport,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+linear,airport,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+nlinear,europe,original_test,previous verified replay + checkpoint hash,0.0008153733106155414,1.2934004665326756e-05,True,0.01,1e-06
+nlinear,region,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+nlinear,state,original_test,previous verified replay + checkpoint hash,0.00015245105350913946,6.999003889154608e-07,True,0.01,1e-06
+nlinear,airport,original_test,previous verified replay + checkpoint hash,8.548616574444168e-05,3.603470230496294e-07,True,0.01,1e-06
+dlinear,europe,original_test,previous verified replay + checkpoint hash,0.0013883383362554014,1.821452065987317e-05,True,0.01,1e-06
+dlinear,region,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+dlinear,state,original_test,previous verified replay + checkpoint hash,0.00027659774332278175,1.0504669247196515e-06,True,0.01,1e-06
+dlinear,airport,original_test,previous verified replay + checkpoint hash,7.24947223034178e-05,5.21602598493844e-07,True,0.01,1e-06
+olinear,europe,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+olinear,region,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+olinear,state,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+olinear,airport,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+timemixer,europe,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+timemixer,region,original_test,previous verified replay + checkpoint hash,0.0006128456770966295,5.079058958460615e-05,True,0.01,1e-06
+timemixer,state,original_test,previous verified replay + checkpoint hash,0.00036879699109704234,1.5462727798895164e-05,True,0.01,1e-06
+timemixer,airport,original_test,previous verified replay + checkpoint hash,0.0002004503197667873,7.236717100692947e-06,True,0.01,1e-06
+ets_ana_weekly,europe,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+ets_ana_weekly,europe,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+ets_ana_weekly,region,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+ets_ana_weekly,region,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+ets_ana_weekly,state,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+ets_ana_weekly,state,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+ets_ana_weekly,airport,original_calibration,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+ets_ana_weekly,airport,original_test,fresh reconstruction replay,0.0,0.0,True,0.01,1e-06
+sarima_auto_weekly,europe,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+sarima_auto_weekly,region,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+sarima_auto_weekly,state,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06
+sarima_auto_weekly,airport,original_test,previous verified replay + checkpoint hash,0.0,0.0,True,0.01,1e-06

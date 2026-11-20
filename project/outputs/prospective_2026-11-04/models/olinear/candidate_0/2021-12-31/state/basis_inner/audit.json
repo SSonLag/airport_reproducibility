@@ -1,0 +1,13 @@
+{
+  "fit_end": "2021-10-02",
+  "sources": [
+    {
+      "path": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/olinear/candidate_0/2021-12-31/state/basis_inner/q_input.npy",
+      "sha256": "f853e1d6b40e0fb45f2043600ef97ba07e9024ae045ab994b3377105015293e7"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/olinear/candidate_0/2021-12-31/state/basis_inner/q_output.npy",
+      "sha256": "7b38aea91ba243bb4e03a7a5e89e64f46fc72037173328c8a6c08dd39c472008"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+kind,number,file,placement,caption,label,asset
+figure,1,sections/03_experimental_design/31_hierarchical_forecasts.tex,htbp,Geographic hierarchy of the sample airports. Europe identifies the Total node.,fig:airport-hierarchy,figures/airport_hierarchy.png
+figure,2,sections/03_experimental_design/32_temporal_design.tex,!htbp,Rolling input windows and overlapping forecast windows.,fig:temporal-design,figures/temporal_design.png
+table,1,tables/forecasting.tex,!htbp,Base forecasting accuracy,tab:artifact-T01-forecasting,
+table,2,tables/minimal.tex,!htbp,Two-level reconciliation WAPE (\%) and MinT-S gap (pp),tab:artifact-T02-minimal,
+table,3,tables/expansion.tex,!htbp,MinT-S WAPE at common evaluation levels by included hierarchy,tab:artifact-T03-expansion,
+figure,3,sections/04_results/43_intermediate_hierarchies.tex,!htbp,"Four-to-two-level WAPE changes. (a) Individual 95\% percentile intervals use eight-origin blocks and 4,000 replications. Left arrowheads mark truncated LSTM intervals; labels give their lower endpoints. (b) Approximate simultaneous 95\% intervals for 11 paired contrasts use 100,000 replications and the indicated block lengths. Linear’s 13-origin interval includes zero.",fig:main-level-changes,figures/pipeline/F01_level_changes.pdf
+figure,4,sections/04_results/43_intermediate_hierarchies.tex,!htbp,WAPE changes relative to the two-level hierarchy under the primary MinT-S setting. Negative values indicate improvement. Airport circles and Total diamonds compare the four compositions for three illustrative models; vertical scales vary by model.,fig:composition-changes,figures/discussion/C01_composition_changes.pdf
+figure,5,sections/04_results/45_calibration_sensitivity.tex,!htbp,Four-to-two-level WAPE changes under four reconciliation-estimation settings. Airport circles and Total diamonds share each setting position. All settings evaluate 28 horizons; horizontal ranges vary by model.,fig:feedback3-calibration-main,figures/pipeline/F05_calibration_sensitivity.pdf
+figure,6,sections/04_results/46_matched_random_hierarchies.tex,!htbp,"Actual geography and 30 matched random hierarchies for XGBoost, NLinear, and DLinear. Stars mark actual WAPE, boxes random quartiles and medians, and dashed lines the fixed two-level reference. Counts indicate random mappings with lower WAPE.",fig:feedback3-random-main,figures/pipeline/F02_random_representative.pdf
+figure,7,sections/04_results/46_matched_random_hierarchies.tex,!htbp,"XGBoost calibration WAPE for direct intermediate forecasts and summed airport forecasts, at one day and across 28 horizons.",fig:intermediate-quality,figures/pipeline/G14_intermediate_forecast_quality.pdf
+figure,8,sections/04_results/44_airport_level_heterogeneity.tex,!htbp,Airport-specific changes relative to two levels. (a) Points are medians and segments span Q1 to Q3. (b) Shares of 71 airports with lower WAPE use a tolerance of 1e-8 pp. Interquartile segments describe airport distributions.,fig:main-airport-distribution,figures/pipeline/F04_airport_distribution.pdf
+figure,9,sections/05_discussion/51_intermediate_forecast_value.tex,!htbp,"Accounting for error changes from two to four levels for DLinear and NLinear. The Airport change and paired contrast $A_f$ sum to the Total change, in pp. Components are computed before rounding.",fig:discussion-error-accounting,figures/discussion/C03_error_change_accounting.pdf
+table,A.1,tables/a_model_settings.tex,!htbp,Base forecasting models and main settings,tab:app-model-settings,
+table,A.2,tables/a_base_intermediate_levels.tex,!htbp,Base accuracy at intermediate levels,tab:artifact-S01-base-intermediate,
+table,B.1,tables/a_reconciliation_expanded.tex,!htbp,Reconciliation WAPE (\%) under expanded hierarchies,tab:app-reconciliation-expanded,
+table,C.1,tables/a_seed_metrics_common.tex,!htbp,Seed-wise base accuracy: Airport and Total,tab:artifact-S02-seed-common,
+table,C.2,tables/a_seed_metrics_intermediate.tex,!htbp,Seed-wise base accuracy: State and Region,tab:artifact-S03-seed-intermediate,
+table,C.3,tables/a_hierarchy_intervals_levels.tex,!htbp,Level-specific hierarchy changes and individual 95\% intervals (pp),tab:app-level-intervals,
+table,C.4,tables/a_simultaneous.tex,!htbp,Paired level contrasts and approximate simultaneous 95\% intervals (pp),tab:artifact-S04-A-simultaneous,
+table,D.1,tables/a_sensitivity.tex,!htbp,Reconciliation-estimation sensitivity: two-to-four-level error changes (pp),tab:artifact-S07-sensitivity,
+table,E.1,tables/a_random_full.tex,!htbp,Actual and random four-level hierarchies,tab:artifact-S06-random-full,
+table,F.1,tables/heterogeneity.tex,!htbp,Airport-specific error changes relative to two-level MinT-S,tab:artifact-T04-heterogeneity,
+figure,F.1,sections/appendix/06_airport_diagnostics.tex,!htbp,"Airport improvement coverage under four change-magnitude thresholds, from two to four levels. Thresholds are in pp.",fig:airport-thresholds,figures/pipeline/F06_airport_thresholds.pdf
+table,F.2,tables/a_negative_gain_sensitivity.tex,!htbp,Hierarchy error changes before and after coherent diagnostic zeroing (pp),tab:artifact-S09-negative-gain-sensitivity,
+table,G.1,tables/a_size_paired_gains.tex,!htbp,Airport-specific error changes by training-period movement-volume group,tab:app-size-paired,
+table,G.2,tables/a_xgboost_quality.tex,!htbp,XGBoost calibration quality of direct intermediate and summed airport forecasts,tab:app-xgboost-quality,
+table,I.1,tables/a_subsequent_period.tex,!htbp,"Fixed-model subsequent-period accuracy, April--September 2026",tab:subsequent-period,

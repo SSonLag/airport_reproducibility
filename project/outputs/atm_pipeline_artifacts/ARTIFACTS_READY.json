@@ -1,0 +1,48 @@
+{
+  "status": "ready",
+  "artifact_handoff": {
+    "path": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/artifact_handoff.md",
+    "sha256": "09a0ee110c15b31522afeb36075007e88ab247e831b2f6bbac35914497d28e30"
+  },
+  "artifact_manifest": {
+    "path": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/artifact_manifest.json",
+    "sha256": "27074bdb46b4a7926bf35fe1a5e681373dbf1d870a5b3685d0d5574dacc82319"
+  },
+  "input_EXPERIMENT_READY_sha256": "9a60bf04bd7558c690063cc91fc5dd6a67cb2f86a0d940836e148d9dc7d9e6c7",
+  "checks": {
+    "results_order": [
+      "41_forecasting_performance",
+      "42_airport_europe_reconciliation",
+      "43_intermediate_hierarchies",
+      "45_calibration_sensitivity",
+      "46_matched_random_hierarchies",
+      "44_airport_level_heterogeneity"
+    ],
+    "main_tables": 3,
+    "main_core_figures": 4,
+    "main_explanatory_figures": 1,
+    "individual_intervals": 22,
+    "simultaneous_intervals": 33,
+    "linear_block13_includes_zero": true,
+    "airport_summary_groups": 33,
+    "table4_appendix_only": true,
+    "labels_and_references": true,
+    "compiled": false,
+    "training": false,
+    "table_precision_uniform": true,
+    "level_change_axis_focus": {
+      "panel_a_xlim": [
+        -2,
+        0.5
+      ],
+      "all_point_estimates_visible": true,
+      "other_models_all_intervals_within_axis": true,
+      "lstm_truncated_left_endpoints_labelled": true,
+      "panel_b_all_11_models_retained": true,
+      "statistical_data_unchanged": true,
+      "compiled": false
+    }
+  },
+  "revision": "main_layout_precision_20261116",
+  "created_kst": "2026-11-16T17:10:37.658012+09:00"
+}

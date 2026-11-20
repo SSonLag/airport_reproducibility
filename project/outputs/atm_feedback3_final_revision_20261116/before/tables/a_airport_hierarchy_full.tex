@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Airport-specific error changes from two to four levels (pp)}
+\label{tab:app-airport-full}
+\fitbox{\begin{tabular}{lrrrrrr}
+\toprule
+Model & Improved & Worsened & Unchanged & Q1 & Median & Q3 \\
+\midrule
+ETS & 41 & 30 & 0 & -0.012 & -0.003 & +0.010 \\
+SARIMA & 23 & 48 & 0 & -0.006 & +0.008 & +0.040 \\
+Ridge & 35 & 36 & 0 & -0.354 & +0.002 & +0.158 \\
+Lasso & 40 & 31 & 0 & -0.175 & -0.031 & +0.113 \\
+XGBoost & 31 & 40 & 0 & -0.162 & +0.069 & +0.337 \\
+LSTM & 48 & 23 & 0 & -3.192 & -1.325 & +0.598 \\
+Linear & 49 & 22 & 0 & -0.294 & -0.093 & +0.062 \\
+NLinear & 11 & 60 & 0 & +0.039 & +0.217 & +0.580 \\
+DLinear & 42 & 29 & 0 & -0.487 & -0.141 & +0.399 \\
+OLinear & 35 & 36 & 0 & -0.367 & +0.037 & +0.634 \\
+TimeMixer & 32 & 39 & 0 & -0.172 & +0.015 & +0.224 \\
+\bottomrule
+\end{tabular}}
+\end{table}

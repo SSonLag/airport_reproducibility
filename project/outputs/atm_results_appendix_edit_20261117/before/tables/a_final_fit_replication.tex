@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Same-seed final-fit replication: Base accuracy and hierarchy error changes}
+\label{tab:final-fit-replication}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Execution & Base Airport & Base Total & $\Delta_{\mathrm{Airport}}$ & $\Delta_{\mathrm{Total}}$ & $A$ \\
+\midrule
+Linear & Original & 7.798565 & 7.019910 & -0.129274 & -0.372993 & -0.243719 \\
+Linear & CPU refit & 7.798565 & 7.019910 & -0.129274 & -0.372993 & -0.243719 \\
+DLinear & Original & 7.344047 & 9.458466 & -0.003802 & -0.460396 & -0.456595 \\
+DLinear & CPU refit & 7.344047 & 9.458466 & -0.003802 & -0.460396 & -0.456595 \\
+OLinear & Original & 8.481998 & 5.821387 & +0.001733 & -0.528553 & -0.530286 \\
+OLinear & CPU refit & 8.481966 & 5.821426 & +0.001900 & -0.528362 & -0.530262 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\begin{minipage}{\linewidth}\scriptsize Base WAPE is in \%; four-level minus two-level changes and $A$ are in pp. Each refit uses the selected candidate and seeds 2021--2023, fitting through 31 December 2021 on CPU. Reconciliation uses the corresponding 48-origin calibration ensemble. Rows evaluate the seed-mean prediction.\end{minipage}
+\end{table}

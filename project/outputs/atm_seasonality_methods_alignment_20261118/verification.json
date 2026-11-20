@@ -1,0 +1,18 @@
+{
+  "compiled": false,
+  "files": [
+    "sections/03_experimental_design/31_hierarchical_forecasts.tex",
+    "sections/03_experimental_design/32_temporal_design.tex",
+    "sections/03_experimental_design/36_sensitivity_and_random.tex"
+  ],
+  "notes": [
+    "Figure and its explanatory paragraph already active at start; no figure generated or modified.",
+    "Seven-day bands are sensitivity estimation settings, not base-model internal pooling.",
+    "No optimality or independence claim added.",
+    "Figure uses 2016\u20132025 data for description; no claim of prior tuning from evaluation observations."
+  ],
+  "brace_checks": "pass",
+  "reference_checks": "pass",
+  "figure_exists": true,
+  "figure_sha256": "299f5d002156089374bcbd1a09f105c2cf9ec54b2ab766cff2e7596986043da9"
+}

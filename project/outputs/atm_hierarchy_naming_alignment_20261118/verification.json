@@ -1,0 +1,32 @@
+{
+  "changed_files": [
+    "sections/06_conclusion.tex",
+    "sections/01_introduction.tex",
+    "sections/03_experimental_design/31_hierarchical_forecasts.tex",
+    "sections/03_experimental_design/30_method.tex",
+    "sections/03_experimental_design/34_reconciliation.tex",
+    "sections/03_experimental_design/35_accuracy_metrics.tex",
+    "sections/04_results/44_airport_level_heterogeneity.tex",
+    "sections/04_results/43_intermediate_hierarchies.tex",
+    "sections/04_results/46_matched_random_hierarchies.tex",
+    "sections/04_results/42_airport_europe_reconciliation.tex",
+    "sections/04_results/47_subsequent_period_evaluation.tex",
+    "sections/04_results/45_calibration_sensitivity.tex",
+    "sections/appendix/09_subsequent_period.tex",
+    "sections/appendix/06_airport_diagnostics.tex",
+    "sections/appendix/07_explanatory_diagnostics.tex",
+    "sections/05_discussion/52_conditions_and_distribution.tex",
+    "sections/05_discussion/51_intermediate_forecast_value.tex",
+    "tables/subsequent_period_changes.tex",
+    "tables/a_subsequent_period.tex",
+    "tables/a_random_full.tex",
+    "tables/heterogeneity.tex",
+    "tables/a_sensitivity.tex",
+    "tables/a_reconciliation_expanded.tex",
+    "sections/03_experimental_design/36_sensitivity_and_random.tex",
+    "tables/expansion.tex"
+  ],
+  "brace_check": "passed",
+  "reference_check": "passed",
+  "compiled": false
+}

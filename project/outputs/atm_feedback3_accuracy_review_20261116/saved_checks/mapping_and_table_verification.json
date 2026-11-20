@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "mapping_archives": 3,
+  "mappings_per_archive": 30,
+  "nesting_and_cardinalities_verified": true,
+  "table3_numeric_cells_checked": 110,
+  "table3_color_threshold_verified": true
+}

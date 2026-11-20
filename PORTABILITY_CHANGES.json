@@ -1,0 +1,13 @@
+{
+  "original_refit": "outputs/atm_feedback3_accuracy_review_20261116/rerun_models.py",
+  "original_refit_sha256": "af3bd0c4f361472a32b1a4d4207775b93b0b659ff8c6be685d979b43784be219",
+  "portable_refit_sha256": "83806c94385bf930b6209e3a86743f5fc6c15a692bdaa0623e632d36c26aa430",
+  "original_statistics": "outputs/atm_feedback3_accuracy_review_20261116/verify_saved.py",
+  "portable_statistics_sha256": "a0c62df12bd9436c6f514c6f3bd836024ed164c42504dd792d79a790f1724b6f",
+  "changes": [
+    "Resolve project root relative to this repository.",
+    "Use bundled legacy code, raw panel, and required vintage files.",
+    "Write new runs into work/; preserved results are read-only inputs."
+  ],
+  "scientific_method_changed": false
+}

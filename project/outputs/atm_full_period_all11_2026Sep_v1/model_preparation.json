@@ -1,0 +1,117 @@
+{
+  "status": "complete",
+  "models": [
+    {
+      "model": "ridge",
+      "reconstructed": false,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/ridge/europe/final_weights",
+        "region": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/ridge/region/final_weights",
+        "state": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/ridge/state/final_weights",
+        "airport": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/ridge/airport/final_weights"
+      }
+    },
+    {
+      "model": "lasso",
+      "reconstructed": false,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/lasso/europe/final_weights",
+        "region": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/lasso/region/final_weights",
+        "state": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/lasso/state/final_weights",
+        "airport": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/lasso/airport/final_weights"
+      }
+    },
+    {
+      "model": "xgboost",
+      "reconstructed": true,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/xgboost/europe",
+        "region": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/xgboost/region",
+        "state": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/xgboost/state",
+        "airport": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/xgboost/airport"
+      }
+    },
+    {
+      "model": "lstm",
+      "reconstructed": false,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/lstm/europe/final_weights",
+        "region": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/lstm/region/final_weights",
+        "state": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/lstm/state/final_weights",
+        "airport": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/lstm/airport/final_weights"
+      }
+    },
+    {
+      "model": "linear",
+      "reconstructed": true,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/linear/europe",
+        "region": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/linear/region",
+        "state": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/linear/state",
+        "airport": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/linear/airport"
+      }
+    },
+    {
+      "model": "nlinear",
+      "reconstructed": false,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/nlinear/europe/final_weights",
+        "region": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/nlinear/region/final_weights",
+        "state": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/nlinear/state/final_weights",
+        "airport": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/nlinear/airport/final_weights"
+      }
+    },
+    {
+      "model": "dlinear",
+      "reconstructed": false,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/dlinear/candidate_0/2021-12-31/europe",
+        "region": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/dlinear/candidate_0/2021-12-31/region",
+        "state": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/dlinear/candidate_0/2021-12-31/state",
+        "airport": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/dlinear/candidate_0/2021-12-31/airport"
+      }
+    },
+    {
+      "model": "olinear",
+      "reconstructed": false,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/olinear/candidate_0/2021-12-31/europe",
+        "region": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/olinear/candidate_0/2021-12-31/region",
+        "state": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/olinear/candidate_0/2021-12-31/state",
+        "airport": "/home/stevenpark00/research/airport/outputs/prospective_2026-11-04/models/olinear/candidate_0/2021-12-31/airport"
+      }
+    },
+    {
+      "model": "timemixer",
+      "reconstructed": false,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/timemixer/europe/final_weights",
+        "region": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/timemixer/region/final_weights",
+        "state": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/timemixer/state/final_weights",
+        "airport": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/timemixer/airport/final_weights"
+      }
+    },
+    {
+      "model": "ets_ana_weekly",
+      "reconstructed": true,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/ets_ana_weekly/europe",
+        "region": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/ets_ana_weekly/region",
+        "state": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/ets_ana_weekly/state",
+        "airport": "/home/stevenpark00/research/airport/outputs/atm_full_period_models_20261117/ets_ana_weekly/airport"
+      }
+    },
+    {
+      "model": "sarima_auto_weekly",
+      "reconstructed": false,
+      "folders": {
+        "europe": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/sarima_auto_weekly/europe",
+        "region": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/sarima_auto_weekly/region",
+        "state": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/sarima_auto_weekly/state",
+        "airport": "/home/stevenpark00/research/airport/outputs/atm_calibration_cache_20261116/sarima_auto_weekly/airport"
+      }
+    }
+  ],
+  "cutoff": "2021-12-31",
+  "weights_deleted": false
+}

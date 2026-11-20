@@ -1,0 +1,11 @@
+\section{Airport Size and Intermediate Forecast Quality}
+\label{app:explanatory-diagnostics}
+\subsection{Paired Error Changes by Airport Size}
+Table~\ref{tab:app-size-paired} summarizes the four-level error change relative to two levels within training-period size groups. Medians are computed from paired airport changes and measured in pp. Small and medium groups contain 24 airports each; the large group contains 23. Improved counts use the numerical tolerance in Eq.~\eqref{eq:improved-airports}. 
+\input{tables/a_size_paired_gains}
+\FloatBarrier
+\subsection{XGBoost Intermediate Forecast Quality}
+Table~\ref{tab:app-xgboost-quality} compares direct intermediate forecasts with the sum of their constituent airport forecasts on 2022 calibration targets. Error correlations are computed within the same node and horizon scope, then summarized by their median across nodes.
+\input{tables/a_xgboost_quality}
+\FloatBarrier
+\FloatBarrier

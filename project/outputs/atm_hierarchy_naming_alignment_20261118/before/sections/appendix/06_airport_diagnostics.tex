@@ -1,0 +1,21 @@
+\section{Airport Coverage and Negative-Forecast Diagnostics}
+\label{app:airport-diagnostics}
+\subsection{Paired Airport Changes by Hierarchy}
+Table~\ref{tab:artifact-T04-heterogeneity} reports exact improvement counts, median changes and IQRs for the three expanded hierarchies.
+\input{tables/heterogeneity}
+\FloatBarrier
+\subsection{Coverage under Change-Magnitude Thresholds}
+Figure~\ref{fig:airport-thresholds} varies the change-magnitude threshold from numerical tolerance to 0.10 pp. ETS's four-level expansion leaves all airports within 0.10 pp of the two-level result.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/pipeline/F06_airport_thresholds.pdf}
+\caption{Airport improvement coverage under four change-magnitude thresholds, from two to four levels. Thresholds are in pp.}
+\label{fig:airport-thresholds}
+\end{figure}
+
+\FloatBarrier
+\subsection{Sensitivity of Hierarchy Error Changes}
+Table~\ref{tab:artifact-S09-negative-gain-sensitivity} compares hierarchy error changes from raw forecasts with those obtained by zeroing airport forecasts and reaggregating them. The coherent diagnostic preserves the signs of Airport changes, Total changes, and $A_f$ across all 11 models. The maximum change in $A_f$ is 0.000123 pp. The primary results use raw MinT-S forecasts; detailed negative-forecast diagnostics accompany the analysis archive (\ref{app:reproducibility}).
+\input{tables/a_negative_gain_sensitivity}
+\FloatBarrier

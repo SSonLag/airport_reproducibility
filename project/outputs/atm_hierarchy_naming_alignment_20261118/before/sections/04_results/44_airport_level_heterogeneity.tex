@@ -1,0 +1,22 @@
+\subsection{Airport-Level Distribution}
+\label{subsec:airport-level-heterogeneity}
+Figure~\ref{fig:main-airport-distribution} compares airport-specific changes for all three expanded structures. Panel (a) shows the median and the locations of Q1 and Q3; panel (b) shows the percentage of airports with lower WAPE. Table~\ref{tab:artifact-T04-heterogeneity} in \ref{app:airport-diagnostics} retains the exact counts and distribution summaries.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figures/pipeline/F04_airport_distribution.pdf}
+\caption{Airport-specific changes relative to two levels. (a) Points are medians and segments span Q1 to Q3. (b) Shares of 71 airports with lower WAPE use a tolerance of 1e-8 pp. Interquartile segments describe airport distributions.}
+\label{fig:main-airport-distribution}
+\end{figure}
+
+Coverage and the distribution of paired changes describe how widely the Airport effects are shared.
+
+With the full hierarchy, LSTM improves at 48 airports, with a median change of $-1.325$ pp; Linear improves at 49 airports, with a median of $-0.093$ pp. Their IQRs are 3.791 and 0.356 pp, respectively. NLinear improves at 11 airports and has a median change of $+0.217$ pp.
+
+XGBoost has an overall Airport change of $-0.020$ pp, with 31 airports improving. DLinear has an overall change of $-0.004$ pp, with 42 improving; its median airport-specific change is $-0.141$ pp.
+
+Coverage also depends on change magnitude. At a 0.10 pp threshold, 34 airports improve for Linear and 39 for DLinear (Figure~\ref{fig:airport-thresholds}).
+
+\paragraph{Movement volume}
+Table~\ref{tab:app-size-paired} groups paired changes by training-period airport size. XGBoost's median change is $+0.310$ pp among small airports and $-0.058$ pp among large airports. DLinear changes from $+0.140$ to $-0.300$ pp across these groups. LSTM has negative group medians, with its largest decrease among small airports. The size pattern varies by model. Full size-group summaries appear in \ref{app:explanatory-diagnostics}.
+Together with the estimation and composition comparisons, these distributions identify the accuracy changes relevant to aggregate and airport-focused forecasting tasks.
+\FloatBarrier

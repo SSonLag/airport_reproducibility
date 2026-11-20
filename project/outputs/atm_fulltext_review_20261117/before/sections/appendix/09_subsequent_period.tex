@@ -1,0 +1,9 @@
+\section{Fixed-Model Subsequent-Period Evaluation}
+\label{app:subsequent-period}
+Table~\ref{tab:subsequent-period} evaluates DLinear and OLinear using 22 weekly origins in April--September 2026. The first target date is 6 April and the final target date is 27 September. The original 2021 year-end model weights, preprocessing, three seeds, and 2022 MinT-S matrices are held fixed. Observations available at each origin update the 364-day input window.
+\input{tables/a_subsequent_period}
+
+Adding both intermediate levels increases Airport WAPE by $+0.109$ pp for DLinear and $+0.345$ pp for OLinear, while reducing Total WAPE by $-0.543$ and $-0.214$ pp. DLinear's reconciled forecasts have lower WAPE than Base at both levels in all four structures. OLinear's Base forecasts have lower WAPE than its reconciled alternatives at both levels. This distinguishes reconciliation relative to Base from expansion relative to two levels.
+
+DLinear improves at 37 airports and OLinear at 27 when moving from two to four levels. Of the airports improved in the primary period, 30 for DLinear and 25 for OLinear also improve in the subsequent period. These counts describe the persistence and redistribution of local effects.
+\FloatBarrier

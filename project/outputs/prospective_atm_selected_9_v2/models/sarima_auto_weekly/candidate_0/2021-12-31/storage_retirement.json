@@ -1,0 +1,8 @@
+{
+  "storage_policy": "seed_predictions_only_v2",
+  "prediction_cache": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2/base/sarima_auto_weekly/candidate_0/chunks/test_2021-12-31.npz",
+  "seed_prediction_cache": null,
+  "retired_model_files": 103,
+  "logical_bytes_removed": 5276139508,
+  "retained": "numeric predictions and JSON diagnostics"
+}

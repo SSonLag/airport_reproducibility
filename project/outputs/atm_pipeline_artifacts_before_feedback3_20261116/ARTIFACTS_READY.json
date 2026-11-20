@@ -1,0 +1,55 @@
+{
+  "status": "ready",
+  "created_kst": "2026-11-13T10:19:35.850878+09:00",
+  "input_experiment_ready": {
+    "path": "/home/stevenpark00/research/airport/outputs/atm_pipeline_handoff/EXPERIMENT_READY.json",
+    "sha256": "9a60bf04bd7558c690063cc91fc5dd6a67cb2f86a0d940836e148d9dc7d9e6c7"
+  },
+  "input_EXPERIMENT_READY_sha256": "9a60bf04bd7558c690063cc91fc5dd6a67cb2f86a0d940836e148d9dc7d9e6c7",
+  "artifact_handoff": {
+    "path": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/artifact_handoff.md",
+    "sha256": "6ddae6b26a7e4d63c9f865b533a21fb08f2c95a3416576b5dea34845852fc6b0"
+  },
+  "artifact_manifest": {
+    "path": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/artifact_manifest.json",
+    "sha256": "b1de50ec49482e69e2dba092d467f71780392e8f999c9c13a5a29dfffa7084f8"
+  },
+  "validation": {
+    "path": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/validation.json",
+    "sha256": "82302dd215bdd83772e2a9afcc3aa60476922ec5b74de003e284264885f84f95"
+  },
+  "models": [
+    "ets_ana_weekly",
+    "sarima_auto_weekly",
+    "ridge",
+    "lasso",
+    "xgboost",
+    "lstm",
+    "linear",
+    "nlinear",
+    "dlinear",
+    "olinear",
+    "timemixer"
+  ],
+  "random_repetitions": 30,
+  "checks": {
+    "input_manifest_files_verified": 4090,
+    "base_metric_arrays_replayed": 144,
+    "existing_results_tables_numeric_match": 4,
+    "random_rows": 2640,
+    "random_model_mapping_pairs": 330,
+    "two_level_all_ties": true,
+    "random_mean_sd_counts_recomputed": true,
+    "figures": 9,
+    "tables": 14,
+    "reused_figures": 4,
+    "figures_readable": true,
+    "latex_not_compiled": true,
+    "seed_metrics_replayed": true,
+    "cancellation_identity": true,
+    "negative_gain_signs_preserved": true,
+    "manuscripts_unchanged": true,
+    "tracked_inputs_unchanged": true,
+    "independent_artifact_cross_verification": true
+  }
+}

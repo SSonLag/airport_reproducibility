@@ -1,0 +1,53 @@
+{
+  "status": "running",
+  "training_performed": true,
+  "fit_end": "2021-12-31",
+  "selected_candidate": 0,
+  "candidate": {
+    "params": {},
+    "learning_rate": 0.0001
+  },
+  "settings": {
+    "legacy_root": "/mnt/c/research/eurocontrol-airport-traffic-analysis",
+    "data_panel": null,
+    "economic_dir": "/home/stevenpark00/research/airport/dataset/economic_2026-11-02",
+    "models": [
+      "linear"
+    ],
+    "seeds": [
+      2021,
+      2022,
+      2023
+    ],
+    "device": "cpu",
+    "workers": 2,
+    "epochs": 100,
+    "patience": 10,
+    "batch_size": 32,
+    "inner_days": 90,
+    "train_stride": 7,
+    "refit_months": 1,
+    "alphas": [
+      1.0,
+      100.0,
+      10000.0
+    ],
+    "strengths": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "buffer_days": 14,
+    "bootstrap_reps": 2000,
+    "block_origins": 4,
+    "test_end": "2026-03-31",
+    "output_dir": "/home/stevenpark00/research/airport/outputs/atm_feedback3_accuracy_review_20261116/rerun/linear",
+    "candidate_grid": null
+  },
+  "selection_source": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2/selection/linear/selection.json",
+  "original_protocol_sha256": "26ee2b43b89d14b0a2d855bcfecfea87497b0dfc160c7e1b3f57d6f31a74fd13",
+  "device_difference": "CPU rerun; original execution device in source protocol",
+  "storage": "retain all checkpoints, bases, logs, seeds, calibration and test predictions",
+  "script_sha256": "af3bd0c4f361472a32b1a4d4207775b93b0b659ff8c6be685d979b43784be219"
+}

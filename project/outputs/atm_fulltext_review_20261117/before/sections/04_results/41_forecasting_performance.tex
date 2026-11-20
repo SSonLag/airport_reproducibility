@@ -1,0 +1,11 @@
+\subsection{Forecasting Performance}
+\label{subsec:forecasting-performance}
+Table~\ref{tab:artifact-T01-forecasting} reports WAPE, MAE, and RMSE for unreconciled base forecasts at Airport and Total, using the metrics in Section~\ref{subsec:accuracy-metrics}.
+
+\input{tables/forecasting}
+
+ETS has the lowest airport WAPE at 6.33\%, followed by SARIMA at 6.66\%. At Total, SARIMA and ETS achieve 4.25\% and 4.31\%, respectively. Among neural models, NLinear has the lowest airport WAPE at 7.10\%. Model rankings differ between Airport and Total.
+
+Base accuracy at State and Region appears in \ref{app:model-settings-and-forecasts}. Airport and Total Base forecasts supply the inputs for the following minimal reconciliation comparison.
+
+\FloatBarrier

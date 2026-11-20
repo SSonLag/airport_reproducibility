@@ -1,0 +1,28 @@
+% Dependencies: booktabs, graphicx; expansion additionally xcolor with table option.
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Airport-specific error changes relative to Minimal MinT-S}
+\label{tab:artifact-T04-heterogeneity}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{+State} & \multicolumn{3}{c}{+Region} & \multicolumn{3}{c}{Full} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Model & Improved (\%) & Median & IQR & Improved (\%) & Median & IQR & Improved (\%) & Median & IQR \\
+\midrule
+ETS & 42 (59.15\%) & -0.002 & 0.016 & 25 (35.21\%) & +0.003 & 0.014 & 41 (57.75\%) & -0.003 & 0.022 \\
+SARIMA & 27 (38.03\%) & +0.005 & 0.025 & 26 (36.62\%) & +0.006 & 0.019 & 23 (32.39\%) & +0.008 & 0.046 \\
+Ridge & 39 (54.93\%) & -0.026 & 0.284 & 43 (60.56\%) & -0.046 & 0.395 & 35 (49.30\%) & +0.002 & 0.512 \\
+Lasso & 49 (69.01\%) & -0.062 & 0.209 & 37 (52.11\%) & -0.005 & 0.245 & 40 (56.34\%) & -0.031 & 0.287 \\
+XGBoost & 43 (60.56\%) & -0.057 & 0.383 & 20 (28.17\%) & +0.133 & 0.412 & 31 (43.66\%) & +0.069 & 0.499 \\
+LSTM & 47 (66.20\%) & -0.697 & 3.140 & 43 (60.56\%) & -0.277 & 4.284 & 48 (67.61\%) & -1.325 & 3.791 \\
+Linear & 50 (70.42\%) & -0.094 & 0.231 & 55 (77.46\%) & -0.112 & 0.254 & 49 (69.01\%) & -0.093 & 0.356 \\
+NLinear & 10 (14.08\%) & +0.143 & 0.435 & 25 (35.21\%) & +0.031 & 0.117 & 11 (15.49\%) & +0.217 & 0.541 \\
+DLinear & 41 (57.75\%) & -0.148 & 0.727 & 48 (67.61\%) & -0.109 & 0.252 & 42 (59.15\%) & -0.141 & 0.887 \\
+OLinear & 39 (54.93\%) & -0.055 & 0.807 & 18 (25.35\%) & +0.223 & 0.401 & 35 (49.30\%) & +0.037 & 1.001 \\
+TimeMixer & 34 (47.89\%) & +0.007 & 0.381 & 50 (70.42\%) & -0.051 & 0.144 & 32 (45.07\%) & +0.015 & 0.396 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\scriptsize Median and IQR are in pp; IQR is the 75th percentile minus the 25th percentile.\end{minipage}
+\end{table}

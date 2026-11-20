@@ -1,0 +1,29 @@
+\subsection{Intermediate-Level Effects}
+\label{subsec:intermediate-hierarchies}
+Under the primary weekly, one-day-ahead MinT-S estimation setting, intermediate forecasts reduce error more consistently at Total than at Airport. Table~\ref{tab:artifact-T03-expansion} evaluates the four structures at their common Airport ($l_0$) and Total ($l_{\mathrm T}$) levels. Each column uses the forecasts reconciled with every level included in that structure.
+\input{tables/expansion}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figures/pipeline/F01_level_changes.pdf}
+\caption{Four-to-two-level WAPE changes. (a) Individual 95\% percentile intervals use eight-origin blocks and 4,000 replications. (b) Approximate simultaneous 95\% intervals for 11 paired contrasts use 100,000 replications, RNG seed 20261111, and the indicated block lengths.}
+\label{fig:main-level-changes}
+\end{figure}
+
+Bold identifies the lowest WAPE for each model and evaluation level. Green marks decreases and red increases of at least 0.01 pp; smaller changes are unshaded. Negative $\Delta(4;2)$ indicates lower error than the minimal hierarchy.
+
+\paragraph{Separate changes at the two levels}
+Total changes range from $-1.897$ to $-0.112$ pp for Ridge, Lasso, XGBoost, LSTM, Linear, DLinear, OLinear, and TimeMixer. Airport effects are mixed: Ridge and TimeMixer deteriorate, Lasso and OLinear change little, and DLinear changes by $-0.004$ pp alongside $-0.460$ pp at Total. Linear changes by $-0.129$ and $-0.373$ pp, respectively; LSTM by $-1.207$ and $-1.897$ pp. SARIMA and NLinear have higher errors at both levels.
+
+Individual percentile intervals for the Total change remain below zero at all three block lengths for Ridge, Lasso, LSTM, Linear, DLinear, and OLinear. Linear's Airport interval remains below zero in all three settings. LSTM's Airport interval is below zero with eight-origin blocks and includes zero with 13-origin blocks. The level-specific intervals appear in \ref{app:seed-variability-and-intervals}.
+
+\paragraph{Accounting for aggregate changes}
+Equation~\eqref{eq:cancellation} relates the two levels through error cancellation. DLinear's Total change of $-0.460$ pp combines an Airport change of $-0.004$ pp with $A_f=-0.457$ pp. NLinear has $A_f=-0.111$ pp while WAPE increases by $+0.280$ pp at Airport and $+0.168$ pp at Total. Its contrast captures the smaller Total deterioration. The two level-specific changes establish the direction of the accuracy effect.
+
+\paragraph{Paired level contrast and simultaneous intervals}
+Nine models have negative observed $A_f$. Approximate simultaneous intervals across the 11 model contrasts have negative upper bounds for LSTM, Linear, DLinear, and OLinear under the primary setting. The baseline 4,000-replication intervals retain negative upper bounds at all three block lengths. With 100,000 replications, Linear's 13-origin interval includes zero across the three checked RNG seeds (Table~\ref{tab:feedback3-bootstrap-stability}). Linear therefore remains a boundary-sensitive comparison. The original primary upper bound is $-0.0006$ pp. DLinear has $A_f=-0.457$ pp and a simultaneous interval of $[-0.700,-0.213]$ pp. Other negative point estimates have intervals spanning zero. Table~\ref{tab:artifact-S04-A-simultaneous} reports all settings.
+
+\paragraph{Choice of intermediate levels}
+The lowest-WAPE structure varies by model and evaluation level. DLinear performs best with Region addition at Airport and State addition at Total. XGBoost performs best with State addition at both levels, while LSTM performs best with the full hierarchy. These comparisons identify which intermediate forecasts contribute under the same minimal reference.
+
+Sections~\ref{subsec:calibration-sensitivity} and~\ref{subsec:matched-random} examine estimation and grouping conditions before Section~\ref{subsec:airport-level-heterogeneity} describes the airport distributions.
+\FloatBarrier

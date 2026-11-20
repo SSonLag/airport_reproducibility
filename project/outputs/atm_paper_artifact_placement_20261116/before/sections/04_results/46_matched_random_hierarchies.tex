@@ -1,0 +1,29 @@
+\subsection{Geographic Composition}
+\label{subsec:matched-random}
+Figure~\ref{fig:feedback3-random-main} compares actual geography with matched random groupings for three contrasting cases. XGBoost illustrates the distinction between mean performance and distributional position, DLinear a relative geographic advantage, and NLinear unfavorable geographic composition and expansion. The panels follow the manuscript model order. Table~\ref{tab:artifact-S06-random-full} reports all 11 models. Define $D_{\mathrm{geo}}$ as actual WAPE minus the mean WAPE of 30 random mappings. Negative values favor the actual structure. At Airport and Total, actual geography has lower WAPE than the random mean for nine of 11 models. XGBoost and NLinear favor the random mean at both levels.
+
+Four-level $D_{\mathrm{geo}}$ at Airport and Total is $-0.274$ and $-0.628$ pp for LSTM, $-0.043$ and $-0.304$ pp for DLinear, and $-0.409$ and $-0.809$ pp for OLinear. XGBoost has $+0.040$ and $+0.235$ pp; NLinear has $+0.223$ and $+0.254$ pp. SARIMA illustrates the distinction between composition and expansion: actual geography has lower WAPE than the random mean, while its four-level WAPE exceeds its two-level WAPE. The complete random distributions appear in \ref{app:random-hierarchies}.
+
+For XGBoost Total with State addition, actual WAPE is 3.690\% and the random mean is 3.801\%, with 15 of 30 mappings achieving lower WAPE than actual geography. With Region addition, actual WAPE is 4.484\% and the random mean is 3.922\%; all 30 mappings achieve lower WAPE. The mean contrast and distributional position provide complementary descriptions.
+
+Reassignment changes aggregate series and their fitted intermediate forecasts together. The comparison measures their combined performance under matched group sizes. Counts summarize the 30 mappings for each model and structure. These contrasts complement the estimation results by identifying grouping-dependent changes under the same evaluation targets.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figures/pipeline/F02_random_representative.pdf}
+\caption{Actual geography and 30 matched random hierarchies for XGBoost, NLinear, and DLinear. Stars mark actual WAPE, boxes random quartiles and medians, and dashed lines the fixed two-level reference. Counts indicate random mappings with lower WAPE.}
+\label{fig:feedback3-random-main}
+\end{figure}
+
+
+
+\paragraph{XGBoost: State and Region inputs}
+XGBoost's Total WAPE is 4.142\% in the minimal hierarchy, 3.690\% with State addition, 4.484\% with Region addition, and 3.979\% in the full hierarchy. At $h=1$, direct State forecasts have lower calibration WAPE than summed airport forecasts at 11 of 27 nodes, compared with zero of four Region nodes. Across all 28 horizons, these counts are 20 and one, respectively. The primary weighting matrix uses $h=1$ errors. Tables~\ref{tab:app-xgboost-quality} and \ref{tab:app-xgboost-adjustments} connect the horizon-specific quality summaries with error correlations and reconciliation adjustments. They describe the inputs accompanying the structure-dependent final accuracy.
+Figure~\ref{fig:intermediate-quality} displays the direct-versus-summed calibration comparison. Points below the diagonal favor the direct intermediate forecast; the two horizon scopes show how this comparison changes beyond the one-day errors used for the primary weights.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/pipeline/G14_intermediate_forecast_quality.pdf}
+\caption{XGBoost calibration WAPE for direct intermediate forecasts and summed airport forecasts, at one day and across 28 horizons.}
+\label{fig:intermediate-quality}
+\end{figure}
+
+\FloatBarrier

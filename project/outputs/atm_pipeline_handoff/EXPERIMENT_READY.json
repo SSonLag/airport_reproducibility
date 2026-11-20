@@ -1,0 +1,32 @@
+{
+  "status": "ready",
+  "created_kst": "2026-11-12T21:17:59+09:00",
+  "project_root": "/home/stevenpark00/research/airport",
+  "experiment_handoff": {
+    "path": "/home/stevenpark00/research/airport/outputs/atm_pipeline_handoff/experiment_handoff.md",
+    "sha256": "4daeb046d940bcc69eb12c6a2e4e14b0e9cd2ed31db812fb0ae8f235e2b1acca"
+  },
+  "experiment_manifest": {
+    "path": "/home/stevenpark00/research/airport/outputs/atm_pipeline_handoff/experiment_manifest.json",
+    "sha256": "d5216d674eae6131be19a22f5b28e61c3f618e6219951c47e92e928e83f73730"
+  },
+  "integration_verification": {
+    "path": "/home/stevenpark00/research/airport/outputs/atm_pipeline_handoff/integration_verification.json",
+    "sha256": "b430086cd98b46fad5ebe92d5234dd856b07c503a05400288b242ea7661bed48"
+  },
+  "models": [
+    "ets_ana_weekly",
+    "sarima_auto_weekly",
+    "ridge",
+    "lasso",
+    "xgboost",
+    "lstm",
+    "linear",
+    "nlinear",
+    "dlinear",
+    "olinear",
+    "timemixer"
+  ],
+  "random_repetitions": 30,
+  "model_repeat_combinations": 330
+}

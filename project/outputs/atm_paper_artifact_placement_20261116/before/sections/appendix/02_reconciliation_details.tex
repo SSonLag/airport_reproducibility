@@ -1,0 +1,24 @@
+\section{Supplementary Reconciliation Results}
+\label{app:reconciliation-details}
+\subsection{Reconciliation under Expanded Hierarchies}
+Tables~\ref{tab:app-reconciliation-state}--\ref{tab:app-reconciliation-full} report reconciliation accuracy for 11 models under 3-State, 3-Region, and four levels. Each table compares Base, OLS, WLS, and MinT-S at Airport and Total within the same structure. Bold identifies the lowest WAPE for each model and level. These results complement the main two-level comparison.
+
+\input{tables/a_reconciliation_state}
+\input{tables/a_reconciliation_region}
+\input{tables/a_reconciliation_full}
+
+
+\FloatBarrier
+\subsection{Airport-Level Changes Relative to the Two-Level Hierarchy}
+\label{app:airport-hierarchy-details}
+Tables~\ref{tab:app-airport-state}--\ref{tab:app-airport-full} compare each expanded structure with two-level MinT-S for the same model. Improved, worsened, and unchanged counts sum to 71. Airport-specific changes follow Eq.~\eqref{eq:airport-hierarchy-gain}. Q1 and Q3 are the 25th and 75th percentiles, computed by linear interpolation between adjacent order statistics. Changes are measured in pp.
+\input{tables/a_airport_hierarchy_state}
+\input{tables/a_airport_hierarchy_region}
+\input{tables/a_airport_hierarchy_full}
+
+\FloatBarrier
+\subsection{Airport-Level Improvements Relative to Base Forecasts}
+Table~\ref{tab:app-base-heterogeneity} reports improved-airport counts and percentages relative to the same model's airport Base forecasts. Bold identifies the structure with the largest count for each model, including ties.
+\input{tables/a_base_heterogeneity}
+
+\FloatBarrier

@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Checkpoint re-inference: hierarchy contrasts with fixed original projections}
+\label{tab:feedback3-seed-recovery-contrasts}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllll}
+\toprule
+Model & Test forecasts & Airport change & Total change & $A$ \\
+\midrule
+DLinear & original\_ensemble & -0.003801508 & -0.460396328 & -0.456594819 \\
+DLinear & checkpoint\_reinference\_mean & -0.003801507 & -0.460396323 & -0.456594816 \\
+OLinear & original\_ensemble & +0.001732857 & -0.528553272 & -0.530286129 \\
+OLinear & checkpoint\_reinference\_mean & +0.001737578 & -0.528555221 & -0.530292798 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\begin{minipage}{\linewidth}\scriptsize All values are pp. The original calibration estimates and two-/four-level MinT-S matrices are held fixed. Only original test forecasts versus the mean of checkpoint re-inference predictions is changed. The comparison measures the effect of changing the test prediction source.\end{minipage}
+\end{table}

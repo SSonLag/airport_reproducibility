@@ -1,0 +1,17 @@
+\subsection{Estimation Sensitivity}
+\label{subsec:calibration-sensitivity}
+Figure~\ref{fig:feedback3-calibration-main} compares four calibration settings for ETS, XGBoost, and Linear. All settings evaluate the full 28-day horizon. The magnitude and direction of expansion effects depend on the estimation setting.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figures/pipeline/F05_calibration_sensitivity.pdf}
+\caption{Four-to-two-level error changes under four reconciliation-estimation settings. Points summarize the same 28-horizon evaluation; horizontal ranges vary by model. Lines connect settings within each evaluation level.}
+\label{fig:feedback3-calibration-main}
+\end{figure}
+
+ETS has negligible changes under the primary setting. Alternative settings give Airport changes between $-0.080$ and $-0.050$ pp and Total changes between $-0.140$ and $-0.064$ pp. XGBoost has negative Total changes in every setting, between $-0.674$ and $-0.136$ pp. Its Airport change is $-0.020$ pp under the primary setting and $-0.140$ pp with daily one-day-ahead estimation, but becomes positive with weekly and daily horizon bands ($+0.606$ and $+0.527$ pp).
+
+Linear's Total change moves from $-0.373$ pp under the primary setting to $-0.112$ pp with daily one-day-ahead estimation, then to $+0.074$ and $+0.873$ pp with weekly and daily horizon bands. Its Airport change is also positive under daily horizon-band estimation. Its paired level contrast changes from negative in the primary setting to positive in every alternative. The primary level-specific pattern therefore depends on the model and estimation design.
+Detailed numerical results are in Table~\ref{tab:artifact-S07-sensitivity}. Grouping provides a second dimension of this dependence: the same group sizes can represent different sets of airports.
+
+\FloatBarrier

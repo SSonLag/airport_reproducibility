@@ -1,0 +1,6 @@
+method,level,lead,seed_count,seed_wape_mean_pct,seed_wape_std_pp,ensemble_wape_pct
+Unreconciled,airport,all,3,6.6002494823804305,0.0,6.6002494823804305
+Unreconciled,airport,1-7,3,6.075033010533627,0.0,6.075033010533627
+Unreconciled,airport,8-14,3,6.468302608724542,0.0,6.468302608724542
+Unreconciled,airport,15-21,3,6.742768085842056,0.0,6.742768085842056
+Unreconciled,airport,22-28,3,7.105934640673908,0.0,7.105934640673908

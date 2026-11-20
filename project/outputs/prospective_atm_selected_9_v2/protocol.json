@@ -1,0 +1,522 @@
+{
+  "protocol": "prospective_v1",
+  "settings": {
+    "legacy_root": "/mnt/c/research/eurocontrol-airport-traffic-analysis",
+    "data_panel": null,
+    "economic_dir": "/home/stevenpark00/research/airport/dataset/economic_2026-11-02",
+    "models": [
+      "ets_ana_weekly",
+      "sarima_auto_weekly",
+      "ridge",
+      "lasso",
+      "linear",
+      "nlinear",
+      "lstm",
+      "timemixer",
+      "xgboost"
+    ],
+    "seeds": [
+      2021,
+      2022,
+      2023
+    ],
+    "device": "cuda",
+    "workers": 2,
+    "epochs": 100,
+    "patience": 10,
+    "batch_size": 32,
+    "inner_days": 90,
+    "train_stride": 7,
+    "refit_months": 1,
+    "alphas": [
+      1.0,
+      100.0,
+      10000.0
+    ],
+    "strengths": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "buffer_days": 14,
+    "bootstrap_reps": 2000,
+    "block_origins": 4,
+    "test_end": "2026-03-31"
+  },
+  "grid": {
+    "ets_ana_weekly": [
+      {
+        "params": {},
+        "learning_rate": 0.0001
+      }
+    ],
+    "sarima_auto_weekly": [
+      {
+        "params": {},
+        "learning_rate": 0.0001
+      }
+    ],
+    "ridge": [
+      {
+        "params": {},
+        "learning_rate": 0.0001
+      }
+    ],
+    "lasso": [
+      {
+        "params": {},
+        "learning_rate": 0.0001
+      }
+    ],
+    "linear": [
+      {
+        "params": {},
+        "learning_rate": 0.0001
+      }
+    ],
+    "nlinear": [
+      {
+        "params": {},
+        "learning_rate": 0.0001
+      }
+    ],
+    "lstm": [
+      {
+        "params": {},
+        "learning_rate": 0.0001
+      }
+    ],
+    "timemixer": [
+      {
+        "params": {},
+        "learning_rate": 0.0001
+      }
+    ],
+    "xgboost": [
+      {
+        "params": {},
+        "learning_rate": 0.0001
+      }
+    ]
+  },
+  "code": [
+    {
+      "path": "/home/stevenpark00/research/airport/src/prospective_experiment.py",
+      "sha256": "d1db72c8e022604fd0bace061ef5a51897ff17b2eb4dde2ac163b2a4865ea839"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/scripts/run_prospective_experiment.py",
+      "sha256": "a5fe5b9119c36049873846dd2bb308d7d66e12d2a516b22f01f97f73158dffa8"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/checkpoint_storage.py",
+      "sha256": "2d41e86efd611f256ca54cc87f3a159032ee3480c6919720b1795748155f4666"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/seed_results.py",
+      "sha256": "291f778e4cf55080dbe017738c9c8cad72ecb04c2738fdb241b119e9ce308a9a"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/economic_overlay.py",
+      "sha256": "c6af629d59c79dce4fa40f4a4cbbe52d804f23c615da6c76d4332b08980d94d6"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/economic_data.py",
+      "sha256": "433b8196a66d8059f9707687d1127f7e4eb64d8591ca44e56e196ef26a674a18"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/__init__.py",
+      "sha256": "d5c4e05c1244723fd376cac83c7dce2e7b2621d70563a5ca25ad23cb4358af80"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/arima.py",
+      "sha256": "cdf70dccb549b8d3a879ae2ae138a5d8a7e2e332f112e12ea4b1cbe1c40d6ae0"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/autoformer.py",
+      "sha256": "3e458ee4edca272487a14486eb33a0343aa73437b921d6a6841b1bd2a47c7747"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/common.py",
+      "sha256": "b76da5e01752fa0ec026004463f73993b876bdf68113117c6dc6871f63c12027"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/dlinear.py",
+      "sha256": "75630920563c0118603a6ed704dc8986d3ca7b532d3cdd38d4e692559886d4fb"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/economic_overlay.py",
+      "sha256": "c6af629d59c79dce4fa40f4a4cbbe52d804f23c615da6c76d4332b08980d94d6"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/ets_ana_weekly.py",
+      "sha256": "8bd2b78c26e486776e22924afcbd0953806b5d4acabdc84dc2a07b77d5db025f"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/lasso.py",
+      "sha256": "9f5b8003b8e5efef1c48ac4a8ab1cd10e5eb2ac5c1eb79ac4d69cb8f1faa4820"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/lightgbm.py",
+      "sha256": "790f6ab1fae191cc5dcd3907209a03cbd340cd8e53405a1b577c1f02eeb26c89"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/linear.py",
+      "sha256": "e2f34f4f13a32038e0a2737e6b1b4e91f628a9f09b76541d54faa9b7b98cc6ed"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/lstm.py",
+      "sha256": "381305c9e974f421cc40efcf98044e348a18526661519daa71c0cacf8fcb896e"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/neural.py",
+      "sha256": "8236482c21bd31105b9117d00807b77762eecb8b641ba60195e3579ba1ce5deb"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/nlinear.py",
+      "sha256": "449258e02de21f45648805bd1b44bf33c719aaa2e80ec7a0d3fc3e5b0eb15ddc"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/numerical.py",
+      "sha256": "91e89dfc6874ddc3deaa1895ea33f93c214e89fabc8c125a8c5e7018844e9117"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/olinear.py",
+      "sha256": "c8646aeb0adb597df76023c1b6aacbd05604462750e6624e36fa85d4218c6d2b"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/resnet.py",
+      "sha256": "8a848686b88ef3c0bf4f300b564cc6574b15ba137c19da96865352dfcf0e8783"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/resnet18.py",
+      "sha256": "176ae7ff34a0ac26fbfcf0cb39c461b1ffbc1d6cad1ec36e6968cbcfa80a180b"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/resnet50.py",
+      "sha256": "f99be77ca150286081acbcb9d2dd52586c83c0cb7c2bf4392ab02dd382f59876"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/ridge.py",
+      "sha256": "3c91614056440095db6efb0c93a87760d587f7512265a15b979442cd2f644759"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/sarima_auto_weekly.py",
+      "sha256": "2c106afe63a825b49603cdea13da4034b352f116ad19d7e047078573c1bc3cf3"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/seasonal_naive_364.py",
+      "sha256": "6c6f5e0404fe1f6e48899bd0f8c1bcf66d0f00ec1b46d312b19ef6f5df87c05d"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/seasonal_naive_7.py",
+      "sha256": "d7d81f72ce4036a891972b468243864a5db6411296d748a95a28e48837fe7830"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/statistical.py",
+      "sha256": "72bf045fe33e87b6c51b8950d418c9a7cf06bad0397c4bcb832d6c34c2d08019"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/statistical_numerics.py",
+      "sha256": "3c2e3658ab38ef97830421c4fdefbf65d940e984b1f92777e2dee2284ff8263d"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/timemixer.py",
+      "sha256": "8d73bd1b5c337df13dccffd3ba679e9c51ca8460bdb45be97d14f6f3e645e4ef"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/src/module/xgboost.py",
+      "sha256": "af1c728b0fc83372aea12303c1c5910700d1b5fe2c5ca467fa8be3b37eb26cd9"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/alignment/__init__.py",
+      "sha256": "1ce3ead412e5932be9408e0d938619b8951e824ae86826a8c40218ce1a25a10a"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/alignment/inference.py",
+      "sha256": "4970796a8ce75e564fc0176f5ed445cf3bf01c0bdea692ce90171e6dd7fb9016"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/alignment/metrics.py",
+      "sha256": "221a9d62778939b96883eaa54591b25aaae9ff6f31b9a280bac342df03fe90fc"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/data/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/data/io.py",
+      "sha256": "56ba1296d06aa9da387dfd5729ae9bee401afc2e6febca5fbebee35522113784"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/eda/scatter_plot.py",
+      "sha256": "48eeceb2ed6ffb05319ed8d7b9e53cc16e500ee39969c4faa1b71a188353b6e5"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/error_decomposition/__init__.py",
+      "sha256": "f6328065df7526aa5c7760a42a0dbc76b046ebcaa33c41fb4c67ad0dc1148b21"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/error_decomposition/her.py",
+      "sha256": "a0dbcc9cb08371531a679849c96552f81132506a27a76a35b4a6e4b0b8d001e8"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/evaluation/__init__.py",
+      "sha256": "e0c508c6ee152e488cf7f3e9c0ef8c156bbec632cd79e5dde83952866c80d430"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/evaluation/average_relative.py",
+      "sha256": "dc6360f4383ccbcf1dbed0ad648604329043acaa42432239f1378bc79f3cdc51"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/evaluation/forecast_gap.py",
+      "sha256": "2b333318e5a08d771de047d09e5c2d6bc3940ae9bc838a46d6c3f79f5710e7af"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/evaluation/ltsf_reporting.py",
+      "sha256": "e647954776c1057c238fb5223abdbbedbecd9763e8b01989c875ae642aca7269"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/evaluation/metrics.py",
+      "sha256": "7240089d8747d4a38666f53c4d13292933673635190146fed9c8f307705506c4"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/evaluation/parent_child_similarity.py",
+      "sha256": "f4155906edd391893a8cdc5219f52c2500ac5522491cd756912181ae4bca004d"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/evaluation/reconciliation_selection.py",
+      "sha256": "817556201125fd5dcff1e475278dab15997b375ca15261780c4853b6ca57ed76"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/evaluation/wape.py",
+      "sha256": "20627da845f3a9b62b96080c311bd72a4213d42f71a93b8706e9d7034b291c5f"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/features/dynamic_share_features.py",
+      "sha256": "7822880f6de74652f55f8fb803e229f1a2861cb13c6e9149f814c2b6476c345f"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/forecasting/__init__.py",
+      "sha256": "b2b6a32ad479a68b424fef67b8a76b8f875f531b059e69f85923b6e521113be3"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/forecasting/lstm.py",
+      "sha256": "d97bcbd080fec4398c90bd340caaed76fd5c32898ea04f13beb13d070d4020c3"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/hierarchy/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/hierarchy/aggregate.py",
+      "sha256": "a6c046e160243992a69433c2c54d7265d30afd827c5551af0b26b04005f11510"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/hierarchy/build_ecac4.py",
+      "sha256": "5592694e518db28175b3341de2ea0a30b6e17486cf60696c6dc982c31dab1076"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/hierarchy/ecac4_mapping.py",
+      "sha256": "0d154523799c912f8d3d4ff4e91f2831a808c55f031bfe0a36468f0c03b9a15a"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/hierarchy/summing_matrix.py",
+      "sha256": "24a8beca951c539bf6180917cf1a480182fefec061dd705156b34c2a873aac87"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/hierarchy/validate.py",
+      "sha256": "0342b0807151aa1f066620be1c7a5268ba87b60ef1a79fb95b405bc30aa3e2c4"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/imputation/__init__.py",
+      "sha256": "7a50e47b4f6c3b5eae1b1b3512f405740259cf05163900dc531c9d3994624a2e"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/imputation/sprint.py",
+      "sha256": "4ccb7268c770caff27c9bed2dd358a55b6c6bad531eeccbff30e95eee1a4025a"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/layers/AutoCorrelation.py",
+      "sha256": "df4731e03965b79415b58acc5359e1a295a6e9c773041d341a735c4ccfaef7ef"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/layers/Autoformer_EncDec.py",
+      "sha256": "512a01144804da2a64ade5c1e687b624a0257238da18ea02af0720479ea216e2"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/layers/Embed.py",
+      "sha256": "3743a14dd505f9caafb512727b10bec2d4a84d84cacc6f8936f33a5071e2a0a2"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/layers/SelfAttention_Family.py",
+      "sha256": "08770f95382f20b716202595ee699f1738f9099660a07b0acef8cf2a3abbf476"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/layers/Transformer_EncDec.py",
+      "sha256": "b543702cf5764d678be8d8a68d878853af022e7b55ce812d941f81b8bc6a68b6"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/layers/__init__.py",
+      "sha256": "9706a72a18098aadece5d1b16a36980b4c366d8fe0cd7d8addd71a02ca86e717"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/Autoformer.py",
+      "sha256": "31a0c06e750a517ccd42a0790bd041c8bd43e796ea6c25619ab2c6845077bbb4"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/CDLinear.py",
+      "sha256": "2dd37ae5fb0cccc72f341e61a6706d12a399704b2cb3fe6674b8bf2bf1ec7d24"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/DLinear.py",
+      "sha256": "9548e7a43bc2fc60241210f3a0aa1adf9bcf6844dbd2146e1302978d3c8deb6f"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/HDLinear.py",
+      "sha256": "e36e5e2b35e78eeba7c04cbe9824a57183000426dd889215cc4a36be0efc5f72"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/Informer.py",
+      "sha256": "2b9d78a013a77ef1b68216cb979350993736e809605f0ab3033cbafd30a85237"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/Linear.py",
+      "sha256": "844da72c09fccb59d9c3d57bad45b0685aa8e974b256efc2b10455768dae3239"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/NLinear.py",
+      "sha256": "9561792ea547c5dc9bc1fab7e69f196105ee4b5d3564bc4d103d0df2b97523e5"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/OLinear.py",
+      "sha256": "dfe6cd54afc3785a4a87ffb49958d06789bfa6025e0d82c81e1ef731ca0b89b5"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/Stat_models.py",
+      "sha256": "dfe3814ba83752f8327cad393d2d0847d4881654226b29e0acdb80f20764b150"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/TimeMixer.py",
+      "sha256": "f0cb9365c5d6a03ffb424f067800ed1e7c4cbcea3a3b0cbbba475714da1d185a"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/TimeMixerPP.py",
+      "sha256": "c22cbfbbacd27c39bcffaceb9627580cf3d5c7ad0372b31401fff96934b85622"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/Transformer.py",
+      "sha256": "7cc4a442eed7b7c595b309b816f7be7bf1f31e0bcba4d3001189b54b31cee80d"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/__init__.py",
+      "sha256": "ad7098c40225f11cabd2a1179fa5780c790362f90eaf05e6041aad2d3580313e"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixer/__init__.py",
+      "sha256": "27acec62de4231e94a1ddeccb6eab21c9669cd152f68ecb86d7b6cd6560e5b4b"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixer/decomposition.py",
+      "sha256": "bc9555177fec3867372a18f90da088d51e08d083cc927e40d788cda5af6150e3"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixer/embedding.py",
+      "sha256": "4a4074404e2e20316a017b967355ff3ea2b1a6acdfecee94ee075d2a2271c189"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixer/normalization.py",
+      "sha256": "27919c81cfc563b3cee557038d1356f3648db2eb128cb0eda3a699b370089c00"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixerpp/__init__.py",
+      "sha256": "e14e35ccef4ed488134302493eafc0f5426ec092cf1a36694bccd67cb466772c"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixerpp/attention.py",
+      "sha256": "c9e6ef031acf3dd20a4e766c2e818eaba054376d0005a621cffc52768cfa2cdd"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixerpp/embedding.py",
+      "sha256": "16acbbe847ae4672d67a5f8183910141f8874fcdfff8c2f814253a6beb297156"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixerpp/inception.py",
+      "sha256": "776e76390b11bf45caa12b3b5563b5fd96b917d027b5c964930a0aeecf9fc54d"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixerpp/layers.py",
+      "sha256": "cb7ea188116b0365b508172924ee4bcad2bb866ce7f158c0572dddab3f51c4ab"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/models/timemixerpp/normalization.py",
+      "sha256": "2aec5b93e15caa96b048ae47f01f7df4b524768535d6a758d7a3560f35033252"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/module.py",
+      "sha256": "e95f6e72a4055ecb76d35c973fb291e323bf91c6fa0c3e84b30a22cf5c3dcc99"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/olinear_provenance.py",
+      "sha256": "d72f9fda98177709a2a91e1cedd16e8c08c58ec8b2c54a4bb2418f1303fe81bc"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/utils/__init__.py",
+      "sha256": "13bba64a0de1ebcf97596416d6179ed903943f28c8818ec2fb1455d67362babc"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/utils/masking.py",
+      "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/utils/timefeatures.py",
+      "sha256": "2ad031a425f6f02b88db1918333a30937e41b18f435df90e6bcbb6470427221b"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/validation/__init__.py",
+      "sha256": "d9b40e590cad2f758a10689b2617d4f10c2f2c51b6a9be7034809700989a5a05"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/src/validation/window_splitters.py",
+      "sha256": "daead84f4698cdf2030c1f3133126efe7cca23a7c78d7022a41814c0673231b7"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/scripts/evaluation/run_full_forecast_reconciliation_matrix.py",
+      "sha256": "963a8785d0109ec678ae34663f650627a5f69875e7538074e796b17ce7db6a92"
+    },
+    {
+      "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/scripts/evaluation/run_prior_study_reconciliation_supplement.py",
+      "sha256": "d1a88bec703f790711d491c2bde9259de5cca511d7eee8ea5077342c3deedad6"
+    }
+  ],
+  "data_sha256": "ccb2fc5c6ae935d9a6462df91b6bbc96bd850f0e6e7e41d3fbb8315567d8f8db",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "torch": "2.12.0",
+    "statsmodels": "0.15.0",
+    "lightgbm": "4.6.0",
+    "xgboost": "2.1.4",
+    "pmdarima": "2.1.1"
+  },
+  "macro": [
+    {
+      "path": "/home/stevenpark00/research/airport/dataset/economic_2026-11-02/raw/ecb_rtd_gdp_history.csv",
+      "sha256": "e64e1b00d1908ae08a4e7813bc4b1a5c98f366b70b30afa42c4685c1953dd83d"
+    },
+    {
+      "path": "/home/stevenpark00/research/airport/dataset/economic_2026-11-02/raw/ecb_rtd_esi_history.csv",
+      "sha256": "d92b4b676bdcaa97f6a0101364ae8bbcf9fcd9a5dcafeb67ee0a7e770f42906e"
+    }
+  ],
+  "availability_assumption": "traffic observed by end of cutoff_date; no publication lag",
+  "test_status": "previously inspected period; leakage-corrected reanalysis, not fresh holdout",
+  "storage_policy": "seed_predictions_only_v2"
+}

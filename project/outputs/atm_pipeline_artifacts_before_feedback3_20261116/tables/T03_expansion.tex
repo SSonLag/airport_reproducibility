@@ -1,0 +1,28 @@
+% Dependencies: booktabs, graphicx; expansion additionally xcolor with table option.
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{MinT-S accuracy by hierarchy and gains from two to four levels}
+\label{tab:artifact-T03-expansion}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+ & \multicolumn{5}{c}{Airport} & \multicolumn{5}{c}{Sample total} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+Model & 2 & 3-State & 3-Region & 4 & $\Delta(2-4)$ & 2 & 3-State & 3-Region & 4 & $\Delta(2-4)$ \\
+\midrule
+ETS & 6.33 & \textbf{6.33} & 6.34 & 6.33 & +0.001 & 4.21 & \textbf{4.21} & 4.22 & 4.21 & +0.000 \\
+SARIMA & \textbf{6.67} & 6.68 & 6.68 & 6.69 & \cellcolor[RGB]{250,226,226}-0.021 & \textbf{4.06} & 4.07 & 4.08 & 4.09 & \cellcolor[RGB]{250,226,226}-0.032 \\
+Ridge & 9.10 & 9.12 & \textbf{9.05} & 9.14 & \cellcolor[RGB]{250,226,226}-0.043 & 5.69 & 5.59 & 5.55 & \textbf{5.53} & \cellcolor[RGB]{225,242,227}+0.159 \\
+Lasso & 8.78 & \textbf{8.72} & 8.78 & 8.78 & -0.006 & 5.64 & 5.50 & 5.54 & \textbf{5.48} & \cellcolor[RGB]{225,242,227}+0.165 \\
+XGBoost & 8.01 & \textbf{7.86} & 8.19 & 7.99 & \cellcolor[RGB]{225,242,227}+0.020 & 4.14 & \textbf{3.69} & 4.48 & 3.98 & \cellcolor[RGB]{225,242,227}+0.163 \\
+LSTM & 16.57 & 15.67 & 16.49 & \textbf{15.36} & \cellcolor[RGB]{225,242,227}+1.207 & 9.86 & 8.45 & 9.40 & \textbf{7.97} & \cellcolor[RGB]{225,242,227}+1.897 \\
+Linear & 7.61 & 7.50 & \textbf{7.46} & 7.48 & \cellcolor[RGB]{225,242,227}+0.129 & 4.95 & 4.61 & 4.73 & \textbf{4.58} & \cellcolor[RGB]{225,242,227}+0.373 \\
+NLinear & \textbf{7.10} & 7.33 & 7.16 & 7.38 & \cellcolor[RGB]{250,226,226}-0.280 & 4.49 & 4.68 & \textbf{4.44} & 4.65 & \cellcolor[RGB]{250,226,226}-0.168 \\
+DLinear & 7.10 & 7.11 & \textbf{7.02} & 7.10 & +0.004 & 4.59 & \textbf{4.11} & 4.39 & 4.13 & \cellcolor[RGB]{225,242,227}+0.460 \\
+OLinear & \textbf{8.58} & 8.66 & 8.89 & 8.58 & -0.002 & 6.42 & 6.04 & 6.68 & \textbf{5.89} & \cellcolor[RGB]{225,242,227}+0.529 \\
+TimeMixer & 7.19 & 7.21 & \textbf{7.13} & 7.22 & \cellcolor[RGB]{250,226,226}-0.032 & 4.37 & \textbf{4.25} & 4.28 & 4.26 & \cellcolor[RGB]{225,242,227}+0.112 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\scriptsize WAPE is in \%; gains are in pp. Positive gains indicate improvement. Shading uses unrounded gains with magnitude at least 0.01 pp.\end{minipage}
+\end{table}

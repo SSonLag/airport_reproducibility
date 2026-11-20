@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Checkpoint re-inference and original-ensemble differences}
+\label{tab:feedback3-seed-recovery}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllll}
+\toprule
+Model & Recovery & Max prediction difference & Airport WAPE difference & Total WAPE difference \\
+\midrule
+DLinear & Saved checkpoint inference & 0.002292 & +0.000000006 & +0.000000020 \\
+OLinear & Saved checkpoint inference & 0.167394 & -0.000086110 & +0.000041584 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\begin{minipage}{\linewidth}\scriptsize Seed checkpoints 2021--2023 were loaded separately; inference was run on CPU without training. Prediction differences are movements; WAPE differences are re-inferred mean minus original ensemble (pp). The numerical cause is not established. Original ensemble and calibration results remain the primary experiment.\end{minipage}
+\end{table}

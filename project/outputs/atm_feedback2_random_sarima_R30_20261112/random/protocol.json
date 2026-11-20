@@ -1,0 +1,23 @@
+{
+  "settings": {
+    "source": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_12_combined",
+    "analysis": "/home/stevenpark00/research/airport/outputs/atm_structure_events_selected_12_v2",
+    "output": "/home/stevenpark00/research/airport/outputs/atm_feedback2_random_sarima_R30_20261112",
+    "legacy_root": "/mnt/c/research/eurocontrol-airport-traffic-analysis",
+    "data_panel": null,
+    "device": "cuda",
+    "dense": false,
+    "allow_refit": true,
+    "random_cache_from": "/home/stevenpark00/research/airport/outputs/atm_feedback2_random_remaining6_R30_20261112",
+    "random_models": [
+      "sarima_auto_weekly"
+    ],
+    "repetitions": 30,
+    "seed": 20261111,
+    "bootstrap_reps": 4000
+  },
+  "script_sha256": "d297f6507c8a86470fd61c2e33bccda66b3fa3bdccf1ab68f016b29f2f7f9b4f",
+  "random_models": [
+    "sarima_auto_weekly"
+  ]
+}

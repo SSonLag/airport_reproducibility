@@ -1,0 +1,17 @@
+\section{Seed Variability and Hierarchy-Contrast Intervals}
+\label{app:seed-variability-and-intervals}
+\FloatBarrier
+\subsection{Seed-wise Base Accuracy}
+Tables~\ref{tab:artifact-S02-seed-common} and \ref{tab:artifact-S03-seed-intermediate} summarize metrics computed separately for seeds 2021, 2022, and 2023 by their mean and sample standard deviation, with denominator $3-1$. Main-text Base accuracy instead evaluates the mean prediction. ETS and SARIMA use single fits. DLinear and OLinear seed summaries use recovered prediction bundles whose averages differ from the original ensemble by at most 0.002292 and 0.167394 movements, respectively; main-text accuracy retains the original ensemble predictions.
+\input{tables/a_seed_metrics_common}
+\input{tables/a_seed_metrics_intermediate}
+
+\FloatBarrier
+\subsection{Level-Specific Hierarchy-Contrast Intervals}
+Table~\ref{tab:app-level-intervals} reports Airport and Total changes from two to four levels and their individual intervals. Eight-origin blocks are primary, with four and 13 origins included for sensitivity assessment.
+\input{tables/a_hierarchy_intervals_levels}
+\FloatBarrier
+\subsection{Simultaneous Paired Level-Contrast Intervals}
+Table~\ref{tab:artifact-S04-A-simultaneous} reports the 100,000-replication simultaneous intervals used in Figure~\ref{fig:main-level-changes}. Linear's 13-origin interval includes zero; this result is retained across the three checked RNG seeds. Detailed Monte Carlo stability, checkpoint re-inference, and final-fit replication records are supplied in the analysis archive (\ref{app:reproducibility}).
+\input{tables/a_simultaneous}
+\FloatBarrier

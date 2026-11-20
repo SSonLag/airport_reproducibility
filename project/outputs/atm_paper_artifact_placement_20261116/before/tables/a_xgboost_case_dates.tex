@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{XGBoost airport error balance at selected one-day-ahead forecasts}
+\label{tab:app-xgboost-case-dates}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+Target date & Hierarchy & Overprediction & Underprediction & Absolute error & Absolute net error \\
+\midrule
+2023-10-16 & 2 & 295.4 & 1384.5 & 1679.9 & 1089.1 \\
+2023-10-16 & 3-State & 295.8 & 1378.4 & 1674.1 & 1082.6 \\
+2023-10-16 & 3-Region & 268.5 & 1436.4 & 1704.9 & 1167.9 \\
+2023-10-16 & 4 & 266.2 & 1432.4 & 1698.6 & 1166.1 \\
+2024-07-29 & 2 & 375.3 & 1252.6 & 1627.9 & 877.3 \\
+2024-07-29 & 3-State & 390.0 & 1230.9 & 1620.9 & 840.9 \\
+2024-07-29 & 3-Region & 360.3 & 1342.9 & 1703.2 & 982.6 \\
+2024-07-29 & 4 & 382.0 & 1328.0 & 1710.0 & 946.0 \\
+2025-05-19 & 2 & 545.1 & 1282.3 & 1827.4 & 737.2 \\
+2025-05-19 & 3-State & 611.8 & 1164.7 & 1776.5 & 552.9 \\
+2025-05-19 & 3-Region & 489.2 & 1494.3 & 1983.4 & 1005.1 \\
+2025-05-19 & 4 & 497.7 & 1398.1 & 1895.8 & 900.4 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\begin{minipage}{\linewidth}\scriptsize Cases use zero-based positions $\operatorname{round}\{(166-1)(0.25,0.50,0.75)\}=(41,82,124)$ in chronologically sorted evaluation origins, with NumPy ties-to-even rounding. Horizon is one; target dates index the first forecast target. The figure uses the middle case (position 82).\end{minipage}
+\end{table}

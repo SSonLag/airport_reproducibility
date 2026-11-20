@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "models": [
+    "seasonal_naive_364",
+    "ets_ana_weekly",
+    "sarima_auto_weekly",
+    "ridge",
+    "lasso",
+    "linear",
+    "nlinear",
+    "dlinear",
+    "olinear",
+    "lstm",
+    "timemixer",
+    "xgboost"
+  ],
+  "reused_models": [
+    "seasonal_naive_364",
+    "dlinear",
+    "olinear"
+  ],
+  "new_models": [
+    "ets_ana_weekly",
+    "sarima_auto_weekly",
+    "ridge",
+    "lasso",
+    "linear",
+    "nlinear",
+    "lstm",
+    "timemixer",
+    "xgboost"
+  ],
+  "operation": "checked references to completed base predictions; no fitting"
+}

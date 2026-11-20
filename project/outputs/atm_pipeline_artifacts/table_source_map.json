@@ -1,0 +1,133 @@
+{
+  "tables": {
+    "a_airport_hierarchy_full.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_airport_hierarchy_full.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_airport_hierarchy_full.csv"
+    },
+    "a_airport_hierarchy_region.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_airport_hierarchy_region.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_airport_hierarchy_region.csv"
+    },
+    "a_airport_hierarchy_state.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_airport_hierarchy_state.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_airport_hierarchy_state.csv"
+    },
+    "a_base_heterogeneity.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_base_heterogeneity.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_base_heterogeneity.csv"
+    },
+    "a_base_intermediate_levels.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_base_intermediate_levels.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_base_intermediate_levels.csv"
+    },
+    "a_bias_changes.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_bias_changes.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_bias_changes.csv"
+    },
+    "a_bootstrap_stability.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_bootstrap_stability.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_bootstrap_stability.csv"
+    },
+    "a_hierarchy_intervals_airport.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_hierarchy_intervals_airport.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_hierarchy_intervals_airport.csv"
+    },
+    "a_hierarchy_intervals_europe.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_hierarchy_intervals_europe.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_hierarchy_intervals_europe.csv"
+    },
+    "a_level_gain_contrast.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_level_gain_contrast.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_level_gain_contrast.csv"
+    },
+    "a_linear_calibration_reconstruction.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_linear_calibration_reconstruction.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_linear_calibration_reconstruction.csv"
+    },
+    "a_model_settings.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_model_settings.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_model_settings.csv"
+    },
+    "a_negative_gain_sensitivity.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_negative_gain_sensitivity.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_negative_gain_sensitivity.csv"
+    },
+    "a_negative_mints.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_negative_mints.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_negative_mints.csv"
+    },
+    "a_random_full.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_random_full.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_random_full.csv"
+    },
+    "a_reconciliation_full.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_reconciliation_full.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_reconciliation_full.csv"
+    },
+    "a_reconciliation_region.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_reconciliation_region.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_reconciliation_region.csv"
+    },
+    "a_reconciliation_state.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_reconciliation_state.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_reconciliation_state.csv"
+    },
+    "a_seed_metrics_common.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_seed_metrics_common.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_seed_metrics_common.csv"
+    },
+    "a_seed_metrics_intermediate.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_seed_metrics_intermediate.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_seed_metrics_intermediate.csv"
+    },
+    "a_seed_recovery_contrasts.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_seed_recovery_contrasts.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_seed_recovery_contrasts.csv"
+    },
+    "a_seed_recovery_provenance.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_seed_recovery_provenance.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_seed_recovery_provenance.csv"
+    },
+    "a_sensitivity.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_sensitivity.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_sensitivity.csv"
+    },
+    "a_simultaneous.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_simultaneous.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_simultaneous.csv"
+    },
+    "a_size_paired_gains.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_size_paired_gains.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_size_paired_gains.csv"
+    },
+    "a_xgboost_adjustments.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_xgboost_adjustments.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_xgboost_adjustments.csv"
+    },
+    "a_xgboost_case_dates.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_xgboost_case_dates.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_xgboost_case_dates.csv"
+    },
+    "a_xgboost_quality.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/a_xgboost_quality.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_a_xgboost_quality.csv"
+    },
+    "expansion.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/expansion.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_expansion.csv"
+    },
+    "forecasting.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/forecasting.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_forecasting.csv"
+    },
+    "heterogeneity.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/heterogeneity.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_heterogeneity.csv"
+    },
+    "minimal.tex": {
+      "path": "/home/stevenpark00/research/airport/docs/paper_ATM_eng/tables/minimal.tex",
+      "cells_csv": "/home/stevenpark00/research/airport/outputs/atm_pipeline_artifacts/data/table_cells_minimal.csv"
+    }
+  },
+  "note": "Exact displayed cells are table_cells_*.csv; source_*.csv and signed derived datasets retain unrounded results. Source gain convention is retained only in explicitly named source_* files; displayed changes are expanded minus reference."
+}

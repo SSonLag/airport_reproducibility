@@ -1,0 +1,28 @@
+% Dependencies: booktabs, graphicx; expansion additionally xcolor with table option.
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Two-level reconciliation WAPE (\%) and MinT-S gap (pp)}
+\label{tab:artifact-T02-minimal}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+ & \multicolumn{6}{c}{Airport} & \multicolumn{6}{c}{Total} \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-13}
+Model & BU & TD & OLS & WLS & MinT-S & Gap & TD & BU & OLS & WLS & MinT-S & Gap \\
+\midrule
+ETS & \textbf{6.331} & 14.785 & 6.421 & 6.333 & 6.331 & .000 & 4.308 & \textbf{4.210} & 4.305 & 4.213 & 4.212 & .002 \\
+SARIMA & \textbf{6.664} & 14.854 & 6.773 & 6.667 & 6.670 & .007 & 4.245 & \textbf{4.038} & 4.241 & 4.049 & 4.059 & .021 \\
+Ridge & 9.082 & 14.827 & 9.262 & \textbf{9.081} & 9.099 & .018 & 5.917 & \textbf{5.667} & 5.911 & 5.667 & 5.686 & .020 \\
+Lasso & \textbf{8.770} & 14.821 & 9.140 & 8.770 & 8.778 & .009 & 6.161 & 5.658 & 6.150 & 5.663 & \textbf{5.642} & - \\
+XGBoost & 7.988 & 15.290 & 9.111 & \textbf{7.988} & 8.010 & .022 & 5.224 & 4.144 & 5.192 & 4.143 & \textbf{4.142} & - \\
+LSTM & 16.562 & \textbf{15.641} & 16.145 & 16.496 & 16.569 & .929 & \textbf{8.433} & 9.832 & 8.443 & 9.716 & 9.865 & 1.432 \\
+Linear & 7.799 & 15.212 & 9.058 & 7.823 & \textbf{7.611} & - & 7.020 & 5.233 & 6.990 & 5.269 & \textbf{4.950} & - \\
+NLinear & \textbf{7.100} & 14.778 & 7.753 & 7.109 & 7.102 & .003 & 5.338 & 4.489 & 5.321 & 4.502 & \textbf{4.486} & - \\
+DLinear & 7.344 & 16.231 & 10.959 & 7.370 & \textbf{7.104} & - & 9.458 & 5.018 & 9.384 & 5.056 & \textbf{4.587} & - \\
+OLinear & 8.482 & 15.290 & 8.554 & \textbf{8.454} & 8.580 & .126 & 5.821 & 6.330 & \textbf{5.805} & 6.294 & 6.419 & .614 \\
+TimeMixer & 7.325 & 15.824 & 9.501 & 7.333 & \textbf{7.189} & - & 7.433 & 4.600 & 7.383 & 4.611 & \textbf{4.370} & - \\
+\bottomrule
+\end{tabular}}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\scriptsize Bold identifies the lowest WAPE within each model and level. Gap is MinT-S WAPE minus the minimum, computed before rounding and shown to three decimal places; a dash denotes MinT-S attaining the minimum. Leading zeros are omitted for gaps below one.\end{minipage}
+\end{table}

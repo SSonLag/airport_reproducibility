@@ -1,0 +1,104 @@
+{
+  "selected_epoch": 14,
+  "inner_train_end": "2021-10-02",
+  "inner_validation_end": "2021-12-31",
+  "final_train_end": "2021-12-31",
+  "history": [
+    {
+      "epoch": 1,
+      "validation_wape_pct": 22.849746911349932
+    },
+    {
+      "epoch": 2,
+      "validation_wape_pct": 18.331509154073483
+    },
+    {
+      "epoch": 3,
+      "validation_wape_pct": 16.669109004410767
+    },
+    {
+      "epoch": 4,
+      "validation_wape_pct": 17.031807702167438
+    },
+    {
+      "epoch": 5,
+      "validation_wape_pct": 16.882195044031874
+    },
+    {
+      "epoch": 6,
+      "validation_wape_pct": 15.621770214047705
+    },
+    {
+      "epoch": 7,
+      "validation_wape_pct": 13.26342437574561
+    },
+    {
+      "epoch": 8,
+      "validation_wape_pct": 11.939056584319811
+    },
+    {
+      "epoch": 9,
+      "validation_wape_pct": 11.120058987295275
+    },
+    {
+      "epoch": 10,
+      "validation_wape_pct": 10.868225283760156
+    },
+    {
+      "epoch": 11,
+      "validation_wape_pct": 10.855003460607051
+    },
+    {
+      "epoch": 12,
+      "validation_wape_pct": 10.876422253965663
+    },
+    {
+      "epoch": 13,
+      "validation_wape_pct": 10.33296510546553
+    },
+    {
+      "epoch": 14,
+      "validation_wape_pct": 10.088819917790213
+    },
+    {
+      "epoch": 15,
+      "validation_wape_pct": 11.621738597612737
+    },
+    {
+      "epoch": 16,
+      "validation_wape_pct": 10.996095063055124
+    },
+    {
+      "epoch": 17,
+      "validation_wape_pct": 11.188078329851438
+    },
+    {
+      "epoch": 18,
+      "validation_wape_pct": 10.84985043673272
+    },
+    {
+      "epoch": 19,
+      "validation_wape_pct": 11.52619801020772
+    },
+    {
+      "epoch": 20,
+      "validation_wape_pct": 11.281898957658669
+    },
+    {
+      "epoch": 21,
+      "validation_wape_pct": 12.083774300291951
+    },
+    {
+      "epoch": 22,
+      "validation_wape_pct": 11.579507396844987
+    },
+    {
+      "epoch": 23,
+      "validation_wape_pct": 11.319684917955124
+    },
+    {
+      "epoch": 24,
+      "validation_wape_pct": 12.006427828618323
+    }
+  ]
+}

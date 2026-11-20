@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "models": [
+    "dlinear",
+    "olinear",
+    "linear"
+  ],
+  "training_performed": true
+}

@@ -1,0 +1,26 @@
+% Dependencies: booktabs, graphicx; expansion additionally xcolor with table option.
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Total hierarchy change and individual 95\% intervals (pp)}
+\label{tab:artifact-S05-intervals-europe}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Model & $\Delta(4;2)$ & Block 4 & Block 8 & Block 13 \\
+\midrule
+ETS & +0.000 & $[-0.017, +0.018]$ & $[-0.018, +0.017]$ & $[-0.017, +0.016]$ \\
+SARIMA & +0.032 & $[+0.008, +0.054]$ & $[+0.013, +0.051]$ & $[+0.016, +0.048]$ \\
+Ridge & -0.159 & $[-0.264, -0.044]$ & $[-0.268, -0.042]$ & $[-0.268, -0.041]$ \\
+Lasso & -0.165 & $[-0.235, -0.090]$ & $[-0.235, -0.088]$ & $[-0.234, -0.090]$ \\
+XGBoost & -0.163 & $[-0.307, -0.024]$ & $[-0.335, -0.001]$ & $[-0.339, +0.001]$ \\
+LSTM & -1.897 & $[-2.693, -0.994]$ & $[-2.933, -0.775]$ & $[-3.129, -0.580]$ \\
+Linear & -0.373 & $[-0.475, -0.269]$ & $[-0.494, -0.248]$ & $[-0.497, -0.255]$ \\
+NLinear & +0.168 & $[+0.146, +0.190]$ & $[+0.148, +0.189]$ & $[+0.148, +0.189]$ \\
+DLinear & -0.460 & $[-0.745, -0.160]$ & $[-0.778, -0.131]$ & $[-0.771, -0.152]$ \\
+OLinear & -0.529 & $[-0.861, -0.211]$ & $[-0.895, -0.193]$ & $[-0.921, -0.188]$ \\
+TimeMixer & -0.112 & $[-0.266, +0.028]$ & $[-0.283, +0.040]$ & $[-0.276, +0.039]$ \\
+\bottomrule
+\end{tabular}}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\scriptsize Individual percentile intervals, conditional on fixed forecasts and projections.\end{minipage}
+\end{table}

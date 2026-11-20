@@ -1,0 +1,31 @@
+\subsection{Intermediate-Level Effects}
+\label{subsec:intermediate-hierarchies}
+The hierarchy comparison begins with weekly, one-day-ahead MinT-S estimation. Under this primary setting, intermediate forecasts reduce error more consistently at Total than at Airport. Table~\ref{tab:artifact-T03-expansion} evaluates the four structures at their common Airport and Total levels. Each column uses the forecasts reconciled with every level included in that structure.
+\input{tables/expansion}
+
+Bold identifies the lowest WAPE for each model and evaluation level. Green marks decreases and red increases of at least 0.01 pp; smaller changes are unshaded. Negative $\Delta(4;2)$ indicates lower error than the minimal hierarchy.
+
+\paragraph{Separate changes at the two levels}
+Total changes range from $-1.897$ to $-0.112$ pp for Ridge, Lasso, XGBoost, LSTM, Linear, DLinear, OLinear, and TimeMixer. Airport effects are mixed: Ridge and TimeMixer deteriorate, Lasso and OLinear change little, and DLinear changes by $-0.004$ pp alongside $-0.460$ pp at Total. Linear changes by $-0.129$ and $-0.373$ pp, respectively; LSTM by $-1.207$ and $-1.897$ pp. SARIMA and NLinear have higher errors at both levels.
+
+Figure~\ref{fig:main-level-changes} separates the level-specific changes in panel (a) from the paired contrast $A_f$ in panel (b).
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figures/pipeline/F01_level_changes.pdf}
+\caption{Four-to-two-level WAPE changes. (a) Individual 95\% percentile intervals use eight-origin blocks and 4,000 replications. The axis spans -2 to 0.5 pp; left arrowheads mark truncated LSTM intervals, with their actual lower endpoints labelled as Lower CI. (b) Approximate simultaneous 95\% intervals for 11 paired contrasts use 100,000 replications, RNG seed 20261111, and the indicated block lengths. Linear’s 13-origin interval includes zero.}
+\label{fig:main-level-changes}
+\end{figure}
+
+Individual percentile intervals for the Total change remain below zero at all three block lengths for Ridge, Lasso, LSTM, Linear, DLinear, and OLinear. Linear's Airport interval remains below zero in all three settings. LSTM's Airport interval is below zero with eight-origin blocks and includes zero with 13-origin blocks. The level-specific intervals appear in \ref{app:seed-variability-and-intervals}.
+
+\paragraph{Accounting for aggregate changes}
+Equation~\eqref{eq:cancellation} relates the two levels through error cancellation. DLinear's Total change of $-0.460$ pp combines an Airport change of $-0.004$ pp with $A_f=-0.457$ pp. NLinear has $A_f=-0.111$ pp while WAPE increases by $+0.280$ pp at Airport and $+0.168$ pp at Total. Its contrast captures the smaller Total deterioration. The two level-specific changes establish the direction of the accuracy effect.
+
+\paragraph{Paired level contrast and simultaneous intervals}
+Nine models have negative observed $A_f$. Figure~\ref{fig:main-level-changes}(b) uses 100,000 replications for the approximate simultaneous intervals across the 11 model contrasts. With eight-origin blocks, the upper bounds are negative for LSTM, Linear, DLinear, and OLinear. DLinear has $A_f=-0.457$ pp and an interval of $[-0.694,-0.219]$ pp. Linear's upper bound is $-0.0064$ pp. Its 13-origin interval includes zero across all three checked RNG seeds, while the intervals for LSTM, DLinear, and OLinear remain below zero across block lengths. Linear is therefore sensitive to the block-length choice. Table~\ref{tab:feedback3-bootstrap-stability} reports its replication and RNG comparisons; Table~\ref{tab:artifact-S04-A-simultaneous} retains the 4,000-replication reference intervals.
+
+\paragraph{Choice of intermediate levels}
+The lowest-WAPE structure varies by model and evaluation level. DLinear performs best with Region addition at Airport and State addition at Total. XGBoost performs best with State addition at both levels, while LSTM performs best with the full hierarchy. These comparisons identify which intermediate forecasts contribute under the same minimal reference.
+
+Sections~\ref{subsec:calibration-sensitivity} and~\ref{subsec:matched-random} examine estimation and grouping conditions before Section~\ref{subsec:airport-level-heterogeneity} describes the airport distributions.
+\FloatBarrier

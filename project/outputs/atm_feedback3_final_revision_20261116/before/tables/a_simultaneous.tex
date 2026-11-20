@@ -1,0 +1,26 @@
+% Dependencies: booktabs, graphicx; expansion additionally xcolor with table option.
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Paired error-change contrast and approximate simultaneous 95\% intervals (pp)}
+\label{tab:artifact-S04-A-simultaneous}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Model & $A$ & Block 4 & Block 8 & Block 13 \\
+\midrule
+ETS & +0.001 & $[-0.209, +0.210]$ & $[-0.242, +0.244]$ & $[-0.243, +0.244]$ \\
+SARIMA & +0.010 & $[-0.199, +0.220]$ & $[-0.233, +0.254]$ & $[-0.233, +0.254]$ \\
+Ridge & -0.202 & $[-0.412, +0.008]$ & $[-0.445, +0.041]$ & $[-0.446, +0.041]$ \\
+Lasso & -0.171 & $[-0.381, +0.039]$ & $[-0.414, +0.072]$ & $[-0.414, +0.072]$ \\
+XGBoost & -0.143 & $[-0.353, +0.067]$ & $[-0.386, +0.100]$ & $[-0.387, +0.100]$ \\
+LSTM & -0.690 & $[-0.900, -0.480]$ & $[-0.933, -0.447]$ & $[-0.933, -0.446]$ \\
+Linear & -0.244 & $[-0.454, -0.034]$ & $[-0.487, -0.000608]$ & $[-0.487, -0.000286]$ \\
+NLinear & -0.111 & $[-0.321, +0.098]$ & $[-0.354, +0.132]$ & $[-0.355, +0.132]$ \\
+DLinear & -0.457 & $[-0.666, -0.247]$ & $[-0.700, -0.213]$ & $[-0.700, -0.213]$ \\
+OLinear & -0.530 & $[-0.740, -0.320]$ & $[-0.773, -0.287]$ & $[-0.774, -0.287]$ \\
+TimeMixer & -0.144 & $[-0.354, +0.066]$ & $[-0.387, +0.099]$ & $[-0.388, +0.099]$ \\
+\bottomrule
+\end{tabular}}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\scriptsize Eight-origin blocks are primary. Linear is close to zero; 100,000-replication stability checks are reported in Table~\ref{tab:feedback3-bootstrap-stability}. Each block length defines a separate 11-model family; intervals are conditional on fixed forecasts and projections.\end{minipage}
+\end{table}

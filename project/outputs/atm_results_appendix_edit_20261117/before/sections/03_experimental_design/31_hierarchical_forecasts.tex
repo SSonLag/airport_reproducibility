@@ -1,0 +1,31 @@
+\subsection{Data, Hierarchy, and Forecasting Task}
+\label{subsec:data-hierarchy}
+The target variable is the daily number of IFR arrivals and departures, recorded as \texttt{FLT\_TOT\_1} in the EUROCONTROL airport traffic dataset \citep{eurocontrolTraffic}. The primary study period spans 1 January 2016 to 31 March 2026. The sample comprises 71 airports with observations on every day of this period. The same airport set is retained for the subsequent-period assessment of DLinear and OLinear over April--September 2026 (\ref{app:subsequent-period}).
+
+State denotes the country associated with each airport in the source data. Region assignments follow EUROCONTROL STATFOR Traffic Regions \citep{eurocontrol2026regions}. The 27 sample States are grouped into ECAC North-West, ECAC North-East, ECAC South-West, and ECAC South-East. Airports in the same country receive the same Region assignment. Membership is fixed across dates and origins. All geographic aggregates are constructed from the same 71-airport sample: State and Region sum their constituent sample airports, and Total sums all 71 airports. 
+
+The minimal hierarchy links individual airports ($l_0$) to their aggregate Total ($l_{\mathrm T}$). State ($l_1$) and Region ($l_2$) provide intermediate geographic aggregation levels between them. Four structures are compared by including State, Region, both, or neither. The full hierarchy contains 103 nodes: 71 airports, 27 States, four Regions, and Total.
+
+Figure~\ref{fig:airport-hierarchy} illustrates the geographic hierarchy, with selected airports and countries showing the aggregation relationships.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/airport_hierarchy.png}
+\caption{Geographic hierarchy of the sample airports. Europe identifies the Total node.}
+\label{fig:airport-hierarchy}
+\end{figure}
+
+Let $\boldsymbol b_t\in\mathbb R^{m}$ be the airport observation vector and $\boldsymbol y_t\in\mathbb R^{n}$ the vector of all nodes in a hierarchy. They satisfy:
+\begin{equation}
+\boldsymbol y_t=S\boldsymbol b_t,\qquad S\in\{0,1\}^{n\times m},\qquad m=71
+\label{eq:aggregation}
+\end{equation}
+The rows of the summing matrix $S$ identify the sample airports contributing to each node. Both $S$ and $n$ depend on the included levels, with $n=103$ for the full hierarchy.
+
+Origin $o$ is the last observed input date, and $h\in\{1,\ldots,28\}$ denotes the forecast horizon. The forecasting task uses a 364-day input window and a 28-day forecast horizon. Base and reconciled forecasts are denoted by $\hat{\boldsymbol y}_{o,h}$ and $\tilde{\boldsymbol y}_{o,h}$, respectively. Sections~\ref{subsec:temporal-design} and \ref{subsec:base-models} describe how observations available at each origin are used by the forecasting models.
+
+Models are fitted separately at each aggregation level, and their forecasts are stacked in the node order used by the summing matrix. State and Region forecasts can therefore differ from the sum of airport base forecasts. Reconciliation applies the aggregation relationships in Eq.~\eqref{eq:aggregation} to produce coherent forecasts.
+
+Airport and Total base forecasts remain identical across structures. State and Region forecasts are included according to the selected structure. Accuracy is evaluated at the common Airport and Total levels using forecasts reconciled with all levels included in each structure.
+
+\FloatBarrier

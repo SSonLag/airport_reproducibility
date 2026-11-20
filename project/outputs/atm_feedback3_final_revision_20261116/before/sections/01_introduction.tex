@@ -1,0 +1,21 @@
+\section{Introduction}
+\label{sec:introduction}
+Traffic forecasts support capacity assessment and operational preparation in air traffic flow management (ATFM). EUROCONTROL's Network Operations Plan (NOP) and the SESAR Airport Operations Plan (AOP) connect airport and network planning through forecasts of demand and available capacity \citep{eurocontrolNOP,sesarAOP}. These plans require a common view of how much traffic is expected and where it will occur. Aggregate accuracy informs the scale of preparation, while airport-level accuracy describes the geographic distribution of that demand.
+
+For a common airport set, period, and movement definition, coherent forecasts satisfy the same summation relationships as the observations. Forecast reconciliation combines Base forecasts under these constraints \citep{athanasopoulos2024review}. A minimal Airport--Total hierarchy already provides a coherent forecast set. Adding country and regional forecasts introduces further information into the combination, making their incremental accuracy value an empirical question.
+
+Geographic reconciliation has been applied to monthly aviation demand \citep{calixto2026}. The daily movement task considered here focuses on how the additional value is distributed between Total and individual airports. For a planning task centered on one of these levels, the relevant choice is which intermediate forecasts improve the target forecast while retaining a coherent set. This requires examining both level-specific error changes and the extent to which airport-level improvements are shared.
+
+The study addresses three questions. RQ1: How do reconciliation methods compare at Airport and Total in the minimal hierarchy? RQ2: How does adding State and Region, separately or together, change accuracy at those common levels? RQ3: How do the changes vary across Base models, individual airports, calibration settings, and matched random groupings?
+
+EUROCONTROL daily IFR arrivals and departures define a hierarchy containing 71 airports, 27 countries, four regions, and Total \citep{eurocontrolTraffic}. Four structures retain identical Airport and Total Base forecasts while varying the intermediate levels included. Base accuracy is compared across 12 models, including Seasonal naive; reconciliation and hierarchy comparisons use the remaining 11. Model fitting uses data through 2021, reconciliation estimation uses 2022 errors, and evaluation begins in 2023. The minimal reconciliation comparison establishes the reference for evaluating the added intermediate forecasts.
+
+The study makes two empirical contributions.
+\begin{itemize}
+  \item \textbf{A controlled comparison of intermediate geographic forecasts for daily airport movements.}
+  Holding common-level Base forecasts fixed isolates the combined accuracy effect of adding State and Region forecasts and their associated reconciliation weights. Error changes are evaluated at both Airport and Total.
+  \item \textbf{Evidence on the conditions and distribution of that accuracy value.}
+  Paired level contrasts with simultaneous intervals are combined with calibration sensitivity, matched random hierarchies, and airport-specific distributions. These comparisons establish how the usefulness of intermediate forecasts varies with the model, target level, grouping, and estimation design.
+\end{itemize}
+
+Section 2 reviews operational planning, forecasting, and reconciliation research. Section 3 defines the data and controlled comparisons. Section 4 presents the minimal reference, intermediate-level effects, estimation sensitivity, geographic composition, and airport distributions. Section 5 interprets their planning implications and limitations, and Section 6 concludes.

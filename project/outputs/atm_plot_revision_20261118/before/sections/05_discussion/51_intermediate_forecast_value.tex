@@ -1,0 +1,20 @@
+\subsection{Value of Intermediate Geographic Forecasts}
+\label{subsec:intermediate-forecast-value}
+The common Airport--Total comparison identifies where intermediate forecasts contribute to a coherent demand outlook. Under the primary MinT-S setting, adding State and Region produces more consistent error reductions at Total than at Airport. This pattern places much of the observed value in the aggregate volume forecast, while the Airport results describe how the same reconciled set performs across its constituent locations.
+
+The accuracy contribution varies with the levels included (Figure~\ref{fig:composition-changes}). XGBoost benefits most from State addition, while Region addition raises Total error above the minimal reference. Including both levels improves on the minimal structure but gives higher error than State addition alone. DLinear also favors different intermediate sets at Airport and Total, and the full hierarchy raises both errors for SARIMA and NLinear. These comparisons make the choice of intermediate forecasts an empirical part of hierarchy design, alongside the combination method. Common-target comparisons in earlier research provide the basis for evaluating such alternatives \citep{zhang2025clustering}.
+
+Figure~\ref{fig:discussion-error-accounting} relates the paired level changes to the aggregate benefit. For coherent forecasts, Total error reflects the signed balance of airport errors, whereas Airport WAPE accumulates their absolute magnitudes. DLinear's aggregate reduction accompanies little change in Airport WAPE, illustrating the contribution of a changed error balance across airports. NLinear has a more favorable Total change while errors rise at both levels. The two level-specific changes and their paired contrast therefore describe complementary aspects of the result. The waterfall represents the identity $\Delta_{\mathrm{Total}}=\Delta_{\mathrm{Airport}}+A_f$, relating the two observed changes through their paired contrast.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.48\textheight,keepaspectratio]{figures/discussion/C03_error_change_accounting.pdf}
+\caption{Accounting for error changes from two to four levels for DLinear and NLinear. The Airport change and paired contrast $A_f$ sum to the Total change, in pp. Components are computed before rounding.}
+\label{fig:discussion-error-accounting}
+\end{figure}
+
+These forecasts address two linked planning quantities: the scale of expected movements and their spatial distribution. The NOP combines network and local capacity planning, and its rolling seasonal plan updates traffic expectations at network, ACC, and airport levels \citep{eurocontrolNOP2026medium,eurocontrolNOP}. A coherent outlook supplies a common volume scenario against which local demand expectations can be assessed. With a fixed capacity reference in compatible units, forecast-demand error translates into capacity-margin error of the same magnitude and opposite sign. Connecting forecasts to the relevant resources and operational units makes this relationship useful for a specific planning decision.
+
+The hierarchy comparison consequently informs which demand outlook to use for the planning objective. Aggregate-focused preparation can prioritize Total accuracy while monitoring the airport distribution; airport-focused preparation can prioritize local accuracy within the coherent set. Evaluating the intermediate forecast set against both objectives makes its contribution to the common outlook explicit.
+
+\FloatBarrier
