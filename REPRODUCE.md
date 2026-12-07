@@ -1,3 +1,17 @@
+## 현재 원고 검산
+
+현재 원고는 주 평가 153개 및 후속 평가 35개 원점을 사용합니다. 심사 접근이 허용된 계정으로 저장소를 복제하고 `git lfs pull`을 실행한 뒤 환경을 설치합니다. 저장소 루트에서 다음을 순서대로 실행합니다.
+
+```bash
+python reproduce.py verify
+python reproduce.py smoke
+python reproduce.py metrics
+```
+
+`metrics`는 저장 예측과 투영 행렬로 두 기간의 Airport·Total MinT-S WAPE 176개를 검산합니다. 다음의 이전 평가 절차에서 기존 metrics는 `metrics-legacy`로 실행합니다. `statistics`와 기존 별도 후속 검산은 이전 평가 기록에 해당합니다. `refit`은 세 모형의 고정 설정 재적합 범위입니다. 최신 원고 전체 표·그림을 다시 생성하는 명령은 별도로 검증되지 않았습니다.
+
+## 이전 평가의 재현 절차
+
 # 실행 안내
 
 아래 명령은 이 폴더를 저장소 루트로 가정합니다. `project/`는 보존된 입력이고, 새 검산·재학습 결과는 `work/`에 저장합니다.
@@ -28,7 +42,7 @@ PyTorch 빌드 선택은 실행 장치에 맞춥니다. 정확성 검증의 재�
 ## 3. 저장 예측으로 핵심 수치 검산
 
 ```bash
-python reproduce.py metrics
+python reproduce.py metrics-legacy
 ```
 
 주 평가의 11개 모형×4개 계층 WAPE와 실제–무작위 요약을 확인합니다. 이 명령에 남아 있는 두 모형 후속 16개 검사는 초기 평가의 출처 확인용입니다. 현재 동일 11모형 후속 평가의 전체 176개 수치는 아래 3.1 명령으로 확인합니다. 출력은 `work/recomputed_metrics.csv`입니다. 현재 원고의 기본 실험 결과와 새 재학습 결과는 별도로 유지합니다.
@@ -39,7 +53,7 @@ python reproduce.py metrics
 python tools/verify_followup_11_models.py
 ```
 
-별도 22원점의 Base·MinT-S 성능 176개를 저장 예측에서 검산합니다. 기존 166원점 Base의 보존, 원 주간 보정행렬 일치, projection replay·coherence도 확인합니다. 새 학습·추론·통계 추정은 하지 않습니다. 기존 metrics 명령의 두 모형 후속 16개 검사는 이전 기록으로 유지하며, 현재 원고의 11모형 후속 범위는 이 명령으로 확인합니다.
+별도 22원점의 Base·MinT-S 성능 176개를 저장 예측에서 검산합니다. 기존 166원점 Base의 보존, 원 주간 보정행렬 일치, projection replay·coherence도 확인합니다. 새 학습·추론·통계 추정은 하지 않습니다. 기존 metrics 명령의 두 모형 후속 16개 검사는 이전 기록으로 유지하며, 이전 원고의 11모형 후속 범위는 이 명령으로 확인합니다.
 
 ## 4. 신뢰구간 재계산
 

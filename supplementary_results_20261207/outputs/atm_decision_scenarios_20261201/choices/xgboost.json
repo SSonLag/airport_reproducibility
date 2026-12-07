@@ -1,0 +1,71 @@
+{
+  "model": "xgboost",
+  "selection_data_end": "2022-12-25",
+  "scores": {
+    "2": {
+      "total_weekly_wape_pct": 1.819546385362656,
+      "total_asymmetric_loss_pct": 3.1502209654533866,
+      "airport_wape_pct": 7.015572586601689,
+      "missed_excess_rate": 0.2967471070581249,
+      "miss_rate": 0.551219512195122
+    },
+    "3-state": {
+      "total_weekly_wape_pct": 1.6377386755249268,
+      "total_asymmetric_loss_pct": 2.466418560496423,
+      "airport_wape_pct": 6.962592803242022,
+      "missed_excess_rate": 0.28576072965536137,
+      "miss_rate": 0.5536585365853659
+    },
+    "3-region": {
+      "total_weekly_wape_pct": 2.0347766905440365,
+      "total_asymmetric_loss_pct": 3.554602778984287,
+      "airport_wape_pct": 7.0561279316166585,
+      "missed_excess_rate": 0.28334010231558127,
+      "miss_rate": 0.5450406504065041
+    },
+    "4": {
+      "total_weekly_wape_pct": 1.790040749989502,
+      "total_asymmetric_loss_pct": 2.8421940283571043,
+      "airport_wape_pct": 6.98864124690771,
+      "missed_excess_rate": 0.2792683998862614,
+      "miss_rate": 0.5508943089430894
+    }
+  },
+  "choices": [
+    {
+      "task": "11_objective_selection",
+      "objective": "Total",
+      "epsilon_pp": null,
+      "chosen": "3-state",
+      "feasible": "2|3-state|3-region|4"
+    },
+    {
+      "task": "11_objective_selection",
+      "objective": "Airport",
+      "epsilon_pp": null,
+      "chosen": "4",
+      "feasible": "2|3-state|3-region|4"
+    },
+    {
+      "task": "12_airport_guardrail",
+      "objective": "Total",
+      "epsilon_pp": 0.0,
+      "chosen": "3-state",
+      "feasible": "2|3-state|4"
+    },
+    {
+      "task": "12_airport_guardrail",
+      "objective": "Total",
+      "epsilon_pp": 0.1,
+      "chosen": "3-state",
+      "feasible": "2|3-state|3-region|4"
+    },
+    {
+      "task": "12_airport_guardrail",
+      "objective": "Total",
+      "epsilon_pp": 0.5,
+      "chosen": "3-state",
+      "feasible": "2|3-state|3-region|4"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 from pathlib import Path
 import argparse,hashlib,json,sys,subprocess,csv
 ROOT=Path(__file__).resolve().parent;PROJECT=ROOT/'project'
-p=argparse.ArgumentParser(description=__doc__);p.add_argument('command',choices=['verify','metrics','statistics','refit','smoke']);a=p.parse_args()
+p=argparse.ArgumentParser(description=__doc__);p.add_argument('command',choices=['verify','metrics','statistics','refit','smoke','metrics-legacy']);a=p.parse_args()
 def sha(path):
  h=hashlib.sha256()
  with path.open('rb') as f:
@@ -15,6 +15,8 @@ if a.command=='verify':
   f=ROOT/r['path']
   if not f.is_file() or f.is_symlink() or sha(f)!=r['sha256']:bad.append(r['path'])
  print(json.dumps({'status':'passed' if not bad else 'failed','files_checked':len(manifest['files']),'mismatches':bad},indent=2));sys.exit(bool(bad))
+if a.command == 'metrics':
+ sys.exit(subprocess.run([sys.executable,str(ROOT/'tools/current_metrics.py')],cwd=ROOT).returncode)
 if a.command in ['refit','statistics']:
  subprocess.run([sys.executable,str(ROOT/'tools'/('refit_portable.py' if a.command=='refit' else 'statistics_portable.py'))],cwd=ROOT,check=True);sys.exit(0)
 sys.path.insert(0,str(PROJECT))

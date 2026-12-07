@@ -1,0 +1,27 @@
+\subsection{Intermediate-Level Effects}
+\label{subsec:intermediate-hierarchies}
+Under weekly one-day-ahead MinT-S estimation, intermediate forecasts reduce error more consistently at Total than at Airport. Table~\ref{tab:artifact-T03-expansion} compares all four compositions at these common levels.
+\input{tables/expansion}
+\FloatBarrier
+
+Accuracy varies non-monotonically with the intermediate levels included. XGBoost's Total WAPE is 3.990\% with Minimal, 3.511\% with +State, 4.335\% with +Region, and 3.813\% with Full. Thus, +Region worsens accuracy relative to Minimal, and adding Region to +State also raises error. DLinear favors +Region at Airport and +State at Total, while LSTM favors Full at both levels. Figure~\ref{fig:composition-changes} illustrates these composition-specific effects.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.43\textheight,keepaspectratio]{figures/discussion/C01_composition_changes.pdf}
+\caption{MinT-S WAPE changes relative to Minimal, 2023--2025. Circles denote Airport and diamonds Total. The zero line represents Minimal; negative values indicate improvement.}
+\label{fig:composition-changes}
+\end{figure}
+\FloatBarrier
+
+Under Full relative to Minimal, LSTM's Total WAPE decreases by 2.170 pp and its Airport WAPE by 1.463 pp. DLinear combines a Total reduction of 0.489 pp with an Airport reduction of only 0.018 pp. OLinear's Total change is -0.473 pp while Airport increases by +0.046 pp. SARIMA and NLinear have higher errors at both levels; ETS changes little.
+
+Figure~\ref{fig:main-level-changes} shows level-specific changes and their paired contrast. Individual Total intervals remain below zero across all three checked block lengths for seven models; Airport intervals do so for LSTM and Linear.
+
+The simultaneous $A_f$ intervals remain below zero for LSTM, DLinear, and OLinear across all checked block lengths. Linear's simultaneous interval excludes zero with eight-origin blocks but includes it with 13-origin blocks. Complete intervals appear in \ref{app:seed-variability-and-intervals}.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figures/pipeline/F01_level_changes.pdf}
+\caption{Full-minus-Minimal WAPE changes in 2023--2025 (153 origins). (a) Individual 95\% percentile intervals use eight-origin blocks and 4,000 replications. Arrowheads mark truncated lower endpoints. (b) Approximate simultaneous 95\% intervals for 11 paired contrasts use 100,000 replications and the indicated block lengths.}
+\label{fig:main-level-changes}
+\end{figure}
+\FloatBarrier

@@ -1,0 +1,6 @@
+{
+  "full": "/home/stevenpark00/research/airport/outputs/atm_full_period_all11_2026Sep_v1",
+  "periods": "/home/stevenpark00/research/airport/outputs/atm_test2023_2025_followup2026_20261123_all11",
+  "output": "/home/stevenpark00/research/airport/outputs/atm_decision_scenarios_20261201",
+  "script_sha256": "4fd1216a5eb3a1260417188ad6a15697bba1b364db5ebda21714596f11f62d68"
+}

@@ -1,0 +1,13 @@
+\subsection{Limitations and Future Research}
+\label{subsec:limitations}
+\paragraph{Geographic aggregation and operational units}
+The hierarchy sums IFR arrivals and departures at 71 airports; a flight between two sample airports contributes a departure and an arrival. State and Region group these movements geographically. ATFM network assessment additionally requires trajectories, airspace sectors, traffic flows, and capacity constraints. Linking forecasts to those operational units and their resource decisions would enable evaluation of delays, capacity utilization, and economic outcomes.
+
+\paragraph{Sources of intermediate-level effects}
+Adding intermediate levels jointly changes aggregate base forecasts, the summing matrix, and covariance estimates, including shrinkage. Matched random hierarchies control group counts and sizes while varying membership and fitting new intermediate forecasts. The experiments measure the combined effects of these choices. Separating forecast quality, geographic composition, cross-level error dependence, and covariance estimation requires further controlled comparisons.
+
+\paragraph{Estimation and statistical scope}
+Primary reconciliation matrices use 48 Monday one-day-ahead error vectors for structures with up to 103 nodes and apply proportional covariance across all 28 horizons. Estimation sensitivity covers three models. The bootstrap intervals describe variation across evaluation origins conditional on the fitted forecasts and matrices. The 30 matched random mappings provide a descriptive comparison of geographic compositions.
+
+\paragraph{Evaluation and sample coverage}
+The research questions were informed by the original evaluation. The subsequent-period comparison covers January--September only. Complete observation coverage also conditions airport selection on data availability during evaluation.

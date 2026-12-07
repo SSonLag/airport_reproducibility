@@ -1,0 +1,42 @@
+{
+  "main_answer": "총량 개선이 공항 비중 개선을 보장하지 않았다. XGBoost +State에서 두 기간 모두 상충이 관측됐다.",
+  "counts": {
+    "main_test": {
+      "volume_improves_share_worsens": 17,
+      "both_worsen": 8,
+      "both_improve": 7,
+      "share_improves_volume_worsens": 1
+    },
+    "followup_2026": {
+      "volume_improves_share_worsens": 15,
+      "both_worsen": 9,
+      "both_improve": 6,
+      "share_improves_volume_worsens": 3
+    }
+  },
+  "counts_note": "11개 모형×3개 확장의 부호별 기술적 개수. 독립 관측이나 유의성 검정이 아니며 아주 작은 차이도 포함한다.",
+  "xgboost_state": [
+    {
+      "period": "main_test",
+      "volume_gain_pp": 0.5564580316083183,
+      "allocation_gain_pp": -0.037160661584715,
+      "volume_wape_pct": 2.996121086911749,
+      "allocation_weighted_pct": 2.6715728801868277
+    },
+    {
+      "period": "followup_2026",
+      "volume_gain_pp": 0.7229630512601979,
+      "allocation_gain_pp": -0.0331634765875437,
+      "volume_wape_pct": 4.472798066775493,
+      "allocation_weighted_pct": 3.618817707893034
+    }
+  ],
+  "absolute_benchmark": "TimeMixer Minimal과 +Region은 주 Test와 후속기간에서 ETS BU·SARIMA BU보다 총량·비중 지표가 모두 낮았다. 평가 후 기술적 비교이며 운용 선택 규칙 검증은 아니다.",
+  "negative_sensitivity": "공통 무음수 주는 Test 575/612, 후속129/140 원점-주다. XGBoost +State의 상충은 유지됐다. 원본 Total과 음수 처리 후 Total의 WAPE 차이는 조건별 최대 Test0.000813%p, 후속0.001158%p다.",
+  "limitations": [
+    "주간 합계 지표이므로 일별 WAPE와 직접 같은 값으로 해석하지 않는다.",
+    "비중 거리와 총량 오차는 가산 분해가 아니다.",
+    "실제 자원 재배분·용량·운용 비용 또는 사전 선택 규칙의 유효성을 입증하지 않는다.",
+    "예측창 중첩·이미 열람한 평가기간·고정 모델 조건의 기술적 비교다."
+  ]
+}

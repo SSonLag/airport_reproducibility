@@ -1,0 +1,28 @@
+% Dependencies: booktabs, graphicx; expansion additionally xcolor with table option.
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Base forecasting accuracy}
+\label{tab:artifact-T01-forecasting}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Airport} & \multicolumn{3}{c}{Total} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Model & WAPE (\%) & MAE & RMSE & WAPE (\%) & MAE & RMSE \\
+\midrule
+Seasonal naive & 8.122 & 32.91 & 54.93 & 6.004 & 1727.53 & 2116.93 \\
+ETS & 6.171 & 25.01 & 44.13 & 4.164 & 1197.99 & 1750.79 \\
+SARIMA & 6.430 & 26.06 & 45.58 & 4.061 & 1168.33 & 1689.67 \\
+Ridge & 8.849 & 35.86 & 53.54 & 5.752 & 1654.89 & 2054.97 \\
+Lasso & 8.539 & 34.60 & 52.05 & 6.016 & 1731.02 & 2113.80 \\
+XGBoost & 7.783 & 31.54 & 50.40 & 5.060 & 1455.84 & 2293.07 \\
+LSTM & 16.414 & 66.52 & 96.05 & 8.523 & 2452.29 & 2931.59 \\
+Linear & 7.675 & 31.10 & 47.31 & 7.013 & 2017.75 & 2417.01 \\
+NLinear & 6.956 & 28.19 & 43.92 & 5.193 & 1494.02 & 1903.63 \\
+DLinear & 7.255 & 29.40 & 45.50 & 9.544 & 2745.94 & 3219.00 \\
+OLinear & 8.279 & 33.55 & 50.72 & 5.687 & 1636.28 & 2106.13 \\
+TimeMixer & 7.154 & 28.99 & 44.67 & 7.427 & 2137.05 & 2668.54 \\
+\bottomrule
+\end{tabular}}
+\end{table}

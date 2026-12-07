@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "source_sha256": {
+    "/home/stevenpark00/research/airport/outputs/atm_volume_share_20261201/completion.json": "0911935a55bd40b867049ce57fc8a89d12bdb6255e8de8d43ddd8911515abaa3",
+    "/home/stevenpark00/research/airport/outputs/atm_volume_share_20261201/weekly_metrics.csv": "71150f3d02740fe74da1470df3895ad6cbd899f98d3f9580e4c91f23c9bef238",
+    "/home/stevenpark00/research/airport/outputs/atm_volume_share_20261201/origin_week_metrics.csv": "f467359ad9148b99703c74168371d8d58a9f45d9c7e6bc194004f4301a29dc1a",
+    "/home/stevenpark00/research/airport/outputs/atm_volume_share_20261201/minimal_comparison.csv": "589c0a1249b00150193d79e724b46d632bf0f8a13ee533d8070d41df25c831f9"
+  },
+  "artifact_sha256": {
+    "/home/stevenpark00/research/airport/outputs/atm_volume_share_20261201/summary/verification_checks.csv": "2bc802aad77b01d8743f303394a86f8985b91c7feec8783cc08295baca84313b",
+    "/home/stevenpark00/research/airport/outputs/atm_volume_share_20261201/summary/interpretation_ko.json": "8ef9581ff7578469b78a89f138e116fd0d406d785118f97e1b14810ed1b0daf9",
+    "/home/stevenpark00/research/airport/outputs/atm_volume_share_20261201/summary/main_findings.csv": "0efb080ce7c1576deca77d4db39943a1fd58c298a9ea5c8d08a457b474f595f6",
+    "/home/stevenpark00/research/airport/outputs/atm_volume_share_20261201/summary/verification.json": "89bd9b6945a153704dfb2493cdfcf960ca6bf8f575d7f1bbe8d45959ea056745"
+  }
+}

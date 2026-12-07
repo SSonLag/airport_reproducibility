@@ -1,0 +1,19 @@
+{
+  "selection": "주 Test에서 ETS 대비 LSTM 초과 절대오차 기여 상위 10개 공항. 나머지 공항 합도 함께 표시하여 전체 격차 보존.",
+  "airports": [
+    "EDDB",
+    "LEPA",
+    "LGAV",
+    "EGLL",
+    "LEMD",
+    "LEBL",
+    "LEMG",
+    "LPPT",
+    "LEIB",
+    "LIRF"
+  ],
+  "contribution": "100*(공항별 LSTM 절대오차 합-기준모형 절대오차 합)/(71개 공항 전체 실제값 합), 단위 %p",
+  "lead": "동일 원점·대상일을 1–7·8–14·15–21·22–28일로 나눠 WAPE 계산",
+  "seed_lines": "개별 seed 3개를 가는 선으로 표시. 신뢰구간 아님.",
+  "scope": "이미 열람한 Test에 대한 사후 진단. 그림만으로 LSTM 구조·학습률을 원인으로 확정하지 않음."
+}

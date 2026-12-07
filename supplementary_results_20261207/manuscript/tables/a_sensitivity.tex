@@ -1,0 +1,27 @@
+% Dependencies: booktabs, graphicx; expansion additionally xcolor with table option.
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Reconciliation-estimation sensitivity: Full-minus-Minimal error changes (pp)}
+\label{tab:artifact-S07-sensitivity}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrlrrr}
+\toprule
+Model & Origins & Weighting & Airport & Total & $A$ \\
+\midrule
+ETS & 48 & h=1 & -0.003 & -0.002 & +0.001 \\
+ETS & 330 & h=1 & -0.053 & -0.068 & -0.015 \\
+ETS & 48 & bands & -0.079 & -0.115 & -0.036 \\
+ETS & 330 & bands & -0.071 & -0.154 & -0.083 \\
+XGBoost & 48 & h=1 & -0.023 & -0.177 & -0.154 \\
+XGBoost & 330 & h=1 & -0.154 & -0.499 & -0.344 \\
+XGBoost & 48 & bands & +0.573 & -0.214 & -0.787 \\
+XGBoost & 330 & bands & +0.465 & -0.808 & -1.273 \\
+Linear & 48 & h=1 & -0.130 & -0.379 & -0.249 \\
+Linear & 330 & h=1 & -0.238 & -0.098 & +0.140 \\
+Linear & 48 & bands & -0.142 & +0.062 & +0.204 \\
+Linear & 330 & bands & +0.605 & +0.864 & +0.260 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\scriptsize All rows evaluate 28 horizons. The bands settings pool 336 or 2310 error rows. Linear shared-origin calibration forecasts differ by at most 0.0012341 movements.\end{minipage}
+\end{table}

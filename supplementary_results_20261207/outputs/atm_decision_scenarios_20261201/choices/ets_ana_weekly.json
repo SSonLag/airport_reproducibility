@@ -1,0 +1,71 @@
+{
+  "model": "ets_ana_weekly",
+  "selection_data_end": "2022-12-25",
+  "scores": {
+    "2": {
+      "total_weekly_wape_pct": 2.803561373052603,
+      "total_asymmetric_loss_pct": 3.0454042252387183,
+      "airport_wape_pct": 5.986515791659194,
+      "missed_excess_rate": 0.21637334137426215,
+      "miss_rate": 0.4861788617886179
+    },
+    "3-state": {
+      "total_weekly_wape_pct": 2.7801599453412607,
+      "total_asymmetric_loss_pct": 3.0186247101105135,
+      "airport_wape_pct": 5.978456440944268,
+      "missed_excess_rate": 0.21780735067273202,
+      "miss_rate": 0.4873170731707317
+    },
+    "3-region": {
+      "total_weekly_wape_pct": 2.8121518303104076,
+      "total_asymmetric_loss_pct": 3.0526029398664924,
+      "airport_wape_pct": 5.992605893857251,
+      "missed_excess_rate": 0.21652263549300696,
+      "miss_rate": 0.4873170731707317
+    },
+    "4": {
+      "total_weekly_wape_pct": 2.785557761610624,
+      "total_asymmetric_loss_pct": 3.0249242741699742,
+      "airport_wape_pct": 5.9834797637386545,
+      "missed_excess_rate": 0.217885926524703,
+      "miss_rate": 0.4871544715447155
+    }
+  },
+  "choices": [
+    {
+      "task": "11_objective_selection",
+      "objective": "Total",
+      "epsilon_pp": null,
+      "chosen": "3-state",
+      "feasible": "2|3-state|3-region|4"
+    },
+    {
+      "task": "11_objective_selection",
+      "objective": "Airport",
+      "epsilon_pp": null,
+      "chosen": "2",
+      "feasible": "2|3-state|3-region|4"
+    },
+    {
+      "task": "12_airport_guardrail",
+      "objective": "Total",
+      "epsilon_pp": 0.0,
+      "chosen": "3-state",
+      "feasible": "2|3-state|4"
+    },
+    {
+      "task": "12_airport_guardrail",
+      "objective": "Total",
+      "epsilon_pp": 0.1,
+      "chosen": "3-state",
+      "feasible": "2|3-state|3-region|4"
+    },
+    {
+      "task": "12_airport_guardrail",
+      "objective": "Total",
+      "epsilon_pp": 0.5,
+      "chosen": "3-state",
+      "feasible": "2|3-state|3-region|4"
+    }
+  ]
+}

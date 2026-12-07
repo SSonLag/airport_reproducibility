@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "forecast_sources_rehashed": 59,
+  "public_compressed_sources_rehashed": 5,
+  "curve_rows": 169680,
+  "manuscript_WAPE_spotchecks": "21st PDF Table 3 XGBoost+State Total and Appendix E DLinear Full Airport",
+  "nondecreasing_and_endpoints": "checked"
+}

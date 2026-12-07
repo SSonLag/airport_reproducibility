@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{5pt}
+\caption{Full-minus-Minimal WAPE changes across evaluation periods (pp)}
+\label{tab:subsequent-period-changes}
+\fitbox{\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Airport} & \multicolumn{2}{c}{Total} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & Primary & Subsequent & Primary & Subsequent \\
+\midrule
+ETS & -0.003 & +0.016 & -0.002 & +0.029 \\
+SARIMA & +0.021 & +0.011 & +0.034 & +0.021 \\
+Ridge & +0.035 & -0.001 & -0.177 & -0.257 \\
+Lasso & +0.004 & -0.043 & -0.175 & -0.262 \\
+XGBoost & -0.023 & +0.092 & -0.177 & -0.276 \\
+LSTM & -1.463 & -2.210 & -2.170 & -3.228 \\
+Linear & -0.130 & -0.095 & -0.379 & -0.378 \\
+NLinear & +0.276 & +0.251 & +0.169 & +0.160 \\
+DLinear & -0.018 & +0.042 & -0.489 & -0.532 \\
+OLinear & +0.046 & +0.078 & -0.473 & -0.528 \\
+TimeMixer & +0.022 & +0.280 & -0.116 & +0.238 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\begin{minipage}{\linewidth}\scriptsize Changes compare Full with Minimal under the primary MinT-S setting; negative values indicate improvement. Primary covers 2023--2025 (153 weekly origins). Subsequent covers January--September 2026 (35 weekly origins), with target dates from 5 January to 27 September 2026. Values are computed before rounding.\end{minipage}
+\end{table}

@@ -1,0 +1,8 @@
+{
+  "model": "LSTM airport only",
+  "training": false,
+  "inference_only": true,
+  "dates_end": "2021-12-31",
+  "description": "최종 모델을 자신의 학습 구간에 재추론. 학습 당시 epoch별 loss를 복원하는 것이 아니며 일반화 성능도 아니다. 이 결과로 총계 모델의 원인을 설명하지 않음.",
+  "new_weights_saved": false
+}

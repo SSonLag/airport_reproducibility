@@ -1,0 +1,25 @@
+\section{Model Settings, Seed Accuracy, and Reproducibility}
+\label{app:model-settings-and-forecasts}
+Table~\ref{tab:app-model-settings} summarizes the structures and main settings of the 12 base models in the order used in the main text. Window-based models use 364 input days and a 28-day forecast horizon. Neural fitting uses Adam \citep{kingma2015adam}, learning rate $10^{-4}$, batch size 32, gradient norm limit 1, at most 100 epochs, and early-stopping patience 10. For final fitting, observations through 2 October 2021 form the internal training segment and the remaining observations through 31 December form validation. The model is then refitted through year-end for the selected number of epochs. Earlier fitting endpoints follow the same chronological rule. SARIMA search bounds are $p,q\le2$, $P,Q\le1$, and $d,D\le1$.
+\input{tables/a_model_settings}
+\FloatBarrier
+
+
+Tables~\ref{tab:artifact-S02-seed-common} and \ref{tab:artifact-S03-seed-intermediate} summarize metrics computed separately for seeds 2021, 2022, and 2023 by their mean and sample standard deviation, with denominator $3-1$. Main-text Base accuracy instead evaluates the mean prediction. ETS and SARIMA use single fits. DLinear and OLinear seed summaries use recovered prediction bundles whose averages differ from the original ensemble by at most 0.002292 and 0.167394 movements, respectively, across all 103 nodes and 28 horizons at the 166 origins of the original January 2023--March 2026 evaluation; main-text accuracy retains the original ensemble predictions.
+\input{tables/a_seed_metrics_common}
+\FloatBarrier
+
+\input{tables/a_seed_metrics_intermediate}
+\FloatBarrier
+
+Figure~\ref{fig:lstm-diagnostic} examines LSTM base forecasts over the 153 weekly origins in 2023--2025. Across the three seeds, Airport WAPE ranges from 16.691\% to 17.053\%, while Total WAPE ranges from 7.171\% to 11.381\%. The LSTM ensemble has higher WAPE than ETS at all 71 airports and higher WAPE than DLinear at 70. The ten largest airport contributions account for 40.2\% of its excess absolute error relative to ETS. For days 1--7, Airport WAPE is 15.921\% for LSTM, 4.377\% for ETS, and 5.877\% for DLinear. The LSTM ensemble's signed Airport bias is $-7.255\%$, computed as the sum of forecast minus observed movements divided by the sum of observed movements.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{figures/pipeline/lstm_diagnostic.pdf}
+\caption{LSTM base forecast diagnostics at Airport in 2023--2025. Excess absolute error relative to ETS is normalized by observed movements across all airports. Thin seed curves show individual fits.}
+\label{fig:lstm-diagnostic}
+\end{figure}
+\FloatBarrier
+
+\input{sections/appendix/08_reproducibility}

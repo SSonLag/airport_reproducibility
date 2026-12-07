@@ -1,0 +1,42 @@
+\subsection{Data, Hierarchy, and Forecasting Task}
+\label{subsec:data-hierarchy}
+The target variable is the daily number of IFR arrivals and departures, recorded as \texttt{FLT\_TOT\_1} in the EUROCONTROL airport traffic dataset \citep{eurocontrolTraffic}. The data span 1 January 2016 to 30 September 2026. The sample contains 71 airports with complete observations over the study period.
+
+
+The Airport level ($l_0$) contains individual airports. State ($l_1$) groups them by country as recorded in the source data. Region ($l_2$) groups the 27 States into four ECAC Regions using the EUROCONTROL STATFOR definitions \citep{eurocontrol2026regions}. These assignments are fixed across dates and origins. Each State or Region sums movements across its constituent sample airports, and Total ($l_{\mathrm T}$) sums movements across all 71 airports.
+
+Four hierarchy configurations are used throughout the paper: Minimal contains Airport and Total ($l_0+l_{\mathrm T}$); +State adds State to Minimal ($l_0+l_1+l_{\mathrm T}$); +Region adds Region to Minimal ($l_0+l_2+l_{\mathrm T}$); and Full includes both intermediate levels ($l_0+l_1+l_2+l_{\mathrm T}$). Full contains 103 nodes: 71 airports, 27 States, four Regions, and Total.
+
+Figure~\ref{fig:airport-hierarchy} illustrates these aggregation relationships.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,trim=31bp 145bp 106bp 137bp,clip]{figures/airport_hierarchy.pdf}
+\caption{Geographic hierarchy of the 71-airport sample. Total sums movements across the included airports. Selected lower-level nodes illustrate the hierarchy.}
+\label{fig:airport-hierarchy}
+\end{figure}
+
+Let $\boldsymbol b_t\in\mathbb R^{m}$ be the airport observation vector and $\boldsymbol y_t\in\mathbb R^{n}$ the vector of all nodes in a hierarchy. They satisfy:
+\begin{equation}
+\boldsymbol y_t=S\boldsymbol b_t,\qquad S\in\{0,1\}^{n\times m},\qquad m=71
+\label{eq:aggregation}
+\end{equation}
+The rows of the summing matrix $S$ identify the sample airports contributing to each node. Both $S$ and $n$ depend on the included levels, with $n=103$ for the Full hierarchy.
+
+Daily movements exhibit recurring weekday and annual seasonal patterns (Figure~\ref{fig:traffic-seasonality}). Window-based models use 364 days (52 weeks) of history to forecast the next 28 days (four weeks), preserving weekday alignment.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.42\textheight,keepaspectratio]{figures/traffic_seasonality.pdf}
+\caption{Weekday and monthly patterns in sample movements, 2016--2025. (a) Normalized weekday profiles; (b) Monthly means relative to annual means, using symmetric-log colors centered at one.}
+\label{fig:traffic-seasonality}
+\end{figure}
+
+Origin $o$ denotes the last observed input date, and $h\in\{1,\ldots,28\}$ denotes the forecast horizon. Base and reconciled forecasts are denoted by $\hat{\boldsymbol y}_{o,h}$ and $\tilde{\boldsymbol y}_{o,h}$, respectively.
+
+Base forecasts are stacked in the node order used by the summing matrix. State and Region forecasts can therefore differ from the sum of airport base forecasts. Reconciliation applies the aggregation relationships in Eq.~\eqref{eq:aggregation} to produce coherent forecasts.
+
+Airport and Total base forecasts remain identical across structures. State and Region forecasts are included according to the selected structure. Accuracy is evaluated at the common Airport and Total levels using forecasts reconciled with all levels included in each structure.
+
+\FloatBarrier

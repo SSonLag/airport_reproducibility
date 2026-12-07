@@ -1,0 +1,6 @@
+\label{app:reproducibility}
+The manuscript supplement in \texttt{supplementary\_results\_20261130/} of the reproducibility repository contains the 30 mapping records, model configuration sources for Table~\ref{tab:app-model-settings}, revised evaluation masks and result files, and the seed reconstruction audit. Its README identifies the files and their relationship to the full analysis archive.
+
+The full analysis archive contains the hierarchy panel, model and fitting records, seed forecasts, calibration inputs, reconciliation matrices, random mappings, and bootstrap draws, together with supplementary diagnostics. Forecast identifiers index the first target date; the last input date is the preceding day. Original ensembles, checkpoint re-inference, and same-seed CPU refits retain separate source records. Seed reconstruction differences are summarized above.
+
+A manifest records relative paths and SHA256 values, and an asset inventory links paper figures and tables to their sources. The entry point \texttt{reproduce.py} supports file verification, metric checks, interval recalculation, and final-fit replication. Execution instructions and software versions accompany the archive; large arrays and checkpoints use Git Large File Storage.

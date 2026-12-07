@@ -1,0 +1,5 @@
+seed,scope,origins,wape_pct,normalized_mse
+2021,in-sample final model fitted through 2021; not generalization performance,258,22.27536675947815,0.53202223777771
+2022,in-sample final model fitted through 2021; not generalization performance,258,24.10715467781376,0.59774249792099
+2023,in-sample final model fitted through 2021; not generalization performance,258,24.14010450385397,0.5875574350357056
+ensemble,in-sample final model fitted through 2021; not generalization performance,258,22.965535337450884,0.537430013450984

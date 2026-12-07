@@ -1,0 +1,13 @@
+\subsection{Estimation Sensitivity}
+\label{subsec:calibration-sensitivity}
+Figure~\ref{fig:feedback3-calibration-main} compares four calibration settings for ETS, XGBoost, and Linear. The magnitude and direction of expansion effects depend on the estimation setting.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figures/pipeline/F05_calibration_sensitivity.pdf}
+\caption{Full-minus-Minimal WAPE changes under four 2022 calibration settings, evaluated over 153 origins in 2023--2025. Rows identify calibration-origin counts and weighting scope; h=1 and bands refer to covariance estimation. Every setting evaluates all 28 horizons. Circles denote Airport and diamonds Total.}
+\label{fig:feedback3-calibration-main}
+\end{figure}
+
+ETS has small changes under the primary setting and larger reductions under the alternatives. XGBoost retains a Total reduction in every setting, while its Airport effect changes from improvement with one-day-ahead estimation to deterioration with horizon bands. Linear's Total change reverses from -0.379 pp under the primary setting to +0.864 pp with daily horizon-band estimation. The direction of an expansion effect therefore depends on the error information used to estimate reconciliation weights. Table~\ref{tab:artifact-S07-sensitivity} gives the complete values.
+\FloatBarrier

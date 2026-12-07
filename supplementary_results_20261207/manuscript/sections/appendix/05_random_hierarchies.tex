@@ -1,0 +1,27 @@
+\label{app:random-hierarchies}
+Table~\ref{tab:artifact-S06-random-full} summarizes all 11 models under the matched random design. Mapping standard deviations describe geographic reassignment variability separately from training-seed variability.
+Mapping indices $r=0,\ldots,29$ use NumPy's default random generator with seed $20261111+r$. The supplementary package stores the permutations, node order, and summing matrices in \texttt{mappings/}. Repeated-seed fits use seeds 2021, 2022, and 2023 and average their predictions.
+
+\input{tables/a_random_full}
+\FloatBarrier
+Figure~\ref{fig:feedback3-random-main} shows representative distributions. The analysis archive (\ref{app:reproducibility}) provides the full results.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figures/pipeline/F02_random_representative.pdf}
+\caption{Actual and matched random hierarchies, 2023--2025. Stars mark actual WAPE; dots show 30 random mappings, boxes their quartiles and medians, and dashed lines the Minimal reference. Counts above each panel give mappings with lower WAPE than the actual hierarchy.}
+\label{fig:feedback3-random-main}
+\end{figure}
+\FloatBarrier
+
+Figure~\ref{fig:intermediate-quality} compares direct intermediate forecasts with summed airport forecasts. At $h=1$, direct State forecasts have lower calibration WAPE at 11 of 27 nodes, versus zero of four Region nodes. Across 28 horizons, the counts are 20 and one. These summaries describe input quality under the two horizon scopes.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/pipeline/G14_intermediate_forecast_quality.pdf}
+\caption{XGBoost calibration WAPE for direct intermediate forecasts and summed airport forecasts, at one day and across 28 horizons.}
+\label{fig:intermediate-quality}
+\end{figure}
+\FloatBarrier
+Table~\ref{tab:app-xgboost-quality} compares direct intermediate forecasts with the sum of their constituent airport forecasts on 2022 calibration targets. Error correlations are computed within the same node and horizon scope, then summarized by their median across nodes.
+\input{tables/a_xgboost_quality}
+\FloatBarrier

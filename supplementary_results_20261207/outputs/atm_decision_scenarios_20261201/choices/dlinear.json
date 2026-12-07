@@ -1,0 +1,71 @@
+{
+  "model": "dlinear",
+  "selection_data_end": "2022-12-25",
+  "scores": {
+    "2": {
+      "total_weekly_wape_pct": 4.30243110569401,
+      "total_asymmetric_loss_pct": 7.116770044651927,
+      "airport_wape_pct": 7.7263295954881475,
+      "missed_excess_rate": 0.23984640385335976,
+      "miss_rate": 0.5230894308943089
+    },
+    "3-state": {
+      "total_weekly_wape_pct": 3.6325754465051,
+      "total_asymmetric_loss_pct": 5.49034776346752,
+      "airport_wape_pct": 7.799669673268581,
+      "missed_excess_rate": 0.23739778386631497,
+      "miss_rate": 0.5287804878048781
+    },
+    "3-region": {
+      "total_weekly_wape_pct": 4.332476534277847,
+      "total_asymmetric_loss_pct": 7.051235767131981,
+      "airport_wape_pct": 7.849853587636114,
+      "missed_excess_rate": 0.24010717746208832,
+      "miss_rate": 0.5235772357723577
+    },
+    "4": {
+      "total_weekly_wape_pct": 3.7691384824663703,
+      "total_asymmetric_loss_pct": 5.69993939088064,
+      "airport_wape_pct": 7.885042419025003,
+      "missed_excess_rate": 0.24047157297560368,
+      "miss_rate": 0.5315447154471544
+    }
+  },
+  "choices": [
+    {
+      "task": "11_objective_selection",
+      "objective": "Total",
+      "epsilon_pp": null,
+      "chosen": "3-state",
+      "feasible": "2|3-state|3-region|4"
+    },
+    {
+      "task": "11_objective_selection",
+      "objective": "Airport",
+      "epsilon_pp": null,
+      "chosen": "3-state",
+      "feasible": "2|3-state|3-region|4"
+    },
+    {
+      "task": "12_airport_guardrail",
+      "objective": "Total",
+      "epsilon_pp": 0.0,
+      "chosen": "2",
+      "feasible": "2"
+    },
+    {
+      "task": "12_airport_guardrail",
+      "objective": "Total",
+      "epsilon_pp": 0.1,
+      "chosen": "3-state",
+      "feasible": "2|3-state"
+    },
+    {
+      "task": "12_airport_guardrail",
+      "objective": "Total",
+      "epsilon_pp": 0.5,
+      "chosen": "3-state",
+      "feasible": "2|3-state|3-region|4"
+    }
+  ]
+}
