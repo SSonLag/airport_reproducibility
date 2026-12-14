@@ -58,13 +58,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 2328,
-      "sha256": "2cc5d8f4f8f00ce48ef72dfb325ed66d475e3cacd5c5a871ad8e17164005c103"
+      "bytes": 1514,
+      "sha256": "3483a4f955acd41cbd3ac407dcb4017a569647aec9797dd9e67e75470c5d4110"
     },
     {
       "path": "REPRODUCE.md",
-      "bytes": 5460,
-      "sha256": "7e1620e5b5bf8f2eb519475bf19ad14478184ce17322f23138567c2bfaf63ff6"
+      "bytes": 5859,
+      "sha256": "0541b079357be31fed3f5522d207332861c76609b001ae6706a393e5ce6835f6"
     },
     {
       "path": "RESULT_FILES.csv",
@@ -1398,8 +1398,8 @@
     },
     {
       "path": "project/outputs/atm_additional_period_2026AprSep_DO_v1/protocol.json",
-      "bytes": 20522,
-      "sha256": "7a74d45f28a29c16708525923aed7611e7fe41020f14222dfecb2988690215b8"
+      "bytes": 17030,
+      "sha256": "8df1b70166f62fff5e12494bd7245b55e6301669b8c9bf0844ef9e16a4932001"
     },
     {
       "path": "project/outputs/atm_additional_period_2026AprSep_DO_v1/results.md",
@@ -1643,8 +1643,8 @@
     },
     {
       "path": "project/outputs/atm_feedback2_20261111/cases/protocol.json",
-      "bytes": 632,
-      "sha256": "0891809b0dc88d482525a2f214967d5021bd58725209c9b94ec3f63b460e012d"
+      "bytes": 485,
+      "sha256": "abd0eadf6dccae9442b8566b7a8ab41b86fc07d8c1e7b1fe28610464ee3a63bd"
     },
     {
       "path": "project/outputs/atm_feedback2_20261111/cases/test_adjustments.csv",
@@ -1668,8 +1668,8 @@
     },
     {
       "path": "project/outputs/atm_feedback2_20261111/inference/protocol.json",
-      "bytes": 632,
-      "sha256": "0891809b0dc88d482525a2f214967d5021bd58725209c9b94ec3f63b460e012d"
+      "bytes": 485,
+      "sha256": "abd0eadf6dccae9442b8566b7a8ab41b86fc07d8c1e7b1fe28610464ee3a63bd"
     },
     {
       "path": "project/outputs/atm_feedback2_20261111/inventory/completion.json",
@@ -1688,8 +1688,8 @@
     },
     {
       "path": "project/outputs/atm_feedback2_20261111/inventory/protocol.json",
-      "bytes": 632,
-      "sha256": "0891809b0dc88d482525a2f214967d5021bd58725209c9b94ec3f63b460e012d"
+      "bytes": 485,
+      "sha256": "abd0eadf6dccae9442b8566b7a8ab41b86fc07d8c1e7b1fe28610464ee3a63bd"
     },
     {
       "path": "project/outputs/atm_feedback2_20261111/postprocess/airport_bias.csv",
@@ -1738,8 +1738,8 @@
     },
     {
       "path": "project/outputs/atm_feedback2_20261111/postprocess/protocol.json",
-      "bytes": 632,
-      "sha256": "0891809b0dc88d482525a2f214967d5021bd58725209c9b94ec3f63b460e012d"
+      "bytes": 485,
+      "sha256": "abd0eadf6dccae9442b8566b7a8ab41b86fc07d8c1e7b1fe28610464ee3a63bd"
     },
     {
       "path": "project/outputs/atm_feedback2_20261111/postprocess/target_error_balance.csv",
@@ -2353,8 +2353,8 @@
     },
     {
       "path": "project/outputs/atm_feedback2_dense_20261111/sensitivity/protocol.json",
-      "bytes": 637,
-      "sha256": "c0e132e823e6ebc9d63105374e9aa8aa5f2ae4f3716b062f71436482ffaaa40b"
+      "bytes": 490,
+      "sha256": "715171e1f3e61cf830ead098a5f1ea3d390239f415506b450e370c4c7e402813"
     },
     {
       "path": "project/outputs/atm_feedback2_dense_20261111/sensitivity/sensitivity_metrics.csv",
@@ -10378,8 +10378,8 @@
     },
     {
       "path": "project/outputs/atm_feedback2_random_5models_R30_20261111/random/protocol.json",
-      "bytes": 752,
-      "sha256": "0441a7a6a16f9ab3ed560c20002304cb7f88d771ed636264d3ef1f69c733c948"
+      "bytes": 605,
+      "sha256": "17057faccbabf5308dfcea794ee371495edf2256431a248a4e3111dc00b701be"
     },
     {
       "path": "project/outputs/atm_feedback2_random_5models_R30_20261111/random/random_audit.csv",
@@ -13108,8 +13108,8 @@
     },
     {
       "path": "project/outputs/atm_feedback2_random_remaining5_R30_20261112/random/protocol.json",
-      "bytes": 979,
-      "sha256": "ae79931936cceca5eefdc52036d549f86f2a78c53a9536d32cdf54a611b31834"
+      "bytes": 796,
+      "sha256": "57edc8d1f0cd69639c33013455bb1a76b7eca9f0a333fe043c570a9fad12c75f"
     },
     {
       "path": "project/outputs/atm_feedback2_random_remaining5_R30_20261112/random/random_audit.csv",
@@ -20938,8 +20938,8 @@
     },
     {
       "path": "project/outputs/atm_feedback2_random_sarima_R30_20261112/random/protocol.json",
-      "bytes": 873,
-      "sha256": "a839000c852c1bcf9c43d88e397d4d0ce6b6ad0adb143d7e47cfe5fcd8de30ff"
+      "bytes": 690,
+      "sha256": "769aa8b0164f6d3d43f77a44f8b73205c993e5ac4362c950bd5297dccc5700f2"
     },
     {
       "path": "project/outputs/atm_feedback2_random_sarima_R30_20261112/random/random_audit.csv",
@@ -21883,8 +21883,8 @@
     },
     {
       "path": "project/outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/protocol.json",
-      "bytes": 1515,
-      "sha256": "d2649c9a7f69b4f37c3e2c8abe1c798e7a811734638c358313a6de635083026c"
+      "bytes": 1368,
+      "sha256": "7dcd70f3903a5f2583f8cb0416c2c6349ddf8ddbe62d93aab07ae7c976705c97"
     },
     {
       "path": "project/outputs/atm_feedback3_accuracy_review_20261116/rerun/dlinear/reconciled/2.npz",
@@ -22168,8 +22168,8 @@
     },
     {
       "path": "project/outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/protocol.json",
-      "bytes": 1519,
-      "sha256": "70955d9ab5fae4db5050715912d5810cd9624c0f8d5dcec357bf65a3ba239ca6"
+      "bytes": 1372,
+      "sha256": "5920ef75ba36e798152836288548ff0e63dfd42d5837dc133609c41757cb9e09"
     },
     {
       "path": "project/outputs/atm_feedback3_accuracy_review_20261116/rerun/linear/reconciled/2.npz",
@@ -22713,8 +22713,8 @@
     },
     {
       "path": "project/outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/protocol.json",
-      "bytes": 1515,
-      "sha256": "d36372ebd9ca4b1c9f7a6365d31fe1df033301883dc20d617100bd8f1c323a25"
+      "bytes": 1368,
+      "sha256": "82d8108a16cc652b45cf024e0b94cc02474a018fe7b621563379af2c1f8094cb"
     },
     {
       "path": "project/outputs/atm_feedback3_accuracy_review_20261116/rerun/olinear/reconciled/2.npz",
@@ -25228,8 +25228,8 @@
     },
     {
       "path": "project/outputs/atm_full_period_all11_2026Sep_v1/model_preparation.json",
-      "bytes": 6553,
-      "sha256": "1f513149c5f11dcf4583abcfcbc6ebbf5af9c99cc56e1607a4ffc9b9c3f0bb18"
+      "bytes": 4969,
+      "sha256": "2b332da872e5f4d73a70298ef06a07bf4784ba9b28d48ea651d24063e7ed628c"
     },
     {
       "path": "project/outputs/atm_full_period_all11_2026Sep_v1/nlinear/daily/2/forecasts.npz",
@@ -25398,8 +25398,8 @@
     },
     {
       "path": "project/outputs/atm_full_period_all11_2026Sep_v1/protocol.json",
-      "bytes": 99235,
-      "sha256": "8f09e51ca27681ca2dd0be23ebb72cbab6127d828ca3a1098ac628ba7b7f700a"
+      "bytes": 80785,
+      "sha256": "52c107e61ab35f4b3500ae2c13ff5d17dc686755a04fd857c083898e6e81da3e"
     },
     {
       "path": "project/outputs/atm_full_period_all11_2026Sep_v1/reconstruction_audit.csv",
@@ -29918,8 +29918,8 @@
     },
     {
       "path": "project/outputs/prospective_2026-11-04/protocol.json",
-      "bytes": 20093,
-      "sha256": "544b4ea46a708f9a4e6aa548c79a615e7fd2595ecc4adb7b92edb9144563a292"
+      "bytes": 16329,
+      "sha256": "80248f621e13a7c9185b3b5f9565893a15642f69a336dbaaa144a900f5bc4b32"
     },
     {
       "path": "project/outputs/prospective_2026-11-04/selection/dlinear/selection.json",
@@ -30158,8 +30158,8 @@
     },
     {
       "path": "project/outputs/prospective_atm_selected_12_combined/protocol.json",
-      "bytes": 1345,
-      "sha256": "af350e823b8bbc70aab9f4eb444eb7eac76047e2afcfb4fb0bbf2daeef615cf6"
+      "bytes": 913,
+      "sha256": "2b5acba739462899238b91cd2d899e1eed2a210ebe53b6d030504f5593094dfc"
     },
     {
       "path": "project/outputs/prospective_atm_selected_12_combined/selection/dlinear/selection.json",
@@ -31938,8 +31938,8 @@
     },
     {
       "path": "project/outputs/prospective_atm_selected_9_v2/protocol.json",
-      "bytes": 21225,
-      "sha256": "26ee2b43b89d14b0a2d855bcfecfea87497b0dfc160c7e1b3f57d6f31a74fd13"
+      "bytes": 17352,
+      "sha256": "c14d9510a123c0c371c0ad78f08afce3f3fd2e5f9405791760fb416d9bef94c6"
     },
     {
       "path": "project/outputs/prospective_atm_selected_9_v2/selection/ets_ana_weekly/selection.json",

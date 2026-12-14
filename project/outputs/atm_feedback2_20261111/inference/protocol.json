@@ -1,9 +1,9 @@
 {
   "settings": {
-    "source": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_12_combined",
-    "analysis": "/home/stevenpark00/research/airport/outputs/atm_structure_events_selected_12_v2",
-    "output": "/home/stevenpark00/research/airport/outputs/atm_feedback2_20261111",
-    "legacy_root": "/mnt/c/research/eurocontrol-airport-traffic-analysis",
+    "source": "outputs/prospective_atm_selected_12_combined",
+    "analysis": "outputs/atm_structure_events_selected_12_v2",
+    "output": "outputs/atm_feedback2_20261111",
+    "legacy_root": "vendor/legacy",
     "data_panel": null,
     "device": "cpu",
     "dense": false,

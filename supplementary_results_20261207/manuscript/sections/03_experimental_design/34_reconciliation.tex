@@ -37,7 +37,7 @@ W=(1-\delta)\widehat\Sigma+\delta\operatorname{diag}(\widehat\Sigma),\qquad 0\le
 \end{equation}
 MinT-S uses forecast-error dependence to combine forecasts \citep{wickramasuriya2019mint}.
 
-Weighting matrices use the 48 centered one-day-ahead error vectors from 2022. The diagonal-target shrinkage intensity is estimated analytically \citep{schafer2005shrinkage}, regularizing covariance estimates when error vectors are fewer than nodes \citep{ledoit2004covariance}.
+The primary WLS and MinT-S weighting matrices are estimated from 48 centered one-day-ahead error vectors from 2022. The diagonal-target shrinkage intensity is estimated analytically \citep{schafer2005shrinkage}, regularizing covariance estimates when error vectors are fewer than nodes \citep{ledoit2004covariance}.
 
 The same reconciliation matrix is applied at every horizon. Under the approximation $W_h\approx k_hW_1$, the positive scalar $k_h$ cancels in Eq.~\eqref{eq:projection}. Reconciliation is applied to the original base forecasts.
 

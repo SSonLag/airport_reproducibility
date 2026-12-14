@@ -18,18 +18,18 @@
     },
     {
       "path": "manuscript/elsarticle-template-harv.tex",
-      "bytes": 3632,
-      "sha256": "b5eecb86042465312dbca754c6654e603100c0d215e98f44b4dd751393da4b38"
+      "bytes": 4041,
+      "sha256": "85da7a0d58e5d84c24714fdef99d2489e0f22e35d342e36823edfa9e30fa7886"
     },
     {
       "path": "manuscript/figures/airport_hierarchy.pdf",
-      "bytes": 66869,
-      "sha256": "1c24533399cb39fc728cc1c6d576c21935a3db9d4a3ca6b3b8172b9d7269dca3"
+      "bytes": 66658,
+      "sha256": "d821e7033bee2e01f42f4aa62a80f696dcfe0343ffa6dc52c110337eac0cfa69"
     },
     {
       "path": "manuscript/figures/airport_hierarchy.png",
-      "bytes": 148501,
-      "sha256": "2a4bb58c53c51f8957c1ee2be132b159669c6ddf12128b5088bb5009bdc56172"
+      "bytes": 71867,
+      "sha256": "a40baa8303176f6dc6db975e28dd69630c7ee9885a60b5be88c7f06e3f5cd985"
     },
     {
       "path": "manuscript/figures/discussion/C01_composition_changes.pdf",
@@ -48,8 +48,8 @@
     },
     {
       "path": "manuscript/figures/pipeline/F01_level_changes.pdf",
-      "bytes": 27621,
-      "sha256": "31facb9ab048f70394a4e3b5e39259b6bf5f53ccbbe5964db786ffb078b6f504"
+      "bytes": 7080,
+      "sha256": "029bc76399b6c3e5de5e9c847764379447c9e0b3ad8fbc6756d7d5e15d10f1fa"
     },
     {
       "path": "manuscript/figures/pipeline/F02_random_representative.pdf",
@@ -58,8 +58,8 @@
     },
     {
       "path": "manuscript/figures/pipeline/F04_airport_distribution.pdf",
-      "bytes": 27722,
-      "sha256": "faf91d9135586e7f2ff29c4cbb5d928c4a40cea1c7d9100e385d7f96ca0208de"
+      "bytes": 8082,
+      "sha256": "67be451e41dab6b7e4b5ce3e667f93c89e23b9bcef2bd9f343396a2b86288512"
     },
     {
       "path": "manuscript/figures/pipeline/F05_calibration_sensitivity.pdf",
@@ -93,8 +93,8 @@
     },
     {
       "path": "manuscript/sections/01_introduction.tex",
-      "bytes": 4103,
-      "sha256": "3f0a7ba9bf34506d5a96cc74e5980ba54c651942cb8f6d212eee465dae0724b5"
+      "bytes": 4654,
+      "sha256": "ffda82ee81cbb34d004664ed126b9681f2ebbf3a757b472d0c6b9102a48caf7e"
     },
     {
       "path": "manuscript/sections/02_literature_review/20_literature_review.tex",
@@ -103,23 +103,23 @@
     },
     {
       "path": "manuscript/sections/02_literature_review/21_multilevel_planning.tex",
-      "bytes": 2630,
-      "sha256": "788f750c9a0b264303ea444e5381b1fed93ade503dd39e3240605096efb61c3c"
+      "bytes": 1548,
+      "sha256": "23843cb1b023812c469698e57e83c6e10f06da9804d06e0a89069c67ed4c532a"
     },
     {
       "path": "manuscript/sections/02_literature_review/22_forecasting_models.tex",
-      "bytes": 1857,
-      "sha256": "8870f9630ea03b0ae585657cabbb4f6d15b977a143b1194dc0f34a4272cde1ea"
+      "bytes": 1093,
+      "sha256": "437a0352c1e4922d5982218d6f252e3b9df5e0274a7efea9825a1ed4f78a642c"
     },
     {
       "path": "manuscript/sections/02_literature_review/23_forecast_reconciliation.tex",
-      "bytes": 1898,
-      "sha256": "c3c45f738dc35ab3fe44c37aeeb81262b7457bb5570ba15c2fa2966f5fd6b9cb"
+      "bytes": 1642,
+      "sha256": "4289ab5f5bff88ecec85eb9827171a8cfdef15e13133ba182330dae615096329"
     },
     {
       "path": "manuscript/sections/02_literature_review/24_empirical_position.tex",
-      "bytes": 2082,
-      "sha256": "27442872aac3323b08570bcb54bab719f76e4a9b74575a13023e958440e7ac11"
+      "bytes": 1722,
+      "sha256": "7f21f2ceacd62ea398864d2b97b582d1823cc8983e21939dd4287eb3e0181962"
     },
     {
       "path": "manuscript/sections/03_experimental_design/30_method.tex",
@@ -129,32 +129,32 @@
     {
       "path": "manuscript/sections/03_experimental_design/31_hierarchical_forecasts.tex",
       "bytes": 3535,
-      "sha256": "9415e376e06415d3c6b3f062f540996b91a5644f0b68315293bc3f07fed27429"
+      "sha256": "8f41d49db2872ab51ca8a0a39a93dde852695f9fe662fd58426981d27907c019"
     },
     {
       "path": "manuscript/sections/03_experimental_design/32_temporal_design.tex",
-      "bytes": 2740,
-      "sha256": "b3af127df89172fc0ae45b42f750abf1b765dd92300c064712f039d7cb1986ad"
+      "bytes": 2630,
+      "sha256": "5879feacdedab3656743f6263660f60422cdba3cbbca9dc7a0f1d457fbade323"
     },
     {
       "path": "manuscript/sections/03_experimental_design/33_base_models.tex",
-      "bytes": 2430,
-      "sha256": "0cf91214b1b67eb9da1dc47bbbb970b143af81702da4a1670aac6bd81ffcf908"
+      "bytes": 2668,
+      "sha256": "3f7bee836ce8c067889d091d6786ab4be92d14d8b566b037d2a8a04bb9631b20"
     },
     {
       "path": "manuscript/sections/03_experimental_design/34_reconciliation.tex",
-      "bytes": 2986,
-      "sha256": "76d981f3ba47bdd05b939da837f7c80ae791f84372456e86b5e91e4e3bad582b"
+      "bytes": 3024,
+      "sha256": "fdcb41c980ee346a2c84958fda4782b71dc6f59b072f576f5fa8ffcf8f25bcdc"
     },
     {
       "path": "manuscript/sections/03_experimental_design/35_accuracy_metrics.tex",
-      "bytes": 2790,
-      "sha256": "e92cc9d04532eb3240b63b02cb41cf71517c7af294919fb4aa365d4830cf1d73"
+      "bytes": 3363,
+      "sha256": "f3c5204afc6683f47b8191a6aa411c57f415fd0392a63205dc622ea3ca6e0b32"
     },
     {
       "path": "manuscript/sections/03_experimental_design/36_sensitivity_and_random.tex",
-      "bytes": 1803,
-      "sha256": "fb5106ab9d314ceffe3ce010620c6470f7260e8739988f2e41daa4d01859efbf"
+      "bytes": 2258,
+      "sha256": "8feb92ad572f7f89a77f854557767ed21b2ca33feedefca1221cff1c8e1e2958"
     },
     {
       "path": "manuscript/sections/04_results/40_results.tex",
@@ -168,33 +168,33 @@
     },
     {
       "path": "manuscript/sections/04_results/42_airport_europe_reconciliation.tex",
-      "bytes": 875,
-      "sha256": "a44329c97f6e4a6d1b892ae0e1ed5db729cdfa68b6d9ae5400162e8d20970551"
+      "bytes": 912,
+      "sha256": "618d73c6bad03845f188238ff908047b876219c744277dd2859463d798dde0f4"
     },
     {
       "path": "manuscript/sections/04_results/43_intermediate_hierarchies.tex",
-      "bytes": 2612,
-      "sha256": "14c8bac4d69c507f229cb50939a88edcd8910318d8bf847670c22404a8247328"
+      "bytes": 2768,
+      "sha256": "c3e15c37e88efbc9d564d1242a7a1db61dbcf34b4c0c4012c7b9b2586e4efd4c"
     },
     {
       "path": "manuscript/sections/04_results/44_airport_level_heterogeneity.tex",
-      "bytes": 1446,
-      "sha256": "3bb02c2cb4ca8028faa1c782bb683c343eb1561d451029f965dcfd8fbda2e575"
+      "bytes": 1567,
+      "sha256": "04be3b6c7256804ed3ff182ba924e207f93c6a1d0c5b00d967554c729611ca73"
     },
     {
       "path": "manuscript/sections/04_results/45_calibration_sensitivity.tex",
-      "bytes": 1378,
-      "sha256": "20925a311058888db5ea1bde5538fb40fdb1f18ed25366da0f90f015b1c67169"
+      "bytes": 1305,
+      "sha256": "528e485ece418f1ce8434556f8fcf0c57725fd15fdbb596b1d3f94e05160fc6a"
     },
     {
       "path": "manuscript/sections/04_results/46_matched_random_hierarchies.tex",
-      "bytes": 1016,
-      "sha256": "2f1b575c05bd2120d0b8c9fd96d6495d60b1006f667aa3f335c0d0dfdaaa139d"
+      "bytes": 1055,
+      "sha256": "20f34c0bbba76267b36f919d2d65706fa224e2073eea4c6de3121e7e1690d418"
     },
     {
       "path": "manuscript/sections/04_results/47_subsequent_period_evaluation.tex",
-      "bytes": 1184,
-      "sha256": "804d50c6607e1bbb628b4bcacaf1fde95088a33a0d80316bf541d1d28042a9b6"
+      "bytes": 1187,
+      "sha256": "925eba2048ba4a89c91a6d293913f7c0f3fb910a0cdf1ff4db1afde1e036d29b"
     },
     {
       "path": "manuscript/sections/05_discussion/50_discussion.tex",
@@ -203,13 +203,13 @@
     },
     {
       "path": "manuscript/sections/05_discussion/51_intermediate_forecast_value.tex",
-      "bytes": 2495,
-      "sha256": "618ddfe3828a5d1ca33ea5b7dd07f07c8c670cf62c62355e72cc620b45b81187"
+      "bytes": 2012,
+      "sha256": "97e95caf24161108b301c6a8eff57093268bf234cf4ec7fb3b8b739df12e8d2a"
     },
     {
       "path": "manuscript/sections/05_discussion/52_conditions_and_distribution.tex",
-      "bytes": 940,
-      "sha256": "7eed98ecf6c2a796f672c77a75e8e14f7ac5c9dbb7d7d5ba94078b209266e2e9"
+      "bytes": 1167,
+      "sha256": "e0d5ab3d3dccc04f90dc3ccb5849bd34c276c748d8ef65a97beb2b9f370105d1"
     },
     {
       "path": "manuscript/sections/05_discussion/53_limitations.tex",
@@ -218,8 +218,8 @@
     },
     {
       "path": "manuscript/sections/06_conclusion.tex",
-      "bytes": 1641,
-      "sha256": "cf0bd46ee687727b3cbd56e19fbe89debc68e75e20f84d1e9282a9339c1c2537"
+      "bytes": 1225,
+      "sha256": "21cf9a9e662656351a798a8ae21a11bcda483b04689b28244e565b88da7f6766"
     },
     {
       "path": "manuscript/sections/appendix/00_appendix.tex",
@@ -228,8 +228,8 @@
     },
     {
       "path": "manuscript/sections/appendix/01_model_settings_and_forecasts.tex",
-      "bytes": 2779,
-      "sha256": "89bd4185f121dab07377b98bcbc10b145490fc447388cf7cb6aab8cc8f514615"
+      "bytes": 3413,
+      "sha256": "862d805e2b75cb0e4cfd57faeb2c716485d657b12f5396a24ca1226e78a87b4a"
     },
     {
       "path": "manuscript/sections/appendix/02_reconciliation_details.tex",
@@ -248,13 +248,13 @@
     },
     {
       "path": "manuscript/sections/appendix/05_random_hierarchies.tex",
-      "bytes": 2188,
-      "sha256": "575bb1315578657e2355e3006f5ea4a741d11a86fb0da4fcd093602198c489b3"
+      "bytes": 2171,
+      "sha256": "37070d43ed3aa545a2230ea8ea360afc9ae6f503ef4b8461361805c15ff27f03"
     },
     {
       "path": "manuscript/sections/appendix/06_airport_diagnostics.tex",
-      "bytes": 1311,
-      "sha256": "57b414ef1129435c4e27c7fee432896ae7445541cdf0a6e216851172a4974168"
+      "bytes": 1448,
+      "sha256": "ed1413ce97e4382addec4f9b6847de469396436b04378f9bbf0208b50e7ce1da"
     },
     {
       "path": "manuscript/sections/appendix/07_explanatory_diagnostics.tex",
@@ -263,8 +263,8 @@
     },
     {
       "path": "manuscript/sections/appendix/08_reproducibility.tex",
-      "bytes": 1253,
-      "sha256": "617b0617e3ac894345122a54c07ee3fe65ba0dff9959003cea669fdd84ab5a38"
+      "bytes": 717,
+      "sha256": "a4e7bc8c8dd6aa6708dedbe0b17111602544e75c5c8111c6fbdaca12a9db31c5"
     },
     {
       "path": "manuscript/sections/appendix/09_subsequent_period.tex",
@@ -313,13 +313,13 @@
     },
     {
       "path": "manuscript/tables/a_sensitivity.tex",
-      "bytes": 1265,
-      "sha256": "a8f81d71a89ac77b6c341489186c3e39f42f1ae2af216175770febde7e212b06"
+      "bytes": 1267,
+      "sha256": "f71e8f7b6240b180664ab402e40f7d4968635ee18b7a62ad3a9fb87a56ed9249"
     },
     {
       "path": "manuscript/tables/a_simultaneous.tex",
-      "bytes": 1689,
-      "sha256": "c757815c2e3b5f71087466e05cdad2a792f4af34a9dcb50cb47d155a53d4da11"
+      "bytes": 1691,
+      "sha256": "f6413cd281c5b14b63c88fe506ff17e7cef5c2d0de72a914bffe5e8797c56723"
     },
     {
       "path": "manuscript/tables/a_size_paired_gains.tex",
@@ -328,8 +328,8 @@
     },
     {
       "path": "manuscript/tables/a_subsequent_period.tex",
-      "bytes": 1285,
-      "sha256": "d974e1e93708c9b2caad72db6c8517877a61cbd38c0dafc8a2f3061621e8d915"
+      "bytes": 1317,
+      "sha256": "22e17e2d06449950095c66aed785eacfb99ceaf79d15cb9c98815f27d1d1cbe9"
     },
     {
       "path": "manuscript/tables/a_xgboost_quality.tex",
@@ -348,8 +348,8 @@
     },
     {
       "path": "manuscript/tables/heterogeneity.tex",
-      "bytes": 1953,
-      "sha256": "bfb5b578c9c508af3354fc001fdc9edbb2435f1f9c0617de494dea51670a417b"
+      "bytes": 2029,
+      "sha256": "99e3e236936546fda2163adc8935f021706bfe414c85b7c4848055a8904290cd"
     },
     {
       "path": "manuscript/tables/minimal.tex",
@@ -643,8 +643,8 @@
     },
     {
       "path": "outputs/atm_decision_scenarios_20261201/protocol.json",
-      "bytes": 377,
-      "sha256": "6486391a0a6e698c1e574a0ccb1b6271f5b891d5df844e92bcc4e0f15937fb46"
+      "bytes": 269,
+      "sha256": "558b84b6d9bc33bb90be25a0b10047dc315e28fd9fc3e118c16ec88ccaa9ec82"
     },
     {
       "path": "outputs/atm_decision_scenarios_20261201/protocol_ko.json",
@@ -778,8 +778,8 @@
     },
     {
       "path": "outputs/atm_lstm_diagnostics_20261130/diagnose/protocol.json",
-      "bytes": 808,
-      "sha256": "45e9b00559be1b1a0efcf9ad154618b02d4658d819c76d08a31eebc9f7337c29"
+      "bytes": 553,
+      "sha256": "94364135238fc2f842452f9bf805812fe54ba847fc10a490d15420e8db3b50bf"
     },
     {
       "path": "outputs/atm_lstm_diagnostics_20261130/diagnose/seed_accuracy.csv",
@@ -798,8 +798,8 @@
     },
     {
       "path": "outputs/atm_lstm_diagnostics_20261130/train-replay/protocol.json",
-      "bytes": 812,
-      "sha256": "012198ebe2720efd92de971551dcc439948ec43451d76a8fd549ee6ee8f4d1b0"
+      "bytes": 557,
+      "sha256": "3367a8f2c4b6418af08d7fe1b28a2ea0a03e75dbd20be72c5c05ef5f2e66e85c"
     },
     {
       "path": "outputs/atm_lstm_diagnostics_20261130/train-replay/scope_ko.json",
@@ -923,8 +923,8 @@
     },
     {
       "path": "outputs/atm_volume_share_20261201/protocol.json",
-      "bytes": 604,
-      "sha256": "a23a15bd1b90e93084aec169c9e8805e25cd6e3ae64795b4268f55cff53c8997"
+      "bytes": 496,
+      "sha256": "c58756fe69c6da0a110a2fc418e1b2867e4def0d013ebd2dbb0412c6fbda09a0"
     },
     {
       "path": "outputs/atm_volume_share_20261201/protocol_explanation_ko.json",

@@ -1,12 +1,12 @@
 \subsection{Airport-Level Distribution}
 \label{subsec:airport-level-heterogeneity}
-Figure~\ref{fig:main-airport-distribution} compares airport-specific changes for all three expanded structures. Panel (a) shows the median and the locations of Q1 and Q3; panel (b) shows the percentage of airports with lower WAPE. Table~\ref{tab:artifact-T04-heterogeneity} in \ref{app:airport-diagnostics} retains the exact counts and distribution summaries.
+Figure~\ref{fig:main-airport-distribution} compares airport-specific changes for all three expanded structures for ten models. Panel (a) shows medians and segments spanning Q1 to Q3. Panel (b) shows the percentage of airports with lower WAPE. Table~\ref{tab:artifact-T04-heterogeneity} in \ref{app:airport-diagnostics} reports exact improvement counts, medians, and interquartile widths (Q3 minus Q1) for all 11 models.
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figures/pipeline/F04_airport_distribution.pdf}
-\caption{Airport-specific MinT-S changes relative to Minimal, 2023--2025. Panel (a) shows medians and Q1–Q3 across 71 airports; panel (b) shows the percentage improving. Colors identify the same three expanded compositions in both panels.}
+\caption{Airport-specific MinT-S changes relative to Minimal, 2023--2025. Panel (a) shows medians and Q1–Q3 across 71 airports; panel (b) shows the percentage improving. Colors identify the same three expanded compositions in both panels. LSTM is reported numerically in Table~\ref{tab:artifact-T04-heterogeneity}.}
 \label{fig:main-airport-distribution}
 \end{figure}
 
-With Full, LSTM improves at 49 airports and Linear at 50, whereas NLinear improves at 11. XGBoost's overall Airport change is -0.023 pp, but only 32 of 71 airports improve. DLinear's overall change is -0.018 pp, with 42 airports improving and a median airport-specific change of -0.151 pp. Overall error and improvement coverage therefore give different views of the Airport effect. Table~\ref{tab:app-size-paired} summarizes changes by airport size. Figure~\ref{fig:airport-thresholds} shows improvement coverage at alternative thresholds.
+With Full, Linear improves at 50 airports, whereas NLinear improves at 11. XGBoost's overall Airport change is -0.023 pp, but only 32 of 71 airports improve. DLinear's overall change is -0.018 pp, with 42 airports improving and a median airport-specific change of -0.151 pp. Overall error and improvement coverage therefore give different views of the Airport effect. Table~\ref{tab:app-size-paired} summarizes changes by airport size. Figure~\ref{fig:airport-thresholds} shows improvement coverage at alternative thresholds.
 \FloatBarrier

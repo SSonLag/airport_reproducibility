@@ -1,5 +1,7 @@
 ## 현재 원고 검산
 
+Archived protocol paths are relative to the project root where applicable. The current metrics command resolves input paths from the repository root and also supports an explicit forecast directory through `tools/current_metrics.py --forecast-root`. Historical training metadata describes the original run and may refer to intermediate inputs outside the lightweight supplement.
+
 현재 원고는 주 평가 153개 및 후속 평가 35개 원점을 사용합니다. 심사 접근이 허용된 계정으로 저장소를 복제하고 `git lfs pull`을 실행한 뒤 환경을 설치합니다. 저장소 루트에서 다음을 순서대로 실행합니다.
 
 ```bash
@@ -45,7 +47,7 @@ PyTorch 빌드 선택은 실행 장치에 맞춥니다. 정확성 검증의 재�
 python reproduce.py metrics-legacy
 ```
 
-주 평가의 11개 모형×4개 계층 WAPE와 실제–무작위 요약을 확인합니다. 이 명령에 남아 있는 두 모형 후속 16개 검사는 초기 평가의 출처 확인용입니다. 현재 동일 11모형 후속 평가의 전체 176개 수치는 아래 3.1 명령으로 확인합니다. 출력은 `work/recomputed_metrics.csv`입니다. 현재 원고의 기본 실험 결과와 새 재학습 결과는 별도로 유지합니다.
+주 평가의 11개 모형×4개 계층 WAPE와 실제–무작위 요약을 확인합니다. 이 명령에 남아 있는 두 모형 후속 16개 검사는 초기 평가의 출처 확인용입니다. 이전 22원점 후속 평가의 176개 수치는 아래 3.1 명령으로 확인합니다. 출력은 `work/recomputed_metrics.csv`입니다. 해당 평가의 기본 실험 결과와 새 재학습 결과는 별도로 보존합니다.
 
 ## 3.1 동일 11모형 후속 기간 검산
 
@@ -79,6 +81,6 @@ DLinear·OLinear·Linear의 선택된 candidate를 고정하고, 원래 최종 �
 
 ## 6. 원고·산출물 확인
 
-`PAPER_ASSETS.csv`는 현재 활성 main document의 input 체인을 기준으로 작성합니다. `RESULT_FILES.csv`는 파일별 종류와 포함 여부를 보여줍니다. 세부 표의 셀 출처와 그림 원자료는 `project/outputs/atm_pipeline_artifacts/`의 map·data·manifest에 보존합니다.
+`PAPER_ASSETS.csv`는 이전 스냅샷의 input 체인을 기록합니다. 현재 원고의 목록은 `CURRENT_PAPER_ASSETS.csv`에 있습니다. `RESULT_FILES.csv`는 파일별 종류와 포함 여부를 보여줍니다. 세부 표의 셀 출처와 그림 원자료는 `project/outputs/atm_pipeline_artifacts/`의 map·data·manifest에 보존합니다.
 
-원 실험의 protocol과 이전 검증 보고서는 당시 기록입니다. 현재 스냅샷의 경로·hash 검증은 최상위 `MANIFEST.json`을 사용합니다. 현재 원고는 동일 11모형·22원점의 별도 후속 기간 평가를 포함합니다. 추가 기간 예측 생성이나 운영 비용·지연 개선 분석은 이번 명령에 포함하지 않습니다. 원고 전체 컴파일과 그림 생성도 자동 실행하지 않습니다.
+원 실험의 protocol과 이전 검증 보고서는 당시 기록입니다. 현재 스냅샷의 경로·hash 검증은 최상위 `MANIFEST.json`을 사용합니다. 이전 원고의 후속 평가는 동일 11모형·22원점을 포함합니다. 추가 기간 예측 생성이나 운영 비용·지연 개선 분석은 이번 명령에 포함하지 않습니다. 원고 전체 컴파일과 그림 생성도 자동 실행하지 않습니다.

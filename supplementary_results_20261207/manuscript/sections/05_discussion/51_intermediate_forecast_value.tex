@@ -1,12 +1,10 @@
 \subsection{Value of Intermediate Geographic Forecasts}
 \label{subsec:intermediate-forecast-value}
-Intermediate geographic forecasts contribute most consistently to the aggregate volume outlook under the primary MinT-S setting. Their Airport effects are smaller and more variable. Accuracy depends on which intermediate levels are included. Adding both levels can yield higher WAPE than adding one. Hierarchy design therefore includes choosing which intermediate forecasts to combine \citep{zhang2025clustering}.
+Under the primary MinT-S setting, Full reduces WAPE relative to Minimal for more models at Total than at Airport. Accuracy depends on which intermediate levels are included. Adding both levels can yield higher WAPE than adding one. Hierarchy design therefore includes choosing which intermediate forecasts to combine \citep{zhang2025clustering}.
 
 For coherent forecasts, Total error reflects the signed balance of airport errors, while Airport WAPE accumulates their absolute magnitudes. DLinear's Total reduction alongside a small Airport change illustrates this distinction. NLinear illustrates how to interpret the paired contrast in Eq.~\eqref{eq:level-gain-contrast}: WAPE rises at both levels, with a smaller increase at Total.
 
 Figure~\ref{fig:airport-total-performance} places the compositions on an absolute-accuracy scale. XGBoost with +State has lower Total WAPE than the ETS and SARIMA BU benchmarks, while those benchmarks have lower Airport WAPE.
-
-LSTM's high base Airport WAPE recurs across all three seeds and is evident from the first forecast week (Figure~\ref{fig:lstm-diagnostic}). At Total, Minimal raises WAPE from 8.523\% for the direct base forecast to 10.054\%, making the reduction to 7.884\% with Full particularly large relative to Minimal. Full also reduces Airport WAPE from 16.432\% to 14.970\%, which remains high relative to the other models.
 
 \begin{figure}[!htbp]
 \centering

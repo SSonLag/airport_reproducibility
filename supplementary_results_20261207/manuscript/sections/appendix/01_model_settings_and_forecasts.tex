@@ -14,10 +14,12 @@ Tables~\ref{tab:artifact-S02-seed-common} and \ref{tab:artifact-S03-seed-interme
 
 Figure~\ref{fig:lstm-diagnostic} examines LSTM base forecasts over the 153 weekly origins in 2023--2025. Across the three seeds, Airport WAPE ranges from 16.691\% to 17.053\%, while Total WAPE ranges from 7.171\% to 11.381\%. The LSTM ensemble has higher WAPE than ETS at all 71 airports and higher WAPE than DLinear at 70. The ten largest airport contributions account for 40.2\% of its excess absolute error relative to ETS. For days 1--7, Airport WAPE is 15.921\% for LSTM, 4.377\% for ETS, and 5.877\% for DLinear. The LSTM ensemble's signed Airport bias is $-7.255\%$, computed as the sum of forecast minus observed movements divided by the sum of observed movements.
 
+In the Minimal hierarchy, TD allocates the LSTM Total base forecast using historical airport shares. This lowers Airport WAPE from 16.414\% for Base (and BU) to 15.445\%, compared with 6.171\% for the ETS Airport base forecast. At Total, TD retains the direct LSTM base WAPE of 8.523\%, compared with 10.020\% for the sum of LSTM airport forecasts under BU (Table~\ref{tab:artifact-T02-minimal}). The airport-level errors recur across seeds and appear from the first forecast week, alongside aggregate underprediction across the sampled airports.
+
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{figures/pipeline/lstm_diagnostic.pdf}
-\caption{LSTM base forecast diagnostics at Airport in 2023--2025. Excess absolute error relative to ETS is normalized by observed movements across all airports. Thin seed curves show individual fits.}
+\caption{LSTM base forecast diagnostics at Airport in 2023--2025. (a) Airport contributions to the LSTM ensemble's WAPE gaps relative to ETS and DLinear, normalized by total observed movements across all airports. (b) WAPE by forecast lead band. Thin curves show individual LSTM seeds.}
 \label{fig:lstm-diagnostic}
 \end{figure}
 \FloatBarrier

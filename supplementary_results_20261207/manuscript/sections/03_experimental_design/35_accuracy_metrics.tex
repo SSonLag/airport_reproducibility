@@ -3,11 +3,11 @@
 WAPE is the primary metric for reconciliation and hierarchy comparisons. For origins $\mathcal O$, horizons $\mathcal H$, and nodes $L$ at one evaluation level, it is:
 \begin{equation}
 \mathrm{WAPE}^{(a)}_L=
-100\frac{\sum_{o\in\mathcal O}\sum_{h\in\mathcal H}\sum_{i\in L}|y_{o+h,i}-\hat y^{(a)}_{o,h,i}|}
+100\frac{\sum_{o\in\mathcal O}\sum_{h\in\mathcal H}\sum_{i\in L}|y_{o+h,i}-y^{\mathrm{pred},(a)}_{o,h,i}|}
 {\sum_{o\in\mathcal O}\sum_{h\in\mathcal H}\sum_{i\in L}|y_{o+h,i}|}.
 \label{eq:wape}
 \end{equation}
-Airport WAPE sums errors across all airports; Total uses the single aggregate series. Forecasts for the same date issued at different origins are evaluated separately. Base forecasts are also assessed using MAE and RMSE in movement counts \citep{hyndman2006accuracy}.
+The prediction $y^{\mathrm{pred},(a)}_{o,h,i}$ is $\hat y_{o,h,i}$ for Base and $\tilde y_{o,h,i}$ for a reconciled forecast. Airport WAPE sums errors across all airports; Total uses the single aggregate series. Forecasts for the same date issued at different origins are evaluated separately. Base forecasts are also assessed using MAE and RMSE in movement counts \citep{hyndman2006accuracy}. For MAE and RMSE, Airport uses one error per origin, horizon, and airport, while Total uses one error per origin and horizon from the corresponding total forecast and observed total. Within each level, MAE averages the absolute errors, and RMSE takes the square root of the mean squared error.
 
 For an expanded composition $k$, hierarchy effects are defined relative to Minimal MinT-S as:
 \begin{equation}
@@ -16,11 +16,11 @@ For an expanded composition $k$, hierarchy effects are defined relative to Minim
 \end{equation}
 Indices 2 and 4 denote Minimal and Full. Negative changes indicate lower error; changes are measured in percentage points (pp) and computed before rounding. Airport-specific changes use the same comparison. Their distribution is summarized by improved counts and percentages, medians, and Q1--Q3; IQR is Q3 minus Q1. Improvement percentages weight airports equally. Airport WAPE equals the weighted mean of airport-specific WAPEs, with weights proportional to each airport's observed movements.
 
-The paired level contrast for model $f$ compares Full-minus-Minimal changes as follows:
+For model $f$, we denote this change by $\Delta_{L,f}(k;2)$. The paired level contrast compares Full-minus-Minimal changes as follows:
 \begin{equation}
 A_f=\Delta_{\mathrm{Total},f}(4;2)-\Delta_{\mathrm{Airport},f}(4;2).
 \label{eq:level-gain-contrast}
 \end{equation}
 Airport and Total share the same observed-volume denominator because Total sums the same nonnegative airport observations. A negative $A_f$ denotes a larger decrease or smaller increase at Total; the two level-specific changes give their actual directions.
 
-Paired circular moving block bootstrap resampling preserves local dependence across forecast origins \citep{lahiri2003resampling}. Each draw uses the same origins for both structures and levels, retaining all horizons and airports. Individual 95\% intervals use 4,000 replications and eight-origin blocks, with four- and 13-origin sensitivity checks. Simultaneous intervals across the 11 model-specific $A_f$ contrasts use 100,000 joint replications and a centered maximum-absolute bootstrap error \citep{westfall1993resampling}. Each block length defines a separate family of 11 contrasts. These intervals describe evaluation-origin variation conditional on fixed forecasts and matrices. The simultaneous construction and complete intervals appear in \ref{app:seed-variability-and-intervals}.
+Paired circular moving block bootstrap resampling preserves local dependence across forecast origins \citep{lahiri2003resampling}. Each draw uses the same origins for both structures and levels, recomputing WAPE from the error and observation sums over the resampled origins. Individual 95\% intervals use 4,000 replications and eight-origin blocks, with four- and 13-origin sensitivity checks. Simultaneous intervals across the 11 model-specific $A_f$ contrasts use 100,000 joint replications with the same resampled origins across all 11 models and a centered maximum-absolute bootstrap error \citep{westfall1993resampling}. Each block length defines a separate family of 11 contrasts. These intervals describe evaluation-origin variation conditional on fixed forecasts and matrices. The simultaneous construction and complete intervals appear in \ref{app:seed-variability-and-intervals}.
