@@ -1,5 +1,0 @@
-{
-  "status": "passed",
-  "independent_aggregate_checks": 920,
-  "scope": "저장 원점-주별 수치에서 920개 집계행의 총량·비중·주간 공항 WAPE와 비중 사분위수를 독립 재계산. 원본 예측은 변경하지 않음."
-}

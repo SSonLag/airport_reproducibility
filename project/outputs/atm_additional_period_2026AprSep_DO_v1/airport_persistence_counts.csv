@@ -1,9 +1,0 @@
-model,old_class,new_class,airports
-dlinear,improved,improved,30
-dlinear,improved,worsened,12
-dlinear,worsened,improved,7
-dlinear,worsened,worsened,22
-olinear,improved,improved,25
-olinear,improved,worsened,10
-olinear,worsened,improved,2
-olinear,worsened,worsened,34

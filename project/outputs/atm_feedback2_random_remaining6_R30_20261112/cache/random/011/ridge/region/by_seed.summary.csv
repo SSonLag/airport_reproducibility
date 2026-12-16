@@ -1,6 +1,0 @@
-method,level,lead,seed_count,seed_wape_mean_pct,seed_wape_std_pp,ensemble_wape_pct
-Unreconciled,region,all,3,6.061054993538847,0.0,6.061054993538847
-Unreconciled,region,1-7,3,5.750299035109582,0.0,5.750299035109582
-Unreconciled,region,8-14,3,5.824041291147654,0.0,5.824041291147654
-Unreconciled,region,15-21,3,6.11530191848583,0.0,6.115301918485828
-Unreconciled,region,22-28,3,6.551996980210049,0.0,6.551996980210049

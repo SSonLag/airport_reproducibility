@@ -1,3 +1,0 @@
-level,check,passed,max_abs_ensemble_difference,scope
-airport,date_channel_actual_seed_mean_fit_metadata_and_scale_roundtrip,True,3.7776350836793426e-05,saved forecast and prior checkpoint replay audit; not fresh inference
-europe,date_channel_actual_seed_mean_fit_metadata_and_scale_roundtrip,True,0.0005288907923386432,saved forecast and prior checkpoint replay audit; not fresh inference

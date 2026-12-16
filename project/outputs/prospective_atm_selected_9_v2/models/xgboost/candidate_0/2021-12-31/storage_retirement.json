@@ -1,8 +1,0 @@
-{
-  "storage_policy": "seed_predictions_only_v2",
-  "prediction_cache": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2/base/xgboost/candidate_0/chunks/test_2021-12-31.npz",
-  "seed_prediction_cache": "/home/stevenpark00/research/airport/outputs/prospective_atm_selected_9_v2/base/xgboost/candidate_0/seed_predictions/test_2021-12-31.npz",
-  "retired_model_files": 12,
-  "logical_bytes_removed": 32063069,
-  "retained": "numeric predictions and JSON diagnostics"
-}

@@ -1,7 +1,0 @@
-{
-  "status": "ready_for_git_lfs_upload",
-  "manifest_sha256": "f927dcc3eca6a942da1f117c0800cb820adff681d0763a58166ea5b13a0671c5",
-  "verification_sha256": "033bb0a8e32d0d40093c100bc6e42f0eaf02cf068d701788fcf539c681dec333",
-  "artifact_revision": "main_layout_precision_20261116",
-  "scope": "Reproducibility snapshot; final central-claim/publication review remains separate."
-}

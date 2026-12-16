@@ -1,9 +1,0 @@
-period,level,reference,ensemble_excess_wape_pp
-main_test,airport,ets_ana_weekly,10.242938278649442
-main_test,airport,dlinear,9.15969468730361
-main_test,europe,ets_ana_weekly,4.359321359897133
-main_test,europe,dlinear,-1.0205885043233376
-followup_2026,airport,ets_ana_weekly,13.26568289790445
-followup_2026,airport,dlinear,12.196739532544921
-followup_2026,europe,ets_ana_weekly,6.701336218542308
-followup_2026,europe,dlinear,0.43048094217791816

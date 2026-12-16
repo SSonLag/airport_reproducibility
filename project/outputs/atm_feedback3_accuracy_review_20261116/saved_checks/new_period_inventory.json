@@ -1,7 +1,0 @@
-{
-  "path": "/mnt/c/research/eurocontrol-airport-traffic-analysis/data/interim/airport_traffic_2022_2026_IFR.csv",
-  "sha256": "ea2863dde285d924ace927210e9450127216c461d8d5631f1a9eb2ed4db1709e",
-  "last_date": "2026-03-31",
-  "rows_after_20260331": 0,
-  "note": "This checks this local traffic panel only. External availability and prior inspection history are not established."
-}

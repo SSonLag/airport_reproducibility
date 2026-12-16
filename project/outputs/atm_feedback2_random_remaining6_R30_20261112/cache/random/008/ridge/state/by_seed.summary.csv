@@ -1,6 +1,0 @@
-method,level,lead,seed_count,seed_wape_mean_pct,seed_wape_std_pp,ensemble_wape_pct
-Unreconciled,state,all,3,7.455125536803867,0.0,7.455125536803867
-Unreconciled,state,1-7,3,6.849989827183131,0.0,6.849989827183131
-Unreconciled,state,8-14,3,7.174468739262767,0.0,7.174468739262767
-Unreconciled,state,15-21,3,7.6354303879511685,0.0,7.6354303879511685
-Unreconciled,state,22-28,3,8.15653514359419,0.0,8.15653514359419

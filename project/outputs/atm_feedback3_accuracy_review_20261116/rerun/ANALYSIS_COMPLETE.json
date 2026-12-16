@@ -1,7 +1,0 @@
-{
-  "status": "complete",
-  "all_36_seed_checkpoints_retained": true,
-  "all_seed_calibration_and_test_predictions_retained": true,
-  "original_forecasts_not_overwritten": true,
-  "bootstrap_draws_and_inputs_retained": true
-}

@@ -1,6 +1,3 @@
-.git/
-__pycache__/
-*.py[cod]
 .venv/
 work/
-.DS_Store
+__pycache__/

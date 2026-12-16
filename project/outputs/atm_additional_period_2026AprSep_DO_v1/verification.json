@@ -1,9 +1,0 @@
-{
-  "status": "passed",
-  "original_inputs_unchanged": true,
-  "coherence_checks": 8,
-  "seed_ensemble_checks": 8,
-  "training_performed": false,
-  "weights_deleted": false,
-  "projections_reestimated": false
-}

@@ -1,7 +1,0 @@
-{
-  "status": "passed",
-  "checks": 4013,
-  "forecaster_training": false,
-  "new_base_inference": false,
-  "scope": "source artifact hashes; equal review budgets; first-warning exposure; revision-cost and same-budget identities; early projection and held-out score replay; calibration-only selection and future guardrail flags"
-}

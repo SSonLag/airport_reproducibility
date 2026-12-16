@@ -1,6 +1,0 @@
-\subsection{Model Dependence and the Distribution of Airport Effects}
-The magnitude of an improvement and the accuracy of the resulting forecast set are separate considerations. LSTM's large reductions accompany relatively high final WAPE, making final accuracy important when comparing candidate forecast sets. Training-seed variability adds information about repeated fitting; the seed summaries in \ref{app:seed-variability-and-intervals} distinguish this variation from hierarchy effects measured with a fixed ensemble.
-
-At Airport, movement-weighted WAPE and equally weighted coverage describe different aspects of the result. XGBoost combines a negative overall error change with a positive median airport change. DLinear combines near-zero overall change with improvements at many airports. These patterns show why aggregate Airport WAPE, coverage, median change, and IQR should be considered together.
-
-The size and bias diagnostics describe the distribution further. XGBoost and DLinear have positive median error changes among small airports and negative median changes among large airports, while LSTM has reductions across all three groups. The model dependence of these patterns makes the airport distribution part of the hierarchy comparison. It establishes where a common coherent forecast set improves accuracy and where its trade-offs occur.

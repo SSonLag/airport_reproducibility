@@ -1,14 +1,24 @@
-# Airport movement forecast reconciliation
+# Forecast Reconciliation for Daily Airport Movements
 
-The current manuscript evaluates 153 weekly origins in 2023–2025 and 35 in January–September 2026. Its LaTeX source is in [the manuscript folder](supplementary_results_20261207/manuscript). See [REPRODUCE.md](REPRODUCE.md) for the current saved-forecast replay and historical procedures. The current replay checks 176 MinT-S WAPE values across 11 models, four compositions, two levels, and two periods.
+This repository accompanies *Forecast Reconciliation for Daily Airport Movements: The Value of Intermediate Aggregation Levels*. It contains the inputs and code to replay the main weekly MinT-S comparison for 71 airports.
 
-| Manuscript table | Display values |
-|---|---|
-| Table 2 | [minimal.csv](paper_tables/minimal.csv) |
-| Table 3 | [expansion.csv](paper_tables/expansion.csv) |
-| Table 4 | [subsequent_period_changes.csv](paper_tables/subsequent_period_changes.csv) |
-| Table E.1 | [a_subsequent_period.csv](paper_tables/a_subsequent_period.csv) |
+## Reproduce the main comparison
 
-[CURRENT_PAPER_ASSETS.csv](CURRENT_PAPER_ASSETS.csv) maps all active tables and figures to their manuscript source paths and lists the dedicated CSVs where available. The [evaluation supplement](supplementary_results_20261130) provides evaluation masks, result files, random mappings, model configuration sources, and seed recovery provenance. The [additional analyses](supplementary_results_20261207) include the LSTM diagnostic and exploratory planning results. Original ensembles supply the primary manuscript results. Recovered predictions supply seed diagnostics.
+Install Python 3.11 or later and Git LFS, then run:
 
-The matching snapshot is identified by the tag `submission-candidate-20261214`. Resolve its exact commit with `git rev-list -n 1 submission-candidate-20261214`.
+```sh
+git lfs install
+git clone https://github.com/SSonLag/airport_reproducibility.git
+cd airport_reproducibility
+git lfs pull
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python reproduce.py
+```
+
+The script verifies input checksums, applies the archived reconciliation matrices to the saved base forecasts, checks coherence, and compares 176 WAPE values with the archived results. It writes `work/mint_s_wape.csv` for 11 models, four hierarchy compositions, and two levels (Airport and Total). The evaluation covers 153 weekly origins in 2023–2025 and 35 in January–September 2026.
+
+`data/` contains forecasts, observations, reconciliation matrices, and geographic mappings. `results/` contains reference results, uncertainty summaries, and CSVs for the manuscript tables. The replay starts from saved predictions and matrices. Model training, uncertainty estimation, and figure generation are outside its scope.
+
+Traffic observations are from [EUROCONTROL Airport Traffic](https://ansperformance.eu/reference/dataset/airport-traffic/).
